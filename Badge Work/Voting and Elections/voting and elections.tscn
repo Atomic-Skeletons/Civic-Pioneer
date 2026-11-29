@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://lmpb7e01x706" path="res://Badge Work/Voting and Elections/Ballot/ballot_choice_controller.gd" id="4_3eps0"]
 [ext_resource type="Script" uid="uid://b6wdc4rseeh72" path="res://Badge Work/Voting and Elections/Events/custom_town_events.gd" id="4_e0rjd"]
 [ext_resource type="Texture2D" uid="uid://3qwuq7vhsc47" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_A.png" id="4_kdjf5"]
+[ext_resource type="Script" uid="uid://cs107gil8lln0" path="res://Badge Work/Voting and Elections/Town Info/town_checks.gd" id="5_ehikg"]
 [ext_resource type="Texture2D" uid="uid://biahqbk5kwwt" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_1.png" id="5_kfv5s"]
 [ext_resource type="Script" uid="uid://8r1lnmgx42ky" path="res://Badge Work/Voting and Elections/Ballot/voting_ballot_controller.gd" id="5_uj6sv"]
 [ext_resource type="Texture2D" uid="uid://o4r408g80xpf" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Grocery Store.png" id="6_a4xjs"]
@@ -33,6 +34,7 @@
 [ext_resource type="Texture2D" uid="uid://re8s6bt4oxhh" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_1.png" id="19_x78tw"]
 [ext_resource type="Script" uid="uid://d3pxky03eq42w" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/anti_corruption_harsher_drug_laws.gd" id="20_nvi2e"]
 [ext_resource type="Script" uid="uid://bhhurrvbqt8om" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/less_ads_expensive_food.gd" id="21_t111m"]
+[ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="22_05xo1"]
 [ext_resource type="Script" uid="uid://clajfvi5w7h14" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheaper_food_more_guns.gd" id="22_jcffi"]
 [ext_resource type="Script" uid="uid://4ig2vevs7lal" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_languages_worse_environment.gd" id="23_0roc6"]
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
@@ -113,6 +115,13 @@ colors = PackedColorArray(0.73333335, 0.5058824, 0, 1)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_kdjf5"]
 gradient = SubResource("Gradient_kdjf5")
 
+[sub_resource type="Gradient" id="Gradient_e0rjd"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.75933266, 0, 0.0967742, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_05xo1"]
+gradient = SubResource("Gradient_e0rjd")
+
 [sub_resource type="Theme" id="Theme_e0rjd"]
 
 [node name="Town Controller" type="Node2D" unique_id=1314251985]
@@ -139,6 +148,11 @@ metadata/_custom_type_script = "uid://c32aflxfoureo"
 unique_name_in_owner = true
 script = ExtResource("4_e0rjd")
 metadata/_custom_type_script = "uid://b6wdc4rseeh72"
+
+[node name="Town Checks" type="Node" parent="." unique_id=549304219 groups=["Town Checks"]]
+unique_name_in_owner = true
+script = ExtResource("5_ehikg")
+metadata/_custom_type_script = "uid://cs107gil8lln0"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1999181044]
 position = Vector2(640, 360)
@@ -284,12 +298,17 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("8_a4xjs")
 
-[node name="Happiness Bar" type="TextureProgressBar" parent="CanvasLayer/GUI/Control" unique_id=1756297230]
+[node name="Happiness Bar Holder" type="VBoxContainer" parent="CanvasLayer/GUI/Control" unique_id=984418242]
 layout_mode = 0
-offset_left = 14.0
-offset_top = 119.0
-offset_right = 60.0
-offset_bottom = 638.0
+offset_left = 25.0
+offset_top = 154.0
+offset_right = 65.0
+offset_bottom = 629.0
+theme_override_constants/separation = 0
+
+[node name="Happiness Bar" type="TextureProgressBar" parent="CanvasLayer/GUI/Control/Happiness Bar Holder" unique_id=1756297230]
+unique_name_in_owner = true
+layout_mode = 2
 size_flags_vertical = 3
 max_value = 10.0
 step = 0.1
@@ -299,16 +318,55 @@ nine_patch_stretch = true
 texture_under = SubResource("GradientTexture2D_2vl3h")
 texture_progress = SubResource("GradientTexture2D_kdjf5")
 
-[node name="People Amount" type="Label" parent="CanvasLayer/GUI/Control" unique_id=1720600366]
+[node name="Sadness Bar" type="TextureProgressBar" parent="CanvasLayer/GUI/Control/Happiness Bar Holder" unique_id=1923673149]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+max_value = 10.0
+step = 0.1
+value = 2.1
+fill_mode = 2
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_2vl3h")
+texture_progress = SubResource("GradientTexture2D_05xo1")
+
+[node name="Happiness Change Indicator" type="RichTextLabel" parent="CanvasLayer/GUI/Control" unique_id=970334812]
+unique_name_in_owner = true
 layout_mode = 0
-offset_left = 83.0
-offset_top = 599.0
-offset_right = 123.0
-offset_bottom = 634.0
+offset_left = 67.0
+offset_top = 369.0
+offset_right = 107.0
+offset_bottom = 411.0
+offset_transform_enabled = true
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "[color=green]+1"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/GUI/Control" unique_id=782892192]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 535.0
+offset_right = 134.0
+offset_bottom = 630.0
+
+[node name="People Amount" type="Label" parent="CanvasLayer/GUI/Control/VBoxContainer2" unique_id=1720600366]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 6
 theme_override_font_sizes/font_size = 25
 text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/GUI/Control/VBoxContainer2" unique_id=1507130036]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("22_05xo1")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Ballot Controller" type="Control" parent="CanvasLayer" unique_id=897316481]
 layout_mode = 3

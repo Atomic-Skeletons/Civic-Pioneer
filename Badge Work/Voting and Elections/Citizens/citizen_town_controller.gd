@@ -57,6 +57,7 @@ func _on_navigation_agent_2d_target_reached() -> void:
 
 func leave():
 	leaving = true
+	remove_from_group("Available Citizen")
 	move_speed *= 1.5
 	animation_player.speed_scale *= 1.5
 	nav_agent.target_desired_distance = 5

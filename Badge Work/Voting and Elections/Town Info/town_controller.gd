@@ -4,6 +4,7 @@ extends Node
 @onready var town_variables: TownVariables = %"Town Variables"
 @onready var town_events: TownEvents = %"Town Events"
 @onready var custom_town_events: CustomTownEvents = %"Custom Town Events"
+@onready var town_checks: TownChecks = %"Town Checks"
 
 var event_queue: Array[Callable] = []
 
@@ -19,7 +20,7 @@ func _ready() -> void:
 
 func event_queue_done():
 	# clear the ballot after the ballot is done playing out
-	event_queue = custom_town_events.choose_custom_event(event_queue)
+	custom_town_events.choose_custom_event()
 	event_queue.clear()
 	ballot_controller.clear_ballot()
 	start_next_ballot()
