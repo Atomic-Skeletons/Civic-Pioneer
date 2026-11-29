@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://3r04emm6141e" path="res://Badge Work/Voting and Elections/Town Info/town_variables.gd" id="2_r5qlb"]
 [ext_resource type="Script" uid="uid://c32aflxfoureo" path="res://Badge Work/Voting and Elections/Town Info/town_events.gd" id="3_x02kr"]
 [ext_resource type="Script" uid="uid://lmpb7e01x706" path="res://Badge Work/Voting and Elections/Ballot/ballot_choice_controller.gd" id="4_3eps0"]
+[ext_resource type="Script" uid="uid://b6wdc4rseeh72" path="res://Badge Work/Voting and Elections/Events/custom_town_events.gd" id="4_e0rjd"]
 [ext_resource type="Texture2D" uid="uid://3qwuq7vhsc47" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_A.png" id="4_kdjf5"]
 [ext_resource type="Texture2D" uid="uid://biahqbk5kwwt" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_1.png" id="5_kfv5s"]
 [ext_resource type="Script" uid="uid://8r1lnmgx42ky" path="res://Badge Work/Voting and Elections/Ballot/voting_ballot_controller.gd" id="5_uj6sv"]
@@ -60,8 +61,8 @@ atlas = ExtResource("4_kdjf5")
 region = Rect2(204, 212, 1693, 1076)
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_kfv5s"]
-vertices = PackedVector2Array(445, 379, 447, 325, 959, 324, 986, 326, 865, 423, 765, 422, 1088, 567, 1224.1719, 622, 160.96094, 622, 987, 567, 159.03125, 136.00781, 526.28125, 136.67969, 524, 141, 1227.0781, 458.40625, 1088, 534, 1269.2109, 421.29688, 988, 533, 865, 456, 1226, 332.96094, 1271.75, 367.77344, 764, 456, 472, 547, 469, 504, 743, 144, 741.84375, 137.07813, 1226, 137.97656, 749, 196, 987, 312, 961, 312, 709, 234, 326, 545, 326, 503, 635, 251, 676, 255, 343, 378, 345, 320, 560, 212, 605, 228)
-polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5), PackedInt32Array(6, 7, 8, 9), PackedInt32Array(10, 11, 12), PackedInt32Array(13, 7, 6, 14), PackedInt32Array(15, 13, 14, 16, 17, 4, 3, 18, 19), PackedInt32Array(20, 17, 16, 9, 21, 22), PackedInt32Array(23, 24, 25), PackedInt32Array(26, 23, 25, 18, 27), PackedInt32Array(26, 27, 28, 29), PackedInt32Array(21, 9, 8, 30), PackedInt32Array(30, 8, 10, 31), PackedInt32Array(3, 27, 18), PackedInt32Array(28, 2, 1, 32, 33), PackedInt32Array(0, 5, 20, 22, 31, 34), PackedInt32Array(35, 10, 12, 36, 1), PackedInt32Array(34, 31, 10, 35), PackedInt32Array(1, 36, 37, 32), PackedInt32Array(28, 33, 29)])
+vertices = PackedVector2Array(445, 379, 447, 325, 959, 324, 986, 326, 874, 421, 759, 420, 1088, 567, 1224.1719, 622, 160.96094, 622, 987, 567, 159.03125, 136.00781, 526.28125, 136.67969, 524, 141, 1227.0781, 458.40625, 1088, 534, 1269.2109, 421.29688, 988, 533, 876, 461, 1226, 332.96094, 1271.75, 367.77344, 759, 462, 472, 547, 469, 504, 743, 144, 741.84375, 137.07813, 1226, 137.97656, 749, 196, 987, 312, 961, 312, 709, 234, 326, 545, 326, 503, 343, 378, 635, 251, 676, 255, 345, 320, 560, 212, 605, 228)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4, 5), PackedInt32Array(6, 7, 8, 9), PackedInt32Array(10, 11, 12), PackedInt32Array(13, 7, 6, 14), PackedInt32Array(15, 13, 14, 16, 17, 4, 3, 18, 19), PackedInt32Array(20, 17, 16, 9, 21, 22), PackedInt32Array(23, 24, 25), PackedInt32Array(26, 23, 25, 18, 27), PackedInt32Array(26, 27, 28, 29), PackedInt32Array(21, 9, 8, 30), PackedInt32Array(30, 8, 10, 31), PackedInt32Array(3, 27, 18), PackedInt32Array(0, 5, 20, 22, 31, 32), PackedInt32Array(28, 2, 1, 33, 34), PackedInt32Array(35, 10, 12, 36, 1), PackedInt32Array(32, 31, 10, 35), PackedInt32Array(1, 36, 37, 33), PackedInt32Array(28, 34, 29)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(149, 126, 1236, 128, 1236, 328, 1282, 363, 1279, 426, 1237, 463, 1234, 632, 151, 632)])
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
@@ -112,6 +113,8 @@ colors = PackedColorArray(0.73333335, 0.5058824, 0, 1)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_kdjf5"]
 gradient = SubResource("Gradient_kdjf5")
 
+[sub_resource type="Theme" id="Theme_e0rjd"]
+
 [node name="Town Controller" type="Node2D" unique_id=1314251985]
 script = ExtResource("1_35tyh")
 
@@ -131,6 +134,11 @@ metadata/_custom_type_script = "uid://3r04emm6141e"
 unique_name_in_owner = true
 script = ExtResource("3_x02kr")
 metadata/_custom_type_script = "uid://c32aflxfoureo"
+
+[node name="Custom Town Events" type="Node" parent="." unique_id=187789417]
+unique_name_in_owner = true
+script = ExtResource("4_e0rjd")
+metadata/_custom_type_script = "uid://b6wdc4rseeh72"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1999181044]
 position = Vector2(640, 360)
@@ -184,7 +192,7 @@ sprite_frames = SubResource("SpriteFrames_g4v7s")
 animation = &"random chimney house"
 
 [node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="City Map/Town/Town Navigation Region/House" unique_id=676242060]
-vertices = PackedVector2Array(-67, -25, 33, -24, 33, 9, -68, 9)
+vertices = PackedVector2Array(-73, -27, 42, -26, 44, 14, -73, 15)
 affect_navigation_mesh = true
 carve_navigation_mesh = true
 
@@ -385,6 +393,7 @@ offset_left = 1349.0
 offset_top = 6.0
 offset_right = 2889.0
 offset_bottom = 914.0
+theme = SubResource("Theme_e0rjd")
 
 [node name="Button" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=8912229]
 custom_minimum_size = Vector2(250, 300)
@@ -1126,7 +1135,7 @@ autowrap_mode = 2
 [connection signal="happiness_removed" from="Town Variables" to="CanvasLayer/GUI/Control" method="update_happiness_bar"]
 [connection signal="people_added" from="Town Variables" to="City Map/Town/Town Navigation Region/New Person Spawn Point" method="spawn_people"]
 [connection signal="people_removed" from="Town Variables" to="City Map/Town/Town Navigation Region/New Person Spawn Point" method="remove_citizens"]
-[connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot History Controller" method="_add_ballot_to_history"]
 [connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot Controller/CenterContainer" method="_on_toggle_ballot_pressed"]
+[connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot History Controller" method="_add_ballot_to_history"]
 [connection signal="pressed" from="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/CenterContainer/Pass Ballot Button" to="CanvasLayer/Ballot Controller" method="on_ballot_passed"]
 [connection signal="pressed" from="CanvasLayer/Ballot Controller/CenterContainer/Toggle Ballot" to="CanvasLayer/Ballot Controller/CenterContainer" method="_on_toggle_ballot_pressed"]

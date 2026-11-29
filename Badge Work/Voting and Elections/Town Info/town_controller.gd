@@ -3,6 +3,7 @@ extends Node
 
 @onready var town_variables: TownVariables = %"Town Variables"
 @onready var town_events: TownEvents = %"Town Events"
+@onready var custom_town_events: CustomTownEvents = %"Custom Town Events"
 
 var event_queue: Array[Callable] = []
 
@@ -10,22 +11,31 @@ var event_delay_seconds := 2
 
 @onready var ballot_controller: BallotController = $"CanvasLayer/Ballot Controller"
 
+var ballot_count = 0
+
 func _ready() -> void:
 	#await get_tree().create_timer(1).timeout
 	start_next_ballot()
 
-# start time passing and event queue
-func do_next_event():
-	event_queue.append(start_next_ballot)
-	for event in event_queue:
-		event.call()
-		await get_tree().create_timer(event_delay_seconds).timeout
+func event_queue_done():
+	# clear the ballot after the ballot is done playing out
+	event_queue = custom_town_events.choose_custom_event(event_queue)
+	event_queue.clear()
+	ballot_controller.clear_ballot()
+	start_next_ballot()
 
 func start_next_ballot():
 	ballot_controller.generate_ballot()
 
 func start_time_pass():
-	#event_queue.append(start_next_ballot)
+	var event_tween: Tween = create_tween()
+	event_tween = Utilities.reset_tween(event_tween, self)
+	
 	for event in event_queue:
-		await get_tree().create_timer(event_delay_seconds).timeout
-		event.call()
+		event_tween.tween_interval(event_delay_seconds)
+		event_tween.tween_callback(event)
+	
+	# after the last event happens
+	event_tween.tween_interval(event_delay_seconds)
+	event_tween.tween_callback(event_queue_done)
+	ballot_count += 1

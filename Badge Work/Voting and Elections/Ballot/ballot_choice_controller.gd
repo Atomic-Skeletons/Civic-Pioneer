@@ -66,8 +66,6 @@ func on_ballot_passed():
 	#current_ballot_choices.remove_at(current_ballot_choices.find(ballot_choice))
 	
 	selected_ballot.emit(selected_ballot_choice)
-	town_controller.event_queue.append(clear_ballot)
-	town_controller.event_queue.append(generate_ballot)
 	hide()
 
 func clear_ballot():
