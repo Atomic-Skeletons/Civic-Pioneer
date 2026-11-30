@@ -41,6 +41,7 @@
 [ext_resource type="Script" uid="uid://4ig2vevs7lal" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_languages_worse_environment.gd" id="23_0roc6"]
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
 [ext_resource type="Script" uid="uid://clq5vuy4cqaax" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_labor_laws_less_jobs.gd" id="25_in2an"]
+[ext_resource type="Script" uid="uid://bv1dn770b6fo7" path="res://Badge Work/Voting and Elections/debug_controls.gd" id="25_ne1hv"]
 [ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://Badge Work/Voting and Elections/UI/ui theme.tres" id="25_rv02b"]
 [ext_resource type="Script" uid="uid://dns1qbujveny1" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_less_food_variety.gd" id="26_mddu2"]
 [ext_resource type="Script" uid="uid://d1ghyfp3dxc6q" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_fruit_trees_higher_rent.gd" id="27_mh2vn"]
@@ -359,6 +360,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("25_rv02b")
+
+[node name="Debug Controls" type="Node" parent="CanvasLayer/GUI" unique_id=1961804619]
+script = ExtResource("25_ne1hv")
 
 [node name="Control" type="Control" parent="CanvasLayer/GUI" unique_id=1542026967]
 layout_mode = 1

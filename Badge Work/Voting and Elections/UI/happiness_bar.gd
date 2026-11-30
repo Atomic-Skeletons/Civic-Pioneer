@@ -36,8 +36,6 @@ func _ready() -> void:
 func _physics_process(_delta: float) -> void:
 	var citizen_count = get_tree().get_node_count_in_group("Citizen")
 	people_amount_counter = citizen_count
-	if Input.is_action_just_pressed("right click"):
-		show_happiness_change_indicator(randi_range(-5, 5))
 
 func update_happiness_bar(amount: int):
 	happiness_bar.max_value = town_variables.max_happiness
