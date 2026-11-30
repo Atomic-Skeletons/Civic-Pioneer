@@ -62,7 +62,11 @@ func add_lake():
 
 #region Home functions
 func oil_homes():
-	pass
+	var houses = get_tree().get_nodes_in_group("House")
+	for i in ceil(houses.size()/2.):
+		var house : HouseController = houses.get(i)
+		if house:
+			house.oil_up()
 
 func more_homes():
 	pass
