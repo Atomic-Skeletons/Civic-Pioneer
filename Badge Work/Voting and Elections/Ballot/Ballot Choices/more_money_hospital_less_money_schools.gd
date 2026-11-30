@@ -8,6 +8,5 @@ func _ready() -> void:
 	event_queue = [
 		town_events.fancy_hospital, 
 		town_events.broke_down_school,
-		func():
-			town_variables.add_happiness(30)
-			]
+		town_variables.add_happiness.bind(30)
+		]

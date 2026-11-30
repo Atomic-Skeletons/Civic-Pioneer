@@ -7,9 +7,14 @@ func _ready() -> void:
 	
 	event_queue = [
 		town_events.clean_trees, 
-		func():
-			town_variables.add_people(-2)
-			,
-		func():
-			town_variables.add_happiness(1)
+		town_variables.add_people.bind(-2),
+		town_variables.add_happiness.bind(1)
 			]
+
+func _can_show_up() -> bool:
+	# this option only shows up if the lake is dirty
+	var lake_is_dirty = town_checks.dirty_lake
+	if lake_is_dirty:
+		return true
+	else:
+		return false

@@ -1,5 +1,6 @@
 class_name TownEvents
 extends Node
+@onready var town_checks: TownChecks = %"Town Checks"
 
 #region Hospital functions
 func fancy_hospital():
@@ -48,11 +49,12 @@ func colorful_trees():
 #endregion
 
 #region Lake functions
+@onready var lake: LakeController = %Lake
 func clean_lake():
-	%"Dirty Lake".hide()
+	lake.fade_out_dirty_lake()
 
 func dirty_lake():
-	%"Dirty Lake".show()
+	lake.fade_in_dirty_lake()
 
 func add_lake():
 	%"Normal Lake".show()

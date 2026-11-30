@@ -23,12 +23,15 @@ func _process(_delta: float) -> void:
 func generate_ballot():
 	# randomly pick 3 ballots and spawn them for the player
 	# to choose from 
+	var possible_ballots: Array[BallotChoice] = []
+	for ballot: BallotChoice in all_ballot_buttons.get_children():
+		if ballot._can_show_up():
+			possible_ballots.append(ballot)
 	
 	for child in ballot_holder.get_children():
-		var ballot_buttons = all_ballot_buttons.get_children()
-		ballot_buttons.shuffle()
+		possible_ballots.shuffle()
 		
-		var ballot_button : BallotChoice = ballot_buttons.pop_front()
+		var ballot_button : BallotChoice = possible_ballots.pop_front()
 		
 		if not ballot_button: break
 		
