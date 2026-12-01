@@ -57,3 +57,12 @@ position = Vector2(15, 15)
 vertices = PackedVector2Array(-73, -27, 42, -26, 44, 14, -73, 15)
 affect_navigation_mesh = true
 carve_navigation_mesh = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1082698226]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=199312478]
+polygon = PackedVector2Array(-62, -68, 79, -69, 81, 52, -66, 54)
+disabled = true
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

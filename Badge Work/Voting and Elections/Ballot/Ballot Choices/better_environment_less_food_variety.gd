@@ -10,3 +10,11 @@ func _ready() -> void:
 		town_events.clean_lake, 
 		town_variables.add_happiness.bind(-2)
 			]
+
+func _can_show_up() -> bool:
+	# this option only shows up if the lake is dirty
+	var lake_is_dirty = town_checks.dirty_lake
+	if lake_is_dirty:
+		return true
+	else:
+		return false

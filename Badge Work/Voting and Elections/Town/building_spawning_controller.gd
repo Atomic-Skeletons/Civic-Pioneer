@@ -2,6 +2,7 @@ class_name BuildingController
 extends Node2D
 
 @onready var town: Node2D = %Town
+@onready var sfx_building: AudioStreamPlayer = $Audio/SfxBuilding
 
 func _ready() -> void:
 	var buildings = get_tree().get_nodes_in_group("Building")
@@ -24,15 +25,24 @@ func spawn_building(building_scene: PackedScene):
 	
 	building.global_position = spawn_point.global_position
 	
-	var duration = .2
+	var duration = .8
 	var tween := Utilities.reset_tween(create_tween(), self)
 	tween.tween_property(building, "global_scale", building.global_scale, duration).from(Vector2.ZERO)
+	
+	audio_fade_in_out(sfx_building, .1, 1, .1, 1.15)
 
+func audio_fade_in_out(audio: AudioStreamPlayer, fade_in: float, wait: float, fade_out: float, start_pos: float = 0):
+	var tween := create_tween()
+	audio.volume_linear = 0
+	audio.play(start_pos)
+	tween.tween_property(audio, "volume_linear", 1, fade_in)
+	tween.tween_interval(wait)
+	tween.tween_property(audio, "volume_linear", 0, fade_out)
 
 func take_free_spawn_point() -> Node2D:
 	var possible_spawn_points : Array[Node2D] = []
-	for child: Node2D in get_children():
-		if child.visible:
+	for child in get_children():
+		if child is Node2D and child.visible:
 			possible_spawn_points.append(child)
 	
 	if possible_spawn_points.size() == 0:

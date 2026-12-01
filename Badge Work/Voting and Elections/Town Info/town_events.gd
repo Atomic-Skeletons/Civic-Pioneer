@@ -29,7 +29,8 @@ func add_school(amount: int):
 
 #region Park functions
 func add_park():
-	pass
+	building_controller.spawn_building(TREE)
+	building_controller.spawn_building(TREE)
 
 func clean_park():
 	pass

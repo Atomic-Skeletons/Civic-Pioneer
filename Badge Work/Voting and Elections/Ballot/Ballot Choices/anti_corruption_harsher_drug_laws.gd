@@ -6,11 +6,5 @@ func _ready() -> void:
 	choice_text = ""
 	
 	event_queue = [
-		#town_events.anti_corruption, 
-		func():
-			pass
-			,
-		#town_events.harsher_drug_laws, 
-		func():
-			town_variables.add_people(-2)
+		town_variables.add_people.bind(-2)
 			]
