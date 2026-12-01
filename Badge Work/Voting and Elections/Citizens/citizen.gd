@@ -100,3 +100,6 @@ func update_face(manual):
 	for sprite in face_arr:
 		sprite.visible = false
 	face_arr[manual-1].visible = true
+
+func update_gun(manual):
+	$Gun.visible = manual

@@ -723,6 +723,50 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Button27" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1958990894]
+custom_minimum_size = Vector2(250, 300)
+layout_mode = 2
+theme_override_font_sizes/font_size = 29
+autowrap_mode = 2
+script = ExtResource("37_bd64r")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button27" unique_id=1861153590]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "[color=green]Stricter gun safety laws, [color=red]but unions are banned"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button12" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1145606697]
+custom_minimum_size = Vector2(250, 300)
+layout_mode = 2
+theme_override_font_sizes/font_size = 29
+autowrap_mode = 2
+script = ExtResource("22_jcffi")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button12" unique_id=177575110]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "[color=green]Groceries are less expensive, [color=red]but less gun safety laws"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
 unique_name_in_owner = true
 layout_mode = 0
@@ -860,28 +904,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 30
 bbcode_enabled = true
 text = "[color=green]Less ads in public spaces, [color=red]but groceries are more expensive"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button12" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1145606697]
-custom_minimum_size = Vector2(250, 300)
-layout_mode = 2
-theme_override_font_sizes/font_size = 29
-autowrap_mode = 2
-script = ExtResource("22_jcffi")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button12" unique_id=177575110]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
-bbcode_enabled = true
-text = "[color=green]Groceries are less expensive, [color=red]but less gun safety laws"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -1146,28 +1168,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 30
 bbcode_enabled = true
 text = "[color=green]Free healthcare, [color=red]but death penalty is more common"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button27" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1958990894]
-custom_minimum_size = Vector2(250, 300)
-layout_mode = 2
-theme_override_font_sizes/font_size = 29
-autowrap_mode = 2
-script = ExtResource("37_bd64r")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button27" unique_id=1861153590]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
-bbcode_enabled = true
-text = "[color=green]Stricter gun safety laws, [color=red]but unions are banned"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1

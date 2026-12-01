@@ -8,6 +8,11 @@ extends CharacterBody2D
 var pathfinding = false
 var leaving = false
 
+var blicky_status = 0:
+	set(value):
+		blicky_status = value
+		citizen.update_gun(value)
+
 # Economic status. -1 to 1.
 var income_class = 0:
 	set(value):
