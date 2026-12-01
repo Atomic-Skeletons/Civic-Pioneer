@@ -84,10 +84,11 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_bnd23")
 icon = ExtResource("3_bnd23")
 
 [node name="Label" type="Label" parent="." unique_id=11915435]
-offset_left = 232.0
-offset_top = -24.0
-offset_right = 763.0
-offset_bottom = 117.0
+offset_left = 184.0
+offset_top = 184.0
+offset_right = 715.0
+offset_bottom = 325.0
+theme_override_colors/font_color = Color(0, 0.53333336, 0, 1)
 theme_override_font_sizes/font_size = 50
 text = "Where Do We Deploy?"
 horizontal_alignment = 1
