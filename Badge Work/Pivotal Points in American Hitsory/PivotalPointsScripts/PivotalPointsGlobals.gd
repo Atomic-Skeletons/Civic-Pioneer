@@ -9,6 +9,7 @@ static var INTERMISSION_SCREEN = preload("uid://y33f026lublf")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
+	
 
 static func _win() -> void:
 	PivotalPointsGlobals.score += 1
