@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ce832je3prqmh"]
 
 [ext_resource type="Script" uid="uid://taelj6ssdbfk" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_doi.gd" id="1_s2fch"]
+[ext_resource type="Script" uid="uid://bg8wul2h3m1aq" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/free_draw_line2d.gd" id="2_0pnl5"]
 
 [node name="PivotalPointsDoi" type="Node2D" unique_id=1557395610]
 script = ExtResource("1_s2fch")
@@ -18,5 +19,10 @@ theme_override_font_sizes/font_size = 50
 text = "Sign It!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Line2D" type="Line2D" parent="." unique_id=2074963314]
+width = 2.0
+default_color = Color(0, 0, 0, 1)
+script = ExtResource("2_0pnl5")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
