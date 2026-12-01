@@ -167,7 +167,11 @@ _data = {
 &"wobble": SubResource("Animation_syrl7")
 }
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(20, 16)
+
 [node name="Citizen" type="CharacterBody2D" unique_id=1920521262 node_paths=PackedStringArray("citizen") groups=["Available Citizen", "Citizen"]]
+collision_mask = 0
 motion_mode = 1
 script = ExtResource("1_kir5p")
 citizen = NodePath("Wobble Pivot Point/Citizen")
@@ -185,5 +189,9 @@ scale = Vector2(0.345, 0.345)
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=546860031]
 target_desired_distance = 60.0
 avoidance_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=779834731]
+position = Vector2(0, -7)
+shape = SubResource("RectangleShape2D_yf5fn")
 
 [connection signal="target_reached" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_target_reached"]

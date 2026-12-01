@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://crqm50076swh5"]
+
+[ext_resource type="Script" uid="uid://dy3mbo33nw5wn" path="res://Badge Work/Voting and Elections/Town/house_controller.gd" id="1_xi31d"]
+[ext_resource type="Texture2D" uid="uid://biahqbk5kwwt" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_1.png" id="2_mtg4x"]
+[ext_resource type="Texture2D" uid="uid://c5u7c8h2k547u" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_2.png" id="3_52d37"]
+[ext_resource type="Texture2D" uid="uid://7vt4opsbu74u" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_3.png" id="4_8bbhm"]
+[ext_resource type="Texture2D" uid="uid://ddde8tou5ndhg" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_1png(1).png" id="5_fvdiw"]
+[ext_resource type="Texture2D" uid="uid://waxarpyajp2r" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_1png.png" id="6_cooka"]
+[ext_resource type="Texture2D" uid="uid://64m6e8ldm3ko" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_2.png" id="7_vmnbe"]
+[ext_resource type="Texture2D" uid="uid://g25cnyns2tqj" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_3.png" id="8_hv6h0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_mtg4x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_52d37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8bbhm")
+}],
+"loop": 1,
+"name": &"random chimney house",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_fvdiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cooka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vmnbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hv6h0")
+}],
+"loop": 1,
+"name": &"random house",
+"speed": 5.0
+}]
+
+[node name="House" type="Node2D" unique_id=923107217 groups=["Building", "House"]]
+script = ExtResource("1_xi31d")
+
+[node name="House Sprites" type="AnimatedSprite2D" parent="." unique_id=1473108817]
+position = Vector2(14.999999, 14.999999)
+scale = Vector2(0.344, 0.344)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"random chimney house"
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="." unique_id=648482677]
+position = Vector2(15, 15)
+vertices = PackedVector2Array(-73, -27, 42, -26, 44, 14, -73, 15)
+affect_navigation_mesh = true
+carve_navigation_mesh = true

@@ -8,6 +8,5 @@ func _ready() -> void:
 	event_queue = [
 		town_events.clean_trees, 
 		town_events.clean_lake, 
-		func():
-			town_variables.add_happiness(-2)
+		town_variables.add_happiness.bind(-2)
 			]

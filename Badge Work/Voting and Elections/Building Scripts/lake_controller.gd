@@ -23,3 +23,21 @@ func fade_out_dirty_lake():
 	var duration = 2
 	var alpha_tween := Utilities.reset_tween(create_tween(), self)
 	alpha_tween.tween_property(dirty_lake, "self_modulate:a", 0, duration).from(1)
+
+
+func _on_happiness_controller_body_entered(body: Node2D) -> void:
+	if body is CitizenController:
+		var citizen: CitizenController = body
+		if not town_checks.dirty_lake:
+			citizen.rand_happiness += 1
+		else:
+			citizen.rand_happiness -= 1
+
+
+func _on_happiness_controller_body_exited(body: Node2D) -> void:
+	if body is CitizenController:
+		var citizen: CitizenController = body
+		if not town_checks.dirty_lake:
+			citizen.rand_happiness -= 1
+		else:
+			citizen.rand_happiness += 1

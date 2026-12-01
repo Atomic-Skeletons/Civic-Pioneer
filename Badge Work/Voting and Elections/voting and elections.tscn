@@ -15,6 +15,7 @@
 [ext_resource type="Script" uid="uid://doljjad7hjdr5" path="res://Badge Work/Voting and Elections/Town/town_navigation_region.gd" id="7_01u81"]
 [ext_resource type="Texture2D" uid="uid://tmdjsjdals6o" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Lake Dirty.png" id="7_4e643"]
 [ext_resource type="Texture2D" uid="uid://7vt4opsbu74u" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_3.png" id="7_janmq"]
+[ext_resource type="Script" uid="uid://categdy43h6s6" path="res://Badge Work/Voting and Elections/Town/building_spawning_controller.gd" id="7_ne1hv"]
 [ext_resource type="Texture2D" uid="uid://dsgrcrmoe2316" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Lake.png" id="7_qvq3v"]
 [ext_resource type="Script" uid="uid://cjxnq5t7fif0v" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_money_hospital_less_money_schools.gd" id="7_xkars"]
 [ext_resource type="Script" uid="uid://67v2l0inx2kn" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/build_community_tax_increase.gd" id="8_1gur6"]
@@ -29,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://64m6e8ldm3ko" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_2.png" id="10_05xo1"]
 [ext_resource type="Texture2D" uid="uid://dkxml8tst6an3" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Hospital Fancy.png" id="10_hk3q0"]
 [ext_resource type="Texture2D" uid="uid://g25cnyns2tqj" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_3.png" id="11_ehikg"]
+[ext_resource type="PackedScene" uid="uid://crqm50076swh5" path="res://Badge Work/Voting and Elections/Building Scripts/house.tscn" id="12_plu0b"]
 [ext_resource type="Script" uid="uid://bh8letn838n0m" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/minus_taxes_start_war.gd" id="16_syrl7"]
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
 [ext_resource type="Script" uid="uid://c6lv4jglobolw" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheap_rent_one_language.gd" id="18_yp86b"]
@@ -167,7 +169,8 @@ position = Vector2(554.00006, 258)
 scale = Vector2(0.64973426, 0.47769523)
 texture = ExtResource("6_ehikg")
 
-[node name="Building Positions" type="Node2D" parent="Citiy Map Mask/City Map" unique_id=1014821104]
+[node name="Building Positions" type="Node2D" parent="Citiy Map Mask/City Map" unique_id=1014821104 groups=["Building Positions"]]
+script = ExtResource("7_ne1hv")
 
 [node name="Marker2D" type="Marker2D" parent="Citiy Map Mask/City Map/Building Positions" unique_id=1626229110]
 position = Vector2(-566.3855, -96.29571)
@@ -212,6 +215,7 @@ position = Vector2(307.81805, 106.762634)
 position = Vector2(509.43896, 104.66925)
 
 [node name="Town" type="Node2D" parent="Citiy Map Mask/City Map" unique_id=397002361]
+unique_name_in_owner = true
 y_sort_enabled = true
 position = Vector2(-1065.0509, -793.3929)
 scale = Vector2(1.5390908, 2.093385)
@@ -228,7 +232,7 @@ script = ExtResource("8_6l022")
 starting_points = [NodePath("Marker2D"), NodePath("Marker2D2"), NodePath("Marker2D3"), NodePath("Marker2D4")]
 
 [node name="Node2D" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" unique_id=704035726]
-position = Vector2(195, 161)
+position = Vector2(191, 163)
 
 [node name="Normal Lake" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D" unique_id=755742857]
 unique_name_in_owner = true
@@ -247,6 +251,11 @@ vertices = PackedVector2Array(-107, -54, -78, -96, 8, -116, 53, -94, 87, -59, 94
 affect_navigation_mesh = true
 carve_navigation_mesh = true
 
+[node name="Happiness Controller" type="Area2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D" unique_id=1432833185]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D/Happiness Controller" unique_id=1148732592]
+polygon = PackedVector2Array(-63, 119, 24, 140, 136, 69, 124, -79, 34, -155, -110, -121, -169, -17, -117, 69)
+
 [node name="Marker2D" type="Marker2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" unique_id=797886956]
 position = Vector2(189, 165)
 
@@ -254,28 +263,15 @@ position = Vector2(189, 165)
 position = Vector2(183, 591)
 
 [node name="Marker2D3" type="Marker2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" unique_id=933135301]
-position = Vector2(1125, 601)
+position = Vector2(1179, 595)
 
 [node name="Marker2D4" type="Marker2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" unique_id=436289711]
 position = Vector2(1201, 162)
 
-[node name="House" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1395216922 groups=["House"]]
+[node name="House" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=923107217 instance=ExtResource("12_plu0b")]
 position = Vector2(891, 430)
-script = ExtResource("6_janmq")
 
-[node name="House Sprites" type="AnimatedSprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/House" unique_id=2118980396]
-position = Vector2(14.999999, 14.999999)
-scale = Vector2(0.344, 0.344)
-sprite_frames = SubResource("SpriteFrames_g4v7s")
-animation = &"random chimney house"
-
-[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/House" unique_id=676242060]
-position = Vector2(15, 15)
-vertices = PackedVector2Array(-73, -27, 42, -26, 44, 14, -73, 15)
-affect_navigation_mesh = true
-carve_navigation_mesh = true
-
-[node name="House2" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1928595125 groups=["House"]]
+[node name="House2" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1928595125 groups=["Building", "House"]]
 position = Vector2(1023, 429)
 script = ExtResource("6_janmq")
 
@@ -293,7 +289,7 @@ vertices = PackedVector2Array(-67, -25, 33, -24, 33, 9, -68, 9)
 affect_navigation_mesh = true
 carve_navigation_mesh = true
 
-[node name="Grocery Store" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=411164529 groups=["Grocery Store"]]
+[node name="Grocery Store" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=411164529 groups=["Building", "Grocery Store"]]
 position = Vector2(427, 332)
 
 [node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Grocery Store" unique_id=1160797426]
@@ -2013,6 +2009,8 @@ autowrap_mode = 2
 [connection signal="happiness_removed" from="Town Variables" to="CanvasLayer/GUI/Control" method="update_happiness_bar"]
 [connection signal="people_added" from="Town Variables" to="Citiy Map Mask/City Map/Town/Town Navigation Region/New Person Spawn Point" method="spawn_people"]
 [connection signal="people_removed" from="Town Variables" to="Citiy Map Mask/City Map/Town/Town Navigation Region/New Person Spawn Point" method="remove_citizens"]
+[connection signal="body_entered" from="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D/Happiness Controller" to="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" method="_on_happiness_controller_body_entered"]
+[connection signal="body_exited" from="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D/Happiness Controller" to="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" method="_on_happiness_controller_body_exited"]
 [connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot Controller/CenterContainer" method="_on_toggle_ballot_pressed"]
 [connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot History Controller" method="_add_ballot_to_history"]
 [connection signal="pressed" from="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/CenterContainer/Pass Ballot Button" to="CanvasLayer/Ballot Controller" method="on_ballot_passed"]

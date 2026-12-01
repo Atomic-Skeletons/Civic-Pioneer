@@ -1,6 +1,7 @@
 class_name TownEvents
 extends Node
 @onready var town_checks: TownChecks = %"Town Checks"
+@onready var building_controller : BuildingController = $"../Citiy Map Mask/City Map/Building Positions"
 
 #region Hospital functions
 func fancy_hospital():
@@ -61,6 +62,8 @@ func add_lake():
 #endregion
 
 #region Home functions
+const HOUSE = preload("uid://crqm50076swh5")
+
 func oil_homes():
 	var houses = get_tree().get_nodes_in_group("House")
 	for i in ceil(houses.size()/2.):
@@ -69,7 +72,7 @@ func oil_homes():
 			house.oil_up()
 
 func more_homes():
-	pass
+	building_controller.spawn_building(HOUSE)
 
 func less_homes():
 	pass
