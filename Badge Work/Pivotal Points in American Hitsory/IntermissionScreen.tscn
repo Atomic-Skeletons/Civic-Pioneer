@@ -2,9 +2,15 @@
 
 [ext_resource type="Texture2D" uid="uid://cvxw7elxqu7a3" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/PivotalPointsTempArt/FullHeartTest.png" id="1_slym2"]
 [ext_resource type="Script" uid="uid://qq0rdi0cb0ck" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/intermission_controller.gd" id="1_vjlu7"]
+[ext_resource type="Texture2D" uid="uid://bhsoxcmm5k3ab" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/StockSnap_FPJBEFJE7H.jpg" id="2_wyv46"]
 
 [node name="IntermissionScreen" type="Node2D" unique_id=826097771]
 script = ExtResource("1_vjlu7")
+
+[node name="StockSnapFpjbefje7h" type="Sprite2D" parent="." unique_id=1450046450]
+position = Vector2(640, 336)
+scale = Vector2(0.21276598, 0.20717128)
+texture = ExtResource("2_wyv46")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2049230169]
 texture_filter = 1
@@ -43,20 +49,22 @@ wait_time = 3.0
 autostart = true
 
 [node name="ScoreDisplay" type="Label" parent="." unique_id=1394326946]
-offset_left = 548.0
-offset_top = 518.0
-offset_right = 712.0
-offset_bottom = 655.0
+offset_left = 552.0
+offset_top = 560.0
+offset_right = 716.0
+offset_bottom = 697.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 100
 text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ReadyText" type="Label" parent="." unique_id=205147458]
-offset_left = 372.0
-offset_top = 339.0
-offset_right = 891.0
-offset_bottom = 476.0
+offset_left = 376.0
+offset_top = 416.0
+offset_right = 895.0
+offset_bottom = 553.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 100
 text = "GO!!"
 horizontal_alignment = 1

@@ -1,6 +1,15 @@
 [gd_scene format=3 uid="uid://200fluhk1fuf"]
 
 [ext_resource type="Script" uid="uid://cggm4h7wiyhpq" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_cold_war.gd" id="1_2faxa"]
+[ext_resource type="Texture2D" uid="uid://bkvy7kfkcmnbx" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/BlueButton.png" id="2_5d3vf"]
+[ext_resource type="Texture2D" uid="uid://dgibkxlo6d30j" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Flag_of_the_United_States.svg" id="3_xr37n"]
+[ext_resource type="Texture2D" uid="uid://c1m8nf04tk3yw" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Flag_of_the_Soviet_Union.svg" id="4_30n6t"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8lycp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ht20e"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_37u2q"]
 
 [node name="PivotalPointsColdWar" type="Node2D" unique_id=1107935986]
 script = ExtResource("1_2faxa")
@@ -10,10 +19,14 @@ wait_time = 3.0
 autostart = true
 
 [node name="Button" type="Button" parent="." unique_id=1595445323]
-offset_left = 507.0
-offset_top = 321.0
-offset_right = 722.0
-offset_bottom = 536.0
+offset_left = 360.0
+offset_top = 272.0
+offset_right = 868.0
+offset_bottom = 648.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_8lycp")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ht20e")
+theme_override_styles/hover = SubResource("StyleBoxTexture_37u2q")
+icon = ExtResource("2_5d3vf")
 
 [node name="Label" type="Label" parent="." unique_id=464423821]
 offset_left = 474.0
@@ -24,6 +37,16 @@ theme_override_font_sizes/font_size = 50
 text = "Don't Push!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="FlagOfTheUnitedStates" type="Sprite2D" parent="." unique_id=689322744]
+position = Vector2(224, 136)
+scale = Vector2(0.2973077, 0.2973077)
+texture = ExtResource("3_xr37n")
+
+[node name="FlagOfTheSovietUnion" type="Sprite2D" parent="." unique_id=406835908]
+position = Vector2(1040, 144)
+scale = Vector2(0.32583332, 0.32583332)
+texture = ExtResource("4_30n6t")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
