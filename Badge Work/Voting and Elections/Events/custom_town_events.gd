@@ -14,7 +14,6 @@ func choose_custom_event():
 	
 
 #region Event Functions
-@onready var normal_hospital: Sprite2D = %"Normal Hospital"
 # sick people leaving the town
 func sick_people():
 	if (not town_checks.fancy_hospital and 

@@ -19,7 +19,7 @@ func add_happiness(amount: int):
 	if amount > 0:
 		happiness_added.emit(amount)
 	elif amount < 0:
-		happiness_removed.emit(abs(amount))
+		happiness_removed.emit(amount)
 
 func add_people(amount: int):
 	var new_people = people + amount

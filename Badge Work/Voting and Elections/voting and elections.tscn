@@ -378,7 +378,7 @@ layout_mode = 0
 offset_left = 25.0
 offset_top = 154.0
 offset_right = 65.0
-offset_bottom = 629.0
+offset_bottom = 747.0
 theme_override_constants/separation = 0
 
 [node name="Happiness Bar" type="TextureProgressBar" parent="CanvasLayer/GUI/Control/Happiness Bar Holder" unique_id=1756297230]
@@ -402,7 +402,6 @@ step = 0.1
 value = 2.1
 fill_mode = 2
 nine_patch_stretch = true
-texture_under = SubResource("GradientTexture2D_2vl3h")
 texture_progress = SubResource("GradientTexture2D_05xo1")
 
 [node name="Happiness Change Indicator" type="RichTextLabel" parent="CanvasLayer/GUI/Control" unique_id=970334812]
@@ -421,14 +420,14 @@ scroll_active = false
 autowrap_mode = 0
 vertical_alignment = 1
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/GUI/Control" unique_id=782892192]
+[node name="People Amount Holder" type="VBoxContainer" parent="CanvasLayer/GUI/Control" unique_id=782892192]
 layout_mode = 0
 offset_left = 81.0
-offset_top = 535.0
+offset_top = 416.0
 offset_right = 134.0
-offset_bottom = 630.0
+offset_bottom = 511.0
 
-[node name="People Amount" type="Label" parent="CanvasLayer/GUI/Control/VBoxContainer2" unique_id=1720600366]
+[node name="People Amount" type="Label" parent="CanvasLayer/GUI/Control/People Amount Holder" unique_id=1720600366]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 6
@@ -437,7 +436,29 @@ text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer/GUI/Control/VBoxContainer2" unique_id=1507130036]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/GUI/Control/People Amount Holder" unique_id=1507130036]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("22_05xo1")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Building Amount Holder" type="VBoxContainer" parent="CanvasLayer/GUI/Control" unique_id=1972743786]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 230.0
+offset_right = 134.0
+offset_bottom = 325.0
+
+[node name="Building Amount" type="Label" parent="CanvasLayer/GUI/Control/Building Amount Holder" unique_id=1517460107]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 25
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/GUI/Control/Building Amount Holder" unique_id=1712300569]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("22_05xo1")
