@@ -26,6 +26,7 @@
 [ext_resource type="Script" uid="uid://divxobgy2kf4h" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/college_free_companies_turn_down.gd" id="10_2vl3h"]
 [ext_resource type="Texture2D" uid="uid://dkxml8tst6an3" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Hospital Fancy.png" id="10_hk3q0"]
 [ext_resource type="AudioStream" uid="uid://8v0lovbq4gn7" path="res://Badge Work/Voting and Elections/Audio/SFX/SFX_Building.wav" id="10_qyv3g"]
+[ext_resource type="AudioStream" uid="uid://cccwwpevwq82c" path="res://Badge Work/Voting and Elections/Audio/SFX/SFX_Building_TWO.wav" id="11_35bgv"]
 [ext_resource type="PackedScene" uid="uid://crqm50076swh5" path="res://Badge Work/Voting and Elections/Building Scripts/house.tscn" id="12_plu0b"]
 [ext_resource type="Script" uid="uid://bh8letn838n0m" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/minus_taxes_start_war.gd" id="16_syrl7"]
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
@@ -150,6 +151,11 @@ texture = ExtResource("6_ehikg")
 script = ExtResource("7_ne1hv")
 
 [node name="Audio" type="Node" parent="Citiy Map Mask/City Map/Building Positions" unique_id=1279818834]
+
+[node name="SfxBuildingTwo" type="AudioStreamPlayer" parent="Citiy Map Mask/City Map/Building Positions/Audio" unique_id=866734701]
+stream = ExtResource("11_35bgv")
+volume_db = 24.0
+autoplay = true
 
 [node name="SfxBuilding" type="AudioStreamPlayer" parent="Citiy Map Mask/City Map/Building Positions/Audio" unique_id=96935970]
 stream = SubResource("AudioStreamRandomizer_qyv3g")
@@ -723,6 +729,28 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Button18" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=65569980]
+custom_minimum_size = Vector2(250, 300)
+layout_mode = 2
+theme_override_font_sizes/font_size = 29
+autowrap_mode = 2
+script = ExtResource("28_ywet3")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button18" unique_id=200728493]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "[color=green]Each day a random citizen wins $400, [color=red]but two other citizens pay $200"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
 unique_name_in_owner = true
 layout_mode = 0
@@ -970,28 +998,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 30
 bbcode_enabled = true
 text = "[color=green]Fruit trees are grown in public spaces, [color=red]but rent becomes more expensive"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button18" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=65569980]
-custom_minimum_size = Vector2(250, 300)
-layout_mode = 2
-theme_override_font_sizes/font_size = 29
-autowrap_mode = 2
-script = ExtResource("28_ywet3")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button18" unique_id=200728493]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
-bbcode_enabled = true
-text = "[color=green]Each day a random citizen wins $400, [color=red]but two other citizens pay $200"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
