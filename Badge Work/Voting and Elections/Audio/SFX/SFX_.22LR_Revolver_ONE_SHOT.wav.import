@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dg2hs0btrkc7m"
+path="res://.godot/imported/SFX_.22LR_Revolver_ONE_SHOT.wav-41f717d142839d936827fff00224d485.sample"
+
+[deps]
+
+source_file="res://Badge Work/Voting and Elections/Audio/SFX/SFX_.22LR_Revolver_ONE_SHOT.wav"
+dest_files=["res://.godot/imported/SFX_.22LR_Revolver_ONE_SHOT.wav-41f717d142839d936827fff00224d485.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

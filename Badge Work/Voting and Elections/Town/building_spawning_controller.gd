@@ -15,12 +15,18 @@ func _process(_delta: float) -> void:
 
 
 func spawn_building(building_scene: PackedScene):
-	var building : Node2D = building_scene.instantiate()
 	var spawn_point : Node2D = take_free_spawn_point()
+	if not spawn_point: return
+	
+	var building : Node2D = building_scene.instantiate()
 	
 	town.add_child(building)
 	
 	building.global_position = spawn_point.global_position
+	
+	var duration = .2
+	var tween := Utilities.reset_tween(create_tween(), self)
+	tween.tween_property(building, "global_scale", building.global_scale, duration).from(Vector2.ZERO)
 
 
 func take_free_spawn_point() -> Node2D:

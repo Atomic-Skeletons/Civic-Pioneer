@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cnwovoa1t5pr1"]
 
 [ext_resource type="Script" uid="uid://bx15pvb5ulk48" path="res://Badge Work/Voting and Elections/Town Info/town_controller.gd" id="1_35tyh"]
+[ext_resource type="Script" uid="uid://cidbh0v1mw8ub" path="res://Badge Work/Voting and Elections/Audio/audio_controller.gd" id="2_fkail"]
+[ext_resource type="AudioStream" uid="uid://d2o0ns86f4kal" path="res://Badge Work/Voting and Elections/Audio/Amb/AMB_Walla.wav" id="2_mc3wj"]
 [ext_resource type="Script" uid="uid://3r04emm6141e" path="res://Badge Work/Voting and Elections/Town Info/town_variables.gd" id="2_r5qlb"]
 [ext_resource type="Script" uid="uid://c32aflxfoureo" path="res://Badge Work/Voting and Elections/Town Info/town_events.gd" id="3_x02kr"]
 [ext_resource type="Script" uid="uid://lmpb7e01x706" path="res://Badge Work/Voting and Elections/Ballot/ballot_choice_controller.gd" id="4_3eps0"]
@@ -126,6 +128,13 @@ gradient = SubResource("Gradient_e0rjd")
 
 [node name="Town Controller" type="Node2D" unique_id=1314251985]
 script = ExtResource("1_35tyh")
+
+[node name="Audio Controller" type="Node" parent="." unique_id=1671426556]
+script = ExtResource("2_fkail")
+
+[node name="AmbWalla" type="AudioStreamPlayer" parent="Audio Controller" unique_id=981644195]
+stream = ExtResource("2_mc3wj")
+bus = &"SFX"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1460928222]
 offset_left = -16.0
