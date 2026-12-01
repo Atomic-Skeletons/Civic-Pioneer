@@ -35,7 +35,6 @@
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
 [ext_resource type="Script" uid="uid://c6lv4jglobolw" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheap_rent_one_language.gd" id="18_yp86b"]
 [ext_resource type="Script" uid="uid://4cbh0yde464p" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_rich_tax_more_coup_risk.gd" id="19_d7cqg"]
-[ext_resource type="Texture2D" uid="uid://re8s6bt4oxhh" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_1.png" id="19_x78tw"]
 [ext_resource type="Script" uid="uid://d3pxky03eq42w" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/anti_corruption_harsher_drug_laws.gd" id="20_nvi2e"]
 [ext_resource type="Script" uid="uid://bhhurrvbqt8om" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/less_ads_expensive_food.gd" id="21_t111m"]
 [ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="22_05xo1"]
@@ -44,6 +43,7 @@
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
 [ext_resource type="Script" uid="uid://clq5vuy4cqaax" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_labor_laws_less_jobs.gd" id="25_in2an"]
 [ext_resource type="Script" uid="uid://bv1dn770b6fo7" path="res://Badge Work/Voting and Elections/debug_controls.gd" id="25_ne1hv"]
+[ext_resource type="PackedScene" uid="uid://b4qvl2roi5wnd" path="res://Badge Work/Voting and Elections/Building Scripts/tree.tscn" id="25_plu0b"]
 [ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://Badge Work/Voting and Elections/UI/ui theme.tres" id="25_rv02b"]
 [ext_resource type="Script" uid="uid://dns1qbujveny1" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_less_food_variety.gd" id="26_mddu2"]
 [ext_resource type="Script" uid="uid://d1ghyfp3dxc6q" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_fruit_trees_higher_rent.gd" id="27_mh2vn"]
@@ -330,20 +330,8 @@ unique_name_in_owner = true
 position = Vector2(1256, 379)
 script = ExtResource("9_syrl7")
 
-[node name="Tree" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=600645799 groups=["House"]]
-y_sort_enabled = true
+[node name="Tree" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=140938577 instance=ExtResource("25_plu0b")]
 position = Vector2(1027, 330)
-
-[node name="Tree Sprite" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Tree" unique_id=1142234907]
-position = Vector2(5, -8)
-scale = Vector2(0.189, 0.189)
-texture = ExtResource("19_x78tw")
-
-[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Tree" unique_id=125452947]
-position = Vector2(5, -8)
-vertices = PackedVector2Array(-26, 0, 12, -2, 11, 22, -28, 22)
-affect_navigation_mesh = true
-carve_navigation_mesh = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=822260490]
 

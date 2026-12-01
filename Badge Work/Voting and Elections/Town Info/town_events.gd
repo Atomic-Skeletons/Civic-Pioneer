@@ -39,6 +39,11 @@ func dirty_park():
 #endregion
 
 #region Trees functions
+const TREE = preload("uid://b4qvl2roi5wnd")
+
+func add_tree():
+	building_controller.spawn_building(TREE)
+
 func dirty_trees():
 	pass
 
