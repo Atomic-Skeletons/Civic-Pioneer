@@ -15,6 +15,8 @@ var event_delay_seconds := 2
 var ballot_count = 0
 
 func _ready() -> void:
+	town_variables.happiness_added.connect(_on_happiness_changed)
+	town_variables.happiness_removed.connect(_on_happiness_changed)
 	#await get_tree().create_timer(1).timeout
 	start_next_ballot()
 
@@ -40,3 +42,10 @@ func start_time_pass():
 	event_tween.tween_interval(event_delay_seconds)
 	event_tween.tween_callback(event_queue_done)
 	ballot_count += 1
+
+func _on_happiness_changed(amount):
+	#Update citizen happiness
+	for citizen in get_tree().get_nodes_in_group("Citizen"):
+		#Converts -20 to 20 town happiness to 1 to 5 citizen base happiness
+		citizen.base_happiness = ((town_variables.happiness + town_variables.max_happiness)/8)+1
+		

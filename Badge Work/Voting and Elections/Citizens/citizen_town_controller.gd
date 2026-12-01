@@ -8,10 +8,36 @@ extends CharacterBody2D
 var pathfinding = false
 var leaving = false
 
+# Economic status. -1 to 1.
+var income_class = 0:
+	set(value):
+		income_class = value
+		citizen.income_outfit(value)
+		citizen.income_hat(value)
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
+
+# Main happiness value. 1 to 5.
+var base_happiness = 3:
+	set(value):
+		base_happiness = value
+		print("New base happiness: " + str(value))
+		print("New happiness: " + str(clamp(base_happiness + income_class + rand_happiness, 1, 5)))
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
+
+# Creates minor variation in mood across citizens. 1/3 citizens will be 1 mood level up or down.
+@onready var rand_happiness = randi_range(-3,3)/3:
+	set(value):
+		rand_happiness = value
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	citizen.randomize_outfit()
-	citizen.randomize_hat()
+	#citizen.randomize_outfit()
+	#citizen.randomize_hat()
+	income_class = randi_range(-5,5)/5
+	citizen.income_outfit(income_class)
+	citizen.income_hat(income_class)
+	citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
 	
 	# Randomize movement speeds
 	var random_scale = randf_range(0.9, 1.1)

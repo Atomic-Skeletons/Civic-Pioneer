@@ -26,6 +26,7 @@ func spawn_citizen():
 	
 	add_sibling(new_citizen)
 	new_citizen.global_position = global_position
+	#new_citizen.add_to_group("Citizen")
 	spawned_citizen.emit()
 
 func remove_citizens(amount: int):
