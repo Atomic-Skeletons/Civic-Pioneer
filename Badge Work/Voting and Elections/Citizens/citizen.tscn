@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://dmo0w6rw4yula" path="res://Badge Work/Voting and Elections/Citizens/Textures/Pants1.png" id="14_jw8b8"]
 [ext_resource type="Texture2D" uid="uid://dkuq0emxus167" path="res://Badge Work/Voting and Elections/Citizens/Textures/Bowtie.png" id="15_u5t1h"]
 [ext_resource type="Texture2D" uid="uid://b2bkx87cin4oa" path="res://Badge Work/Voting and Elections/Citizens/Textures/Undies.png" id="16_ehlpi"]
+[ext_resource type="Texture2D" uid="uid://rsqwpewxc0uq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Blicky.png" id="18_0sx5c"]
 
 [node name="Citizen" type="Node2D" unique_id=1087789938]
 script = ExtResource("1_7isy0")
@@ -103,3 +104,9 @@ texture = ExtResource("8_drepq")
 visible = false
 position = Vector2(-15, -77)
 texture = ExtResource("11_3n17b")
+
+[node name="Gun" type="Sprite2D" parent="." unique_id=1228095444]
+visible = false
+position = Vector2(54.89516, -2.75)
+scale = Vector2(1.3064516, 1.3064516)
+texture = ExtResource("18_0sx5c")

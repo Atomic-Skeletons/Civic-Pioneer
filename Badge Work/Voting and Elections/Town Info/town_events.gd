@@ -98,10 +98,12 @@ func less_ads():
 	pass
 
 func more_guns():
-	pass
-
+	for citizen in get_tree().get_nodes_in_group("Citizen"):
+		citizen.blicky_status = 1
+		
 func less_guns():
-	pass
+	for citizen in get_tree().get_nodes_in_group("Citizen"):
+		citizen.blicky_status = 0
 	
 func bigger_prison():
 	pass
