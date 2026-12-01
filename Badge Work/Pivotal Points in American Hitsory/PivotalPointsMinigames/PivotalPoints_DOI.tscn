@@ -2,21 +2,30 @@
 
 [ext_resource type="Script" uid="uid://taelj6ssdbfk" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_doi.gd" id="1_s2fch"]
 [ext_resource type="Script" uid="uid://bg8wul2h3m1aq" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/free_draw_line2d.gd" id="2_0pnl5"]
+[ext_resource type="Texture2D" uid="uid://dn0dbbuuc1i4r" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/DOI.png" id="2_gvvqh"]
 
 [node name="PivotalPointsDoi" type="Node2D" unique_id=1557395610]
 script = ExtResource("1_s2fch")
+
+[node name="Doi" type="Sprite2D" parent="." unique_id=1952552372]
+position = Vector2(1008, -472)
+scale = Vector2(1.6364003, 1.6364003)
+texture = ExtResource("2_gvvqh")
 
 [node name="Timer" type="Timer" parent="." unique_id=1891891135]
 wait_time = 3.0
 autostart = true
 
 [node name="Label" type="Label" parent="." unique_id=2102315783]
-offset_left = 514.0
-offset_top = 95.0
-offset_right = 677.0
-offset_bottom = 164.0
+offset_left = 56.0
+offset_top = 464.0
+offset_right = 587.0
+offset_bottom = 677.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 50
-text = "Sign It!"
+text = "Sign It!
+
+_________________________"
 horizontal_alignment = 1
 vertical_alignment = 1
 
