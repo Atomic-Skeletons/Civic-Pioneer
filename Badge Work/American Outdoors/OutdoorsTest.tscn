@@ -31,10 +31,11 @@ grow_vertical = 2
 [node name="CanvasLayer" type="CanvasLayer" parent="OutdoorsUI" unique_id=834132773]
 
 [node name="TextureRect" type="TextureRect" parent="OutdoorsUI/CanvasLayer" unique_id=1526251883]
-offset_left = 2.0
-offset_top = -2.0
-offset_right = 1277.0
-offset_bottom = 719.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("1_vwy87")
 expand_mode = 1
 
@@ -274,7 +275,11 @@ polygon = PackedVector2Array(-62, 102, -63, 88, -74, 78, -64, -124, 76, -87, 98,
 [node name="CameraController" type="Node2D" parent="." unique_id=825139644]
 
 [node name="Camera2D" type="Camera2D" parent="CameraController" unique_id=985578210]
-position = Vector2(644, 363)
+position = Vector2(640, 360)
+limit_left = 0
+limit_top = 0
+limit_right = 1280
+limit_bottom = 720
 script = ExtResource("16_b2tdv")
 
 [connection signal="mouse_entered" from="OutdoorScene/Flower" to="OutdoorScene/Flower" method="_on_mouse_entered"]
