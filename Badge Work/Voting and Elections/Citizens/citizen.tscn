@@ -52,52 +52,52 @@ texture = ExtResource("2_7isy0")
 
 [node name="Outfits" type="Node2D" parent="Body" unique_id=1680432562]
 
-[node name="Tie" type="Sprite2D" parent="Body/Outfits" unique_id=1896110516]
+[node name="Speedo" type="Sprite2D" parent="Body/Outfits" unique_id=2136893801]
 visible = false
-position = Vector2(-1, 21)
-texture = ExtResource("12_yb18x")
-
-[node name="Shirt1" type="Sprite2D" parent="Body/Outfits" unique_id=2069996560]
-visible = false
-position = Vector2(-3, 20)
-texture = ExtResource("13_2cco5")
+position = Vector2(-2, 38)
+texture = ExtResource("16_ehlpi")
 
 [node name="Pants1" type="Sprite2D" parent="Body/Outfits" unique_id=1912039903]
 visible = false
 position = Vector2(-1, 40)
 texture = ExtResource("14_jw8b8")
 
+[node name="Shirt1" type="Sprite2D" parent="Body/Outfits" unique_id=2069996560]
+visible = false
+position = Vector2(-3, 20)
+texture = ExtResource("13_2cco5")
+
+[node name="Tie" type="Sprite2D" parent="Body/Outfits" unique_id=1896110516]
+visible = false
+position = Vector2(-1, 21)
+texture = ExtResource("12_yb18x")
+
 [node name="Bowtie" type="Sprite2D" parent="Body/Outfits" unique_id=1964884923]
 visible = false
 position = Vector2(-3, 13)
 texture = ExtResource("15_u5t1h")
 
-[node name="Speedo" type="Sprite2D" parent="Body/Outfits" unique_id=2136893801]
-visible = false
-position = Vector2(-2, 38)
-texture = ExtResource("16_ehlpi")
-
 [node name="Hats" type="Node2D" parent="Body" unique_id=1124133016]
-
-[node name="Baseball Hat" type="Sprite2D" parent="Body/Hats" unique_id=332134203]
-visible = false
-position = Vector2(11, -64)
-texture = ExtResource("7_6by8u")
-
-[node name="Bowler Hat" type="Sprite2D" parent="Body/Hats" unique_id=1895595601]
-visible = false
-position = Vector2(-14, -70)
-texture = ExtResource("8_drepq")
 
 [node name="Flower Hat" type="Sprite2D" parent="Body/Hats" unique_id=1386553060]
 visible = false
 position = Vector2(6, -82)
 texture = ExtResource("9_st3hx")
 
+[node name="Baseball Hat" type="Sprite2D" parent="Body/Hats" unique_id=332134203]
+visible = false
+position = Vector2(11, -64)
+texture = ExtResource("7_6by8u")
+
 [node name="Spinner Hat" type="Sprite2D" parent="Body/Hats" unique_id=633127787]
 visible = false
 position = Vector2(-24, -75)
 texture = ExtResource("10_1c2cd")
+
+[node name="Bowler Hat" type="Sprite2D" parent="Body/Hats" unique_id=1895595601]
+visible = false
+position = Vector2(-14, -70)
+texture = ExtResource("8_drepq")
 
 [node name="Top Hat" type="Sprite2D" parent="Body/Hats" unique_id=365367367]
 visible = false

@@ -28,25 +28,75 @@ var color_palette = {
 	"lighttan": "ffeecf"
 }
 
+const NO_OUTFIT = 4
+const NO_HAT = 4
+
 #These functions need to be split up to be a bit more usable imo, can discuss this
-func randomize_outfit():
+func randomize_outfit(range_min := 0, range_max := $Body/Outfits.get_children().size() - 1, no_outfit := NO_OUTFIT):
 	# Gets all clothing sprites
 	var outfit_arr = $Body/Outfits.get_children()
 	# Hides all clothing sprites
 	for sprite in outfit_arr:
 		sprite.visible = false
-	# Chooses one random clothing sprite
-	var outfit_rand = outfit_arr[randi_range(0, outfit_arr.size() - 1)]
-	# Makes that sprite visible
-	outfit_rand.visible = true
-	# Randomizes that sprite's color from palette
-	$Body/Outfits.modulate = Color(color_palette.values().pick_random())
+	# Citizen can have no clothes
+	if randi_range(0,no_outfit) == 0:
+		# Chooses one random clothing sprite
+		var outfit_rand = outfit_arr[randi_range(range_min, range_max)]
+		# Makes that sprite visible
+		outfit_rand.visible = true
+		# Randomizes that sprite's color from palette
+		$Body/Outfits.modulate = Color(color_palette.values().pick_random())
 
 # Same process as randomize_outfit(), check that for comments
-func randomize_hat():
+func randomize_hat(range_min := 0, range_max := $Body/Hats.get_children().size() - 1, no_hat := NO_HAT):
 	var hat_arr = $Body/Hats.get_children()
 	for sprite in hat_arr:
 		sprite.visible = false
-	var hat_rand = hat_arr[randi_range(0, hat_arr.size() - 1)]
-	hat_rand.visible = true
-	$Body/Hats.modulate = Color(color_palette.values().pick_random())
+	if randi_range(0,no_hat) == 0:
+		var hat_rand = hat_arr[randi_range(range_min, range_max)]
+		hat_rand.visible = true
+		$Body/Hats.modulate = Color(color_palette.values().pick_random())
+
+func income_outfit(income):
+	#if income is String:
+		#if income == "high":
+			#randomize_outfit(2,4)
+		#elif income == "mid":
+			#randomize_outfit(1,3)
+		#elif income == "low":
+			#randomize_outfit(0,2)
+	#elif income is int:
+	if income == 1:
+		randomize_outfit(2,4,0)
+	elif income == 0:
+		randomize_outfit(1,2)
+	elif income == -1:
+		randomize_outfit(0,2)
+
+func income_hat(income):
+	#if income is String:
+		#if income == "high":
+			#randomize_hat(3,4)
+		#elif income == "mid":
+			#randomize_hat(1,2)
+		#elif income == "low":
+			#randomize_hat(0,1)
+	#elif income is int:
+	if income == 1:
+		randomize_hat(3,4,0)
+	elif income == 0:
+		randomize_hat(1,2)
+	elif income == -1:
+		randomize_hat(0,1)
+
+func update_face(manual):
+	var face_arr = $Body/Faces.get_children()
+	#if manual is String:
+		#for sprite in face_arr:
+			#sprite.visible = false
+			#if name == manual.capitalize():
+				#sprite.visible = true
+	#elif manual is int:
+	for sprite in face_arr:
+		sprite.visible = false
+	face_arr[manual-1].visible = true
