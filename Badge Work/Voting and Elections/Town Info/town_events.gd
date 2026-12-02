@@ -97,9 +97,16 @@ func more_ads():
 func less_ads():
 	pass
 
+var gun_freq = 0
+
 func more_guns():
+	gun_freq += 1
+	var i = 0
 	for citizen in get_tree().get_nodes_in_group("Citizen"):
 		citizen.blicky_status = 1
+		if i == 0:
+			citizen.citizen.spin_gun(randi_range(1,2))
+			i += 1
 		
 func less_guns():
 	for citizen in get_tree().get_nodes_in_group("Citizen"):
