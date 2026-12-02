@@ -394,28 +394,6 @@ texture = ExtResource("22_05xo1")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Building Amount Holder" type="VBoxContainer" parent="CanvasLayer/GUI/Control" unique_id=1972743786]
-layout_mode = 0
-offset_left = 81.0
-offset_top = 230.0
-offset_right = 134.0
-offset_bottom = 325.0
-
-[node name="Building Amount" type="Label" parent="CanvasLayer/GUI/Control/Building Amount Holder" unique_id=1517460107]
-layout_mode = 2
-size_flags_vertical = 6
-theme_override_font_sizes/font_size = 25
-text = "0"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer/GUI/Control/Building Amount Holder" unique_id=1712300569]
-layout_mode = 2
-size_flags_vertical = 3
-texture = ExtResource("22_05xo1")
-expand_mode = 1
-stretch_mode = 5
-
 [node name="Ballot Controller" type="Control" parent="CanvasLayer" unique_id=897316481]
 texture_filter = 1
 layout_mode = 3
@@ -440,26 +418,62 @@ theme_override_constants/margin_top = 150
 theme_override_constants/margin_right = 200
 theme_override_constants/margin_bottom = 150
 
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Ballot Controller/MarginContainer" unique_id=2093059861]
+layout_mode = 2
+color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer" unique_id=519185645]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Ballot Holder" type="HBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=275958992]
-unique_name_in_owner = true
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=1592849975]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=509411854]
+[node name="Button Holder" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1977229065]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.3
 
-[node name="CenterContainer2" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=183499022]
+[node name="Button" type="TextureButton" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Button Holder" unique_id=1582824661]
 layout_mode = 2
-size_flags_horizontal = 3
+size_flags_vertical = 3
+toggle_mode = true
 
-[node name="CenterContainer3" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=1615076557]
+[node name="Button2" type="Button" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Button Holder" unique_id=1835362852]
+layout_mode = 2
+size_flags_vertical = 3
+toggle_mode = true
+text = "checkmark"
+
+[node name="Button3" type="Button" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Button Holder" unique_id=1742820149]
+layout_mode = 2
+size_flags_vertical = 3
+toggle_mode = true
+text = "checkmark"
+
+[node name="Ballot Holder" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1433037626]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="CenterContainer" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Ballot Holder" unique_id=178039814]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CenterContainer2" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Ballot Holder" unique_id=494263219]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CenterContainer3" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Ballot Holder" unique_id=1738347029]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 
 [node name="CenterContainer" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=1295756033]
 layout_mode = 2

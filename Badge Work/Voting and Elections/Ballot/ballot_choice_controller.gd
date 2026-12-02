@@ -5,7 +5,7 @@ signal selected_ballot(ballot: BallotChoice)
 
 
 @onready var all_ballot_buttons: FlowContainer = %"All Ballot Buttons"
-@onready var ballot_holder: HBoxContainer = %"Ballot Holder"
+@onready var ballot_holder: Control = %"Ballot Holder"
 var current_ballot_choices : Array[BallotChoice] = []
 @onready var pass_ballot_button: Button = %"Pass Ballot Button"
 
@@ -36,6 +36,8 @@ func generate_ballot():
 		if not ballot_button: break
 		
 		ballot_button.reparent(child)
+		ballot_button.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		ballot_button.custom_minimum_size = Vector2.ZERO
 		
 		ballot_button.pressed.connect(on_ballot_choice_pressed.bind(ballot_button))
 		
@@ -54,13 +56,6 @@ func update_ballot_visuals():
 		return
 	else:
 		pass_ballot_button.disabled = false
-	
-	for ballot: BallotChoice in current_ballot_choices:
-		ballot.offset_transform_enabled = true
-		if ballot == selected_ballot_choice:
-			ballot.offset_transform_scale = lerp(ballot.offset_transform_scale, Vector2(1.2,1.2), .2)
-		else:
-			ballot.offset_transform_scale = lerp(ballot.offset_transform_scale, Vector2.ONE, .2)
 
 func on_ballot_passed():
 	town_controller.event_queue = selected_ballot_choice.event_queue
