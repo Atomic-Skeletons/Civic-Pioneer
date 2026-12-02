@@ -29,22 +29,22 @@ centered = false
 [node name="ANIMATED_ELEMENTS" type="Node" parent="SubViewportContainer/SubViewport" unique_id=1648460327]
 
 [node name="BromeliadAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=394407981 instance=ExtResource("2_jhx5l")]
-position = Vector2(3283, 1702)
+position = Vector2(721, 1160)
 
 [node name="CrocAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=862015891 instance=ExtResource("2_akh3w")]
-position = Vector2(3283, 1702)
+position = Vector2(5787, 2895)
 
 [node name="FalconAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=903625003 instance=ExtResource("4_d2c2p")]
-position = Vector2(3283, 1702)
+position = Vector2(3264, 452)
 
 [node name="MangroveAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_ds7db")]
-position = Vector2(3283, 1702)
+position = Vector2(1828, 2310)
 
 [node name="SpoonbillAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=944059372 instance=ExtResource("7_ncf6o")]
-position = Vector2(3283, 1702)
+position = Vector2(4634, 1627)
 
 [node name="AnoleAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("1_cs4cm")]
-position = Vector2(3283, 1702)
+position = Vector2(3510, 2021)
 
 [node name="SawgrassAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=686736624 instance=ExtResource("6_x0kon")]
 position = Vector2(3283, 1702)
