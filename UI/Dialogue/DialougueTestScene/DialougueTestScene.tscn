@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://byu0kw5eb5e0w"]
 
-[ext_resource type="PackedScene" uid="uid://coygrrc52yxcq" path="res://UI/Dialogue/DialougueTestScene/dialogue_library.tscn" id="1_oq4jw"]
+[ext_resource type="PackedScene" uid="uid://cgqd3htdpkcal" path="res://UI/Dialogue/DialougueTestScene/NewDialougueTest/dialogue_library.tscn" id="1_oq4jw"]
 
 [node name="DialougueTestScene" type="Node2D" unique_id=1667752005]
 

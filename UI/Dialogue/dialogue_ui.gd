@@ -35,6 +35,9 @@ func set_to_ready():
 func _process(delta: float) -> void:
 	pass
 
+func name_character(name):
+	name_label.text = name
+
 func hide_textbox():
 	print("hide")
 	dialogue_label.text = ""
