@@ -8,7 +8,8 @@ extends Node2D
 var answer_key = {
 	"No, I'm not a commie." : 0,
 	"Yes, I'm a commie." : 0,
-	"A friend of mine is a commie." : 0
+	"A friend of mine is a commie." : 0,
+	"What's wrong with being a commie." : 0
 	
 }
 

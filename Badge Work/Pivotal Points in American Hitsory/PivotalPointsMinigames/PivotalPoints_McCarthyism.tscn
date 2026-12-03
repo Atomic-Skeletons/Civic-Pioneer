@@ -35,15 +35,18 @@ size_flags_vertical = 4
 
 [node name="Button1" type="Button" parent="VBoxContainer" unique_id=1586159544]
 layout_mode = 2
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 30
+alignment = 0
 
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=1481059460]
 layout_mode = 2
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 30
+alignment = 0
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=1843624653]
 layout_mode = 2
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 30
+alignment = 0
 
 [node name="Label" type="Label" parent="." unique_id=1606607812]
 offset_left = 377.0
