@@ -1,6 +1,7 @@
 extends Node
 
 
+@onready var town_variables: TownVariables = %"Town Variables"
 
 @onready var ballot_controller: BallotController = $"../../Ballot Controller"
 @onready var bar_controller: BarController = $"../Control"
@@ -16,3 +17,6 @@ func _input(event: InputEvent) -> void:
 			bar_controller.show_happiness_change_indicator(randi_range(-5, 5))
 		if event.keycode == KEY_B:
 			building_controller.spawn_building(HOUSE)
+		if event.keycode == KEY_MINUS:
+			town_variables.add_happiness(-10)
+		

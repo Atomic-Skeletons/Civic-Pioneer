@@ -28,6 +28,8 @@ var color_palette = {
 	"lighttan": "ffeecf"
 }
 
+@onready var anim_player = $AnimationPlayer
+
 const NO_OUTFIT = 4
 const NO_HAT = 4
 
@@ -102,4 +104,14 @@ func update_face(manual):
 	face_arr[manual-1].visible = true
 
 func update_gun(manual):
-	$Gun.visible = manual
+	$GunPivot/Gun.visible = manual
+
+func spin_gun(manual):
+	if manual == 1:
+		anim_player.play("spin_gun_intro1")
+		anim_player.queue("spin_gun1")
+	elif manual == 2:
+		anim_player.play("spin_gun_intro2")
+		anim_player.queue("spin_gun2")
+	elif manual == 0:
+		anim_player.stop()
