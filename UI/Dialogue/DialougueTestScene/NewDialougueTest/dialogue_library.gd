@@ -68,10 +68,15 @@ func get_text_array(res):
 func dialogue():
 	#if !Global.TextboxOpen:chatbox.set_to_ready()
 	if !text_queue.is_empty(): 
+		#NAME TAG CHECK
 		if text_queue[0].contains("<Name>"):
 			var temp_array = text_queue[0].split(">")
 			character_name = temp_array[1]
 			chatbox.name_character(character_name)
 			text_queue.pop_front()
+		#NORMAL DIALOUGUE
 		chatbox.add_text(text_queue[0]);text_queue.pop_front();print(str(text_queue))
+		return true
+	else:
+		return false # use if !dialougue in the code to see you need to get a new file 
 	
