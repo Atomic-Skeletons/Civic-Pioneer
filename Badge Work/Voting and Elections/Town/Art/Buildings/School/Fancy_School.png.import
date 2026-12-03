@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l3rrafp0sxsk"
-path="res://.godot/imported/School-Photoroom.png-e421962b299a8bade6c96e32ade13588.ctex"
+uid="uid://bq0udn4f7ybbb"
+path="res://.godot/imported/Fancy_School.png-c208c0404a5d3dfcf4c27b6b4b86c684.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Badge Work/Voting and Elections/Town/Art/Buildings/School-Photoroom.png"
-dest_files=["res://.godot/imported/School-Photoroom.png-e421962b299a8bade6c96e32ade13588.ctex"]
+source_file="res://Badge Work/Voting and Elections/Town/Art/Buildings/School/Fancy_School.png"
+dest_files=["res://.godot/imported/Fancy_School.png-c208c0404a5d3dfcf4c27b6b4b86c684.ctex"]
 
 [params]
 

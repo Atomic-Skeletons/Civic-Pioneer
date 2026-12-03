@@ -32,7 +32,10 @@
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
 [ext_resource type="Script" uid="uid://c6lv4jglobolw" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheap_rent_one_language.gd" id="18_yp86b"]
 [ext_resource type="Script" uid="uid://4cbh0yde464p" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_rich_tax_more_coup_risk.gd" id="19_d7cqg"]
+[ext_resource type="Texture2D" uid="uid://l3rrafp0sxsk" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/School/School-Photoroom.png" id="19_rv02b"]
 [ext_resource type="Script" uid="uid://d3pxky03eq42w" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/anti_corruption_harsher_drug_laws.gd" id="20_nvi2e"]
+[ext_resource type="Texture2D" uid="uid://d3q3ci8tbwate" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/School/Fancy_School2.png" id="20_plu0b"]
+[ext_resource type="Texture2D" uid="uid://c2niykvawd5y3" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/School/Rundown_School.png" id="21_mc3wj"]
 [ext_resource type="Script" uid="uid://bhhurrvbqt8om" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/less_ads_expensive_food.gd" id="21_t111m"]
 [ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="22_05xo1"]
 [ext_resource type="Script" uid="uid://clajfvi5w7h14" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheaper_food_more_guns.gd" id="22_jcffi"]
@@ -275,6 +278,32 @@ vertices = PackedVector2Array(-44, -21, 43, -20, 42, 50, -47, 50)
 affect_navigation_mesh = true
 carve_navigation_mesh = true
 
+[node name="School" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1326517015]
+position = Vector2(423, 536)
+
+[node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=1018517690]
+position = Vector2(10.999999, 0)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("19_rv02b")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=818902056]
+visible = false
+position = Vector2(11.999999, -4.9999995)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("20_plu0b")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=1711990759]
+visible = false
+position = Vector2(26.999998, -14.999998)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("21_mc3wj")
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=1239963091]
+position = Vector2(0, -17)
+vertices = PackedVector2Array(-66, -5, 108, -4, 107, 45, -65, 45)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+
 [node name="Hospital" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=39884268 groups=["Lake"]]
 y_sort_enabled = true
 position = Vector2(786, 224)
@@ -424,6 +453,7 @@ theme_override_constants/margin_right = 200
 theme_override_constants/margin_bottom = 150
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer/Ballot Controller/MarginContainer" unique_id=2093059861]
+visible = false
 layout_mode = 2
 color = Color(0.015686275, 0.13725491, 0.22745098, 1)
 
@@ -438,17 +468,17 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 10
 
-[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=997409119]
+[node name="CenterContainer" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=63886193]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="CenterContainer2" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=227904075]
+[node name="CenterContainer2" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=1926714169]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="CenterContainer3" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=1580145242]
+[node name="CenterContainer3" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=1695733221]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
