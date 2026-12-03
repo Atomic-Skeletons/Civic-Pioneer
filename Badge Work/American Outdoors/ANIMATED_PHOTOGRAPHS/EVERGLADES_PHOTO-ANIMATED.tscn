@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://da68y2wej220f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/ANOLE_anim.tscn" id="7_4ar06"]
 [ext_resource type="PackedScene" uid="uid://bt3pwt0sk3ygs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SAWGRASS_anim.tscn" id="8_6cf1o"]
 [ext_resource type="Script" uid="uid://vc2u5ffkvely" path="res://Badge Work/American Outdoors/camera_2.gd" id="9_7d4vu"]
-[ext_resource type="Texture2D" uid="uid://xnopckmy1dh5" path="res://Badge Work/American Outdoors/PlaceholderAssets/border_TEST-pixelart-UI_icon.jpg.png" id="10_7d4vu"]
+[ext_resource type="Texture2D" uid="uid://bkvkqnuydc22r" path="res://Badge Work/American Outdoors/FINAL_Assets/PICTUREFRAME_middlelayer/everglade-PHOTOFRAME_final-everglades01.png" id="10_7d4vu"]
 
 [node name="AmericanOutdoors" type="Control" unique_id=1147017361]
 layout_mode = 3
@@ -21,16 +21,16 @@ grow_vertical = 2
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=70214060]
 layout_mode = 0
-offset_left = 55.0
-offset_top = 102.0
-offset_right = 1223.0
-offset_bottom = 625.0
+offset_left = 100.0
+offset_top = 80.0
+offset_right = 1180.0
+offset_bottom = 640.0
 stretch = true
 
 [node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1575165053]
 transparent_bg = true
 handle_input_locally = false
-size = Vector2i(1168, 523)
+size = Vector2i(1080, 560)
 size_2d_override = Vector2i(6564, 3404)
 size_2d_override_stretch = true
 render_target_update_mode = 4
