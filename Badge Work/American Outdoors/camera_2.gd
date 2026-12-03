@@ -9,5 +9,5 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_WHEEL_UP):
-		pass
-	if Input.is_mouse_button_pressed()
+		zoom -= Vector2(.1, .1)
+	#if Input.is_mouse_button_pressed()

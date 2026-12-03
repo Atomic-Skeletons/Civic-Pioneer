@@ -8,43 +8,74 @@
 [ext_resource type="PackedScene" uid="uid://cb7lta8d2h4gb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SPOONBILL_anim.tscn" id="6_xvmk2"]
 [ext_resource type="PackedScene" uid="uid://da68y2wej220f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/ANOLE_anim.tscn" id="7_4ar06"]
 [ext_resource type="PackedScene" uid="uid://bt3pwt0sk3ygs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SAWGRASS_anim.tscn" id="8_6cf1o"]
-[ext_resource type="Script" uid="uid://bf1a46fdcasra" path="res://Badge Work/American Outdoors/Camera.gd" id="9_cxasg"]
+[ext_resource type="Script" uid="uid://vc2u5ffkvely" path="res://Badge Work/American Outdoors/camera_2.gd" id="9_7d4vu"]
+[ext_resource type="Texture2D" uid="uid://xnopckmy1dh5" path="res://Badge Work/American Outdoors/PlaceholderAssets/border_TEST-pixelart-UI_icon.jpg.png" id="10_7d4vu"]
 
-[node name="AmericanOutdoors" type="Node2D" unique_id=354968399]
+[node name="AmericanOutdoors" type="Control" unique_id=1147017361]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="photograph_bg" type="Sprite2D" parent="." unique_id=424652665]
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=70214060]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 102.0
+offset_right = 1223.0
+offset_bottom = 625.0
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1575165053]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1168, 523)
+size_2d_override = Vector2i(6564, 3404)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="photograph_bg" type="Sprite2D" parent="SubViewportContainer/SubViewport" unique_id=424652665]
 texture = ExtResource("1_j2hxh")
 centered = false
 
-[node name="ANIMATED_ELEMENTS" type="Node2D" parent="." unique_id=1215149836]
+[node name="ANIMATED_ELEMENTS" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=1215149836]
 
-[node name="BromeliadAnim" parent="ANIMATED_ELEMENTS" unique_id=394407981 instance=ExtResource("2_cxasg")]
+[node name="BromeliadAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=394407981 instance=ExtResource("2_cxasg")]
 position = Vector2(721, 1160)
 
-[node name="CrocAnim" parent="ANIMATED_ELEMENTS" unique_id=862015891 instance=ExtResource("3_7d4vu")]
+[node name="CrocAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=862015891 instance=ExtResource("3_7d4vu")]
 position = Vector2(5787, 2895)
 
-[node name="FalconAnim" parent="ANIMATED_ELEMENTS" unique_id=903625003 instance=ExtResource("4_b2500")]
+[node name="FalconAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=903625003 instance=ExtResource("4_b2500")]
 position = Vector2(3264, 452)
 
-[node name="MangroveAnim" parent="ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_nm414")]
+[node name="MangroveAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_nm414")]
 position = Vector2(1828, 2310)
 
-[node name="SpoonbillAnim" parent="ANIMATED_ELEMENTS" unique_id=944059372 instance=ExtResource("6_xvmk2")]
+[node name="SpoonbillAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=944059372 instance=ExtResource("6_xvmk2")]
 position = Vector2(4634, 1627)
 
-[node name="AnoleAnim" parent="ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("7_4ar06")]
+[node name="AnoleAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("7_4ar06")]
 position = Vector2(3510, 2021)
 
-[node name="SawgrassAnim" parent="ANIMATED_ELEMENTS" unique_id=686736624 instance=ExtResource("8_6cf1o")]
+[node name="SawgrassAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=686736624 instance=ExtResource("8_6cf1o")]
 position = Vector2(3283, 1702)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1044876543]
+[node name="Camera2D" type="Camera2D" parent="SubViewportContainer/SubViewport" unique_id=1044876543]
 position = Vector2(3401, 1543)
-zoom = Vector2(0.21, 0.21)
 limit_left = 0
 limit_top = 0
 limit_right = 6564
 limit_bottom = 3404
-script = ExtResource("9_cxasg")
-min_zoom = 0.2
+script = ExtResource("9_7d4vu")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1381062867]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_7d4vu")
+expand_mode = 1
