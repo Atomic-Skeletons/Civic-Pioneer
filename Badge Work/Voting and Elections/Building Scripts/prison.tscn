@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://brssi4pxohk0s"]
+
+[ext_resource type="Script" uid="uid://d0ashb4ect8pa" path="res://Badge Work/Voting and Elections/Building Scripts/happiness_controller.gd" id="2_ly567"]
+[ext_resource type="Texture2D" uid="uid://da18bl3ju6vsv" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Jail_alt.png" id="2_wp35f"]
+
+[node name="Prison" type="Node2D" unique_id=923107217]
+
+[node name="Normal Prison" type="Sprite2D" parent="." unique_id=932598477]
+position = Vector2(14.999999, 14.999999)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("2_wp35f")
+
+[node name="Bigger Prison" type="Sprite2D" parent="." unique_id=1976475474]
+position = Vector2(14.999999, 14.999999)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("2_wp35f")
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="." unique_id=648482677]
+position = Vector2(15, 15)
+vertices = PackedVector2Array(-95, -16, 106, -15, 107, 27, -97, 25)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+
+[node name="Happiness Controller" type="Area2D" parent="." unique_id=1082698226]
+script = ExtResource("2_ly567")
+happiness_impact = -1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Happiness Controller" unique_id=199312478]
+polygon = PackedVector2Array(-84, -95, 117, -95, 157, 51, -120, 51)
