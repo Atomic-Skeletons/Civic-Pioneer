@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://j2udsvy8mb0"]
+
+[ext_resource type="Texture2D" uid="uid://cwpepw4tx6e74" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_thermalpool-biome_highres_yellowstone.jpg" id="1_rp3h4"]
+[ext_resource type="PackedScene" uid="uid://bqo3u1sglkuis" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/TIGERBEETLE_anim.tscn" id="2_l37f1"]
+[ext_resource type="PackedScene" uid="uid://b8xw5aggigyrj" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/BEAR_anim.tscn" id="3_pimw1"]
+[ext_resource type="PackedScene" uid="uid://blo8xu7m0h53l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/BISON_anim.tscn" id="4_pskru"]
+[ext_resource type="PackedScene" uid="uid://ckvdh3e0lxwao" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/CORALROOT_anim.tscn" id="5_582dj"]
+[ext_resource type="PackedScene" uid="uid://c7d5i46yf8r32" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/COYOTE_anim.tscn" id="6_7nekr"]
+[ext_resource type="PackedScene" uid="uid://chm5upxyj5pl8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/EAGLE_anim.tscn" id="7_bqrv1"]
+[ext_resource type="PackedScene" uid="uid://cvcu4fg0jbcsd" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/ELK_anim.tscn" id="8_fh3ic"]
+[ext_resource type="PackedScene" uid="uid://bjrcdvyh4d26k" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/GROUNDSEL_anim.tscn" id="9_t6gb3"]
+[ext_resource type="PackedScene" uid="uid://bjwl2itlfobsp" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/JUNIPER_anim.tscn" id="10_sbsdv"]
+[ext_resource type="PackedScene" uid="uid://v7ooib5ingpb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/SULPHURFLOWER_anim.tscn" id="11_mpu2k"]
+[ext_resource type="Script" uid="uid://bf1a46fdcasra" path="res://Badge Work/American Outdoors/Camera.gd" id="12_l37f1"]
+
+[node name="AmericanOutdoors" type="Node2D" unique_id=354968399]
+
+[node name="photograph_bg" type="Sprite2D" parent="." unique_id=424652665]
+texture = ExtResource("1_rp3h4")
+centered = false
+
+[node name="ANIMATED_ELEMENTS" type="Node" parent="." unique_id=1648460327]
+
+[node name="TigerbeetleAnim" parent="ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("2_l37f1")]
+position = Vector2(6233, 3371)
+
+[node name="BearAnim" parent="ANIMATED_ELEMENTS" unique_id=1377528547 instance=ExtResource("3_pimw1")]
+position = Vector2(4285, 1184)
+
+[node name="BisonAnim" parent="ANIMATED_ELEMENTS" unique_id=886937222 instance=ExtResource("4_pskru")]
+position = Vector2(621, 1672)
+
+[node name="CoralrootAnim" parent="ANIMATED_ELEMENTS" unique_id=298294658 instance=ExtResource("5_582dj")]
+position = Vector2(2151, 1119)
+
+[node name="CoyoteAnim" parent="ANIMATED_ELEMENTS" unique_id=1061981162 instance=ExtResource("6_7nekr")]
+position = Vector2(5921, 948)
+
+[node name="EagleAnim" parent="ANIMATED_ELEMENTS" unique_id=263070903 instance=ExtResource("7_bqrv1")]
+position = Vector2(7130, 116)
+
+[node name="ElkAnim" parent="ANIMATED_ELEMENTS" unique_id=248924122 instance=ExtResource("8_fh3ic")]
+position = Vector2(1368, 994)
+
+[node name="GroundselAnim" parent="ANIMATED_ELEMENTS" unique_id=1431249363 instance=ExtResource("9_t6gb3")]
+position = Vector2(1014, 3730)
+
+[node name="JuniperAnim" parent="ANIMATED_ELEMENTS" unique_id=1483087495 instance=ExtResource("10_sbsdv")]
+position = Vector2(6923, 2856)
+
+[node name="SulphurflowerAnim" parent="ANIMATED_ELEMENTS" unique_id=944771843 instance=ExtResource("11_mpu2k")]
+position = Vector2(6431, 1458)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1168207078]
+position = Vector2(3401, 1543)
+zoom = Vector2(0.21, 0.21)
+limit_left = 0
+limit_top = 0
+limit_right = 6564
+limit_bottom = 3404
+script = ExtResource("12_l37f1")
+min_zoom = 0.2

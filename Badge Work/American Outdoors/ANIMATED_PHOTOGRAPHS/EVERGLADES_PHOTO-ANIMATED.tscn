@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://rryno8f454tu"]
+
+[ext_resource type="Texture2D" uid="uid://d08ys0iqxre53" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_mangrove-biome_highres_everglades.jpg" id="1_j2hxh"]
+[ext_resource type="PackedScene" uid="uid://c0iyjkmochfs8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/BROMELIAD_anim.tscn" id="2_cxasg"]
+[ext_resource type="PackedScene" uid="uid://uj26gg74pk3x" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/CROC_anim.tscn" id="3_7d4vu"]
+[ext_resource type="PackedScene" uid="uid://bl5plvckbuwua" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/FALCON_anim.tscn" id="4_b2500"]
+[ext_resource type="PackedScene" uid="uid://d14ivhyawfcxg" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/MANGROVE_anim.tscn" id="5_nm414"]
+[ext_resource type="PackedScene" uid="uid://cb7lta8d2h4gb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SPOONBILL_anim.tscn" id="6_xvmk2"]
+[ext_resource type="PackedScene" uid="uid://da68y2wej220f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/ANOLE_anim.tscn" id="7_4ar06"]
+[ext_resource type="PackedScene" uid="uid://bt3pwt0sk3ygs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SAWGRASS_anim.tscn" id="8_6cf1o"]
+[ext_resource type="Script" uid="uid://bf1a46fdcasra" path="res://Badge Work/American Outdoors/Camera.gd" id="9_cxasg"]
+
+[node name="AmericanOutdoors" type="Node2D" unique_id=354968399]
+
+[node name="photograph_bg" type="Sprite2D" parent="." unique_id=424652665]
+texture = ExtResource("1_j2hxh")
+centered = false
+
+[node name="ANIMATED_ELEMENTS" type="Node2D" parent="." unique_id=1215149836]
+
+[node name="BromeliadAnim" parent="ANIMATED_ELEMENTS" unique_id=394407981 instance=ExtResource("2_cxasg")]
+position = Vector2(721, 1160)
+
+[node name="CrocAnim" parent="ANIMATED_ELEMENTS" unique_id=862015891 instance=ExtResource("3_7d4vu")]
+position = Vector2(5787, 2895)
+
+[node name="FalconAnim" parent="ANIMATED_ELEMENTS" unique_id=903625003 instance=ExtResource("4_b2500")]
+position = Vector2(3264, 452)
+
+[node name="MangroveAnim" parent="ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_nm414")]
+position = Vector2(1828, 2310)
+
+[node name="SpoonbillAnim" parent="ANIMATED_ELEMENTS" unique_id=944059372 instance=ExtResource("6_xvmk2")]
+position = Vector2(4634, 1627)
+
+[node name="AnoleAnim" parent="ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("7_4ar06")]
+position = Vector2(3510, 2021)
+
+[node name="SawgrassAnim" parent="ANIMATED_ELEMENTS" unique_id=686736624 instance=ExtResource("8_6cf1o")]
+position = Vector2(3283, 1702)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1044876543]
+position = Vector2(3401, 1543)
+zoom = Vector2(0.21, 0.21)
+limit_left = 0
+limit_top = 0
+limit_right = 6564
+limit_bottom = 3404
+script = ExtResource("9_cxasg")
+min_zoom = 0.2

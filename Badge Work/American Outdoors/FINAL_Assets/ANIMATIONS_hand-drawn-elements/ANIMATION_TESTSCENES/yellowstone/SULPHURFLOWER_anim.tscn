@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://v7ooib5ingpb"]
+
+[ext_resource type="Texture2D" uid="uid://b4cmksllxyk0l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0000.png" id="1_oi2um"]
+[ext_resource type="Texture2D" uid="uid://crgmcg16bakdb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0001.png" id="2_johed"]
+[ext_resource type="Texture2D" uid="uid://cq5sohq13q73s" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0002.png" id="3_7juha"]
+[ext_resource type="Texture2D" uid="uid://mf3np6ixj26t" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0003.png" id="4_13ejp"]
+[ext_resource type="Texture2D" uid="uid://cbhjn2pr6hhri" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0004.png" id="5_3jfb1"]
+[ext_resource type="Texture2D" uid="uid://t1hgk6cijc43" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0005.png" id="6_mx5jg"]
+[ext_resource type="Texture2D" uid="uid://dyek0am8kgtag" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0006.png" id="7_be2xj"]
+[ext_resource type="Texture2D" uid="uid://d1ulr3hs75qgi" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0007.png" id="8_hptbm"]
+[ext_resource type="Texture2D" uid="uid://cci6os363ygq" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0008.png" id="9_58l6n"]
+[ext_resource type="Texture2D" uid="uid://bwtrjshx6ms6r" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0009.png" id="10_3rlgv"]
+[ext_resource type="Texture2D" uid="uid://chii0iwhpbi" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0010.png" id="11_i62ee"]
+[ext_resource type="Texture2D" uid="uid://jsalwhhdoswf" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0011.png" id="12_1ytvp"]
+[ext_resource type="Texture2D" uid="uid://dn88x3tcpf2jb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/SULPHURFLOWER_OPT/SULPHURFLOWER_optimized_anim0012.png" id="13_50x75"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_oi2um")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_johed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7juha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_13ejp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3jfb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mx5jg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_be2xj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hptbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_58l6n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3rlgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_i62ee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1ytvp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_50x75")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="SulphurflowerAnim" type="Node2D" unique_id=1313162581]
+
+[node name="Sulphurflower" type="Node2D" parent="." unique_id=426693191]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sulphurflower" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame = 7
+frame_progress = 0.5538217
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sulphurflower/AnimatedSprite2D" unique_id=561120445]

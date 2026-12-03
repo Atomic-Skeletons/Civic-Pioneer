@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://bjrcdvyh4d26k"]
+
+[ext_resource type="Texture2D" uid="uid://yxaegrsvcnqk" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0000.png" id="1_r7g36"]
+[ext_resource type="Texture2D" uid="uid://uhpbeidtkr08" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0001.png" id="2_63ce5"]
+[ext_resource type="Texture2D" uid="uid://dhq5hlek17ghv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0002.png" id="3_0pals"]
+[ext_resource type="Texture2D" uid="uid://c4ph0yfeua1tq" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0003.png" id="4_ta4du"]
+[ext_resource type="Texture2D" uid="uid://b7rldpcevo7mw" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0004.png" id="5_1ss8t"]
+[ext_resource type="Texture2D" uid="uid://bw4to00ocl0o0" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0005.png" id="6_ej1vq"]
+[ext_resource type="Texture2D" uid="uid://c1njlyen75wym" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0006.png" id="7_n343n"]
+[ext_resource type="Texture2D" uid="uid://c41moon26d24i" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0007.png" id="8_xlfmp"]
+[ext_resource type="Texture2D" uid="uid://byc6m0vcgpf3w" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0008.png" id="9_lribh"]
+[ext_resource type="Texture2D" uid="uid://blahv8ia0k3pu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0009.png" id="10_kng6c"]
+[ext_resource type="Texture2D" uid="uid://dutanci8mgefu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0010.png" id="11_dr8k4"]
+[ext_resource type="Texture2D" uid="uid://bx3i4ifxyjver" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/GROUNDSEL_OPT/GROUNDSEL_optimized_anim0011.png" id="12_ae1r0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_r7g36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_63ce5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0pals")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ta4du")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1ss8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ej1vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_n343n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xlfmp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lribh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_kng6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_dr8k4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ae1r0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="GroundselAnim" type="Node2D" unique_id=1313162581]
+
+[node name="Groundsel" type="Node2D" parent="." unique_id=426693191]
+scale = Vector2(4, 4)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Groundsel" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame_progress = 0.7490411
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Groundsel/AnimatedSprite2D" unique_id=561120445]

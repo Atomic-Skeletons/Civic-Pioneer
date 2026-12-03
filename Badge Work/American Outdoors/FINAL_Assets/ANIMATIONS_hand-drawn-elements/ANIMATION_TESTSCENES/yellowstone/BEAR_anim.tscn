@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://b8xw5aggigyrj"]
+
+[ext_resource type="Texture2D" uid="uid://dxnd77j3vlb8l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0000.png" id="1_27d41"]
+[ext_resource type="Texture2D" uid="uid://bu5y6bcwncede" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0001.png" id="2_scmjq"]
+[ext_resource type="Texture2D" uid="uid://dj08x8ivm6h30" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0002.png" id="3_rri4h"]
+[ext_resource type="Texture2D" uid="uid://da5gnhhqqsutg" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0003.png" id="4_t6e1b"]
+[ext_resource type="Texture2D" uid="uid://bby48jgs6oo51" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0004.png" id="5_r8hd0"]
+[ext_resource type="Texture2D" uid="uid://bin63ddmtlmrs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0005.png" id="6_6xoma"]
+[ext_resource type="Texture2D" uid="uid://bh1cuy6nnle8x" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0006.png" id="7_nnddv"]
+[ext_resource type="Texture2D" uid="uid://c2jiby0xxs06l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0007.png" id="8_tlyob"]
+[ext_resource type="Texture2D" uid="uid://dm105104rwon2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0008.png" id="9_6re4h"]
+[ext_resource type="Texture2D" uid="uid://cn18fvicnyq4v" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0009.png" id="10_1okpc"]
+[ext_resource type="Texture2D" uid="uid://bufunm62jlygo" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0010.png" id="11_igx3u"]
+[ext_resource type="Texture2D" uid="uid://ujr3xeomxbk2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0011.png" id="12_pdiok"]
+[ext_resource type="Texture2D" uid="uid://c2bjntyu0j6ar" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0012.png" id="13_qc4x5"]
+[ext_resource type="Texture2D" uid="uid://44hexmh5tyj1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0013.png" id="14_1ku2a"]
+[ext_resource type="Texture2D" uid="uid://dffr4ax08a7s8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0014.png" id="15_hvk2l"]
+[ext_resource type="Texture2D" uid="uid://bd5hcytokkhpo" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0015.png" id="16_14s0t"]
+[ext_resource type="Texture2D" uid="uid://b8kr2i0wmwhpp" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0016.png" id="17_o2dup"]
+[ext_resource type="Texture2D" uid="uid://ers3avug5pgl" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0017.png" id="18_mtw6e"]
+[ext_resource type="Texture2D" uid="uid://bmust1tdbj5bu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0018.png" id="19_slb0x"]
+[ext_resource type="Texture2D" uid="uid://x5xb0e4o37fe" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0019.png" id="20_ng3mn"]
+[ext_resource type="Texture2D" uid="uid://caw1bs1lgvoqs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0020.png" id="21_4q4wx"]
+[ext_resource type="Texture2D" uid="uid://du6s1rrkwb8e3" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0021.png" id="22_0hii0"]
+[ext_resource type="Texture2D" uid="uid://d03ktws85ococ" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0022.png" id="23_e3wal"]
+[ext_resource type="Texture2D" uid="uid://cftir5lfkt3re" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0023.png" id="24_fprlu"]
+[ext_resource type="Texture2D" uid="uid://2hstwwmoqlj1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0024.png" id="25_nk7qa"]
+[ext_resource type="Texture2D" uid="uid://dbm6exbes5w3w" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0025.png" id="26_648ga"]
+[ext_resource type="Texture2D" uid="uid://dpxmvt0g5woso" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0026.png" id="27_5dsil"]
+[ext_resource type="Texture2D" uid="uid://f4xvekxdw2b7" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0027.png" id="28_vlmaj"]
+[ext_resource type="Texture2D" uid="uid://vhcc61o58hch" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0028.png" id="29_ndyqs"]
+[ext_resource type="Texture2D" uid="uid://c880gd84fw5ab" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0029.png" id="30_6ipa0"]
+[ext_resource type="Texture2D" uid="uid://djkju2r6oeiwl" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0030.png" id="31_b7ekp"]
+[ext_resource type="Texture2D" uid="uid://br8f0n7jlqbmh" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0031.png" id="32_yhcfo"]
+[ext_resource type="Texture2D" uid="uid://cw0brhhypopyv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0032.png" id="33_x0hj4"]
+[ext_resource type="Texture2D" uid="uid://cfnhgddknf7fy" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0033.png" id="34_bqel4"]
+[ext_resource type="Texture2D" uid="uid://c28tulh7ktona" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0034.png" id="35_gqgg1"]
+[ext_resource type="Texture2D" uid="uid://cbphf0dps4dj5" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0035.png" id="36_jrdas"]
+[ext_resource type="Texture2D" uid="uid://dtadhqlrgwi24" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0036.png" id="37_vnjdg"]
+[ext_resource type="Texture2D" uid="uid://bff8f6ecow2l2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0037.png" id="38_cencg"]
+[ext_resource type="Texture2D" uid="uid://d8xlwuprqm8k" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0038.png" id="39_en6fy"]
+[ext_resource type="Texture2D" uid="uid://et3ctwfakt5o" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0039.png" id="40_u0wf0"]
+[ext_resource type="Texture2D" uid="uid://du02cjudax4yv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0040.png" id="41_30xqu"]
+[ext_resource type="Texture2D" uid="uid://do8worxvdjlab" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0041.png" id="42_qlbx8"]
+[ext_resource type="Texture2D" uid="uid://dl1ldlhfesu4g" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0042.png" id="43_es7y1"]
+[ext_resource type="Texture2D" uid="uid://clivvitvtvjq2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BEAR_OPT/GRIZBEAR_optimized_anim0043.png" id="44_aw7pk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_27d41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_scmjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rri4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_t6e1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_r8hd0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6xoma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nnddv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tlyob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6re4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1okpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_igx3u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pdiok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_qc4x5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1ku2a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_hvk2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_14s0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_o2dup")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_mtw6e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_slb0x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ng3mn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_4q4wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_0hii0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_e3wal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_fprlu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_nk7qa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_648ga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_5dsil")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_vlmaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ndyqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6ipa0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_b7ekp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_yhcfo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_x0hj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_bqel4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_gqgg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_jrdas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_vnjdg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_cencg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_en6fy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_u0wf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_30xqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_qlbx8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_es7y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_aw7pk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="BearAnim" type="Node2D" unique_id=1313162581]
+
+[node name="GrizzlyBear" type="Node2D" parent="." unique_id=426693191]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="GrizzlyBear" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame = 13
+frame_progress = 0.06915935
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="GrizzlyBear/AnimatedSprite2D" unique_id=561120445]
