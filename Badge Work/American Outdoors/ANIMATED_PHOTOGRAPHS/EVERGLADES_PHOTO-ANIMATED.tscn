@@ -10,6 +10,10 @@
 [ext_resource type="PackedScene" uid="uid://bt3pwt0sk3ygs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SAWGRASS_anim.tscn" id="8_6cf1o"]
 [ext_resource type="Script" uid="uid://vc2u5ffkvely" path="res://Badge Work/American Outdoors/camera_2.gd" id="9_7d4vu"]
 [ext_resource type="Texture2D" uid="uid://bkvkqnuydc22r" path="res://Badge Work/American Outdoors/FINAL_Assets/PICTUREFRAME_middlelayer/everglade-PHOTOFRAME_final-everglades01.png" id="10_7d4vu"]
+[ext_resource type="Texture2D" uid="uid://d4ipu6rielcvy" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/anole/anole_OFF_sil.png" id="11_4ar06"]
+[ext_resource type="Texture2D" uid="uid://cnb0c2jn6ewll" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/anole/anole_ON_sil.png" id="12_6cf1o"]
+[ext_resource type="Texture2D" uid="uid://87eoiwlage7v" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/bromeliad/bromeliad_OFF_sil.png" id="13_othvy"]
+[ext_resource type="Texture2D" uid="uid://bda1kv00f0bte" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/bromeliad/bromeliad_ON_sil.png" id="14_bx51u"]
 
 [node name="AmericanOutdoors" type="Control" unique_id=1147017361]
 layout_mode = 3
@@ -79,3 +83,51 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("10_7d4vu")
 expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect2" unique_id=651458809]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.047000002
+anchor_top = -0.056
+offset_left = 37.160004
+offset_top = 97.32
+offset_right = 127.0
+offset_bottom = 636.0
+
+[node name="anoleOFF" type="TextureRect" parent="TextureRect2/VBoxContainer" unique_id=1982540500]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("11_4ar06")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="anoleON" type="TextureRect" parent="TextureRect2/VBoxContainer/anoleOFF" unique_id=215569589]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("12_6cf1o")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="TextureRect2/VBoxContainer" unique_id=1769758076]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("13_othvy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="TextureRect2/VBoxContainer/TextureRect3" unique_id=456873526]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("14_bx51u")
+expand_mode = 1
+stretch_mode = 5
