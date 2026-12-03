@@ -2,8 +2,9 @@
 
 [ext_resource type="Script" uid="uid://bx15pvb5ulk48" path="res://Badge Work/Voting and Elections/Town Info/town_controller.gd" id="1_35tyh"]
 [ext_resource type="Script" uid="uid://cidbh0v1mw8ub" path="res://Badge Work/Voting and Elections/Audio/audio_controller.gd" id="2_fkail"]
-[ext_resource type="AudioStream" uid="uid://d2o0ns86f4kal" path="res://Badge Work/Voting and Elections/Audio/Amb/AMB_Walla.wav" id="2_mc3wj"]
 [ext_resource type="Script" uid="uid://3r04emm6141e" path="res://Badge Work/Voting and Elections/Town Info/town_variables.gd" id="2_r5qlb"]
+[ext_resource type="AudioStream" uid="uid://cd2q41a1uq2r0" path="res://Badge Work/Voting and Elections/Audio/Amb/AMB_NEW_happy_walla.wav" id="3_6l022"]
+[ext_resource type="AudioStream" uid="uid://c0jtg5wxwk1k5" path="res://Badge Work/Voting and Elections/Audio/Music/aerohead_fragments_mastered.mp3" id="3_35bgv"]
 [ext_resource type="Script" uid="uid://c32aflxfoureo" path="res://Badge Work/Voting and Elections/Town Info/town_events.gd" id="3_x02kr"]
 [ext_resource type="Script" uid="uid://lmpb7e01x706" path="res://Badge Work/Voting and Elections/Ballot/ballot_choice_controller.gd" id="4_3eps0"]
 [ext_resource type="AudioStream" uid="uid://bbcuuplatoyns" path="res://Badge Work/Voting and Elections/Audio/Amb/AMB_Foresty.mp3" id="4_6l022"]
@@ -97,8 +98,12 @@ script = ExtResource("1_35tyh")
 [node name="Audio Controller" type="Node" parent="." unique_id=1671426556]
 script = ExtResource("2_fkail")
 
+[node name="Music" type="AudioStreamPlayer" parent="Audio Controller" unique_id=507515036]
+stream = ExtResource("3_35bgv")
+bus = &"Music"
+
 [node name="AmbWalla" type="AudioStreamPlayer" parent="Audio Controller" unique_id=981644195]
-stream = ExtResource("2_mc3wj")
+stream = ExtResource("3_6l022")
 bus = &"SFX"
 
 [node name="AmbForesty" type="AudioStreamPlayer" parent="Audio Controller" unique_id=1602086590]
@@ -426,51 +431,24 @@ color = Color(0.015686275, 0.13725491, 0.22745098, 1)
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=1592849975]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Button Holder" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1977229065]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-size_flags_stretch_ratio = 0.3
-
-[node name="Button" type="TextureButton" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Button Holder" unique_id=1582824661]
-layout_mode = 2
-size_flags_vertical = 3
-toggle_mode = true
-
-[node name="Button2" type="Button" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Button Holder" unique_id=1835362852]
-layout_mode = 2
-size_flags_vertical = 3
-toggle_mode = true
-text = "checkmark"
-
-[node name="Button3" type="Button" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Button Holder" unique_id=1742820149]
-layout_mode = 2
-size_flags_vertical = 3
-toggle_mode = true
-text = "checkmark"
-
-[node name="Ballot Holder" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1433037626]
+[node name="Ballot Holder" type="HBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=2031199898]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 10
 
-[node name="CenterContainer" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Ballot Holder" unique_id=178039814]
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=997409119]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="CenterContainer2" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Ballot Holder" unique_id=494263219]
+[node name="CenterContainer2" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=227904075]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="CenterContainer3" type="MarginContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/HBoxContainer/Ballot Holder" unique_id=1738347029]
+[node name="CenterContainer3" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=1580145242]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3

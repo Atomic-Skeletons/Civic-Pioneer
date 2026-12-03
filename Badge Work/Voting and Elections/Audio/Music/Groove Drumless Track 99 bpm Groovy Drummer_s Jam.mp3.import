@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bcfro372eroqm"
+path="res://.godot/imported/Groove Drumless Track 99 bpm Groovy Drummer_s Jam.mp3-5f9f34c4f3c27212dde047030dc0147e.mp3str"
+
+[deps]
+
+source_file="res://Badge Work/Voting and Elections/Audio/Music/Groove Drumless Track 99 bpm Groovy Drummer_s Jam.mp3"
+dest_files=["res://.godot/imported/Groove Drumless Track 99 bpm Groovy Drummer_s Jam.mp3-5f9f34c4f3c27212dde047030dc0147e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

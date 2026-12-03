@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dfsgbv7122ai"
+path="res://.godot/imported/UI_Click.wav-c7bd18000a751664181c46e049539206.sample"
+
+[deps]
+
+source_file="res://Badge Work/Voting and Elections/Audio/UI/UI_Click.wav"
+dest_files=["res://.godot/imported/UI_Click.wav-c7bd18000a751664181c46e049539206.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bdmcr0yemlo1a"
+path="res://.godot/imported/UI_Fanfare.wav-31b0856813be4183b91529de6f12e8ce.sample"
+
+[deps]
+
+source_file="res://Badge Work/Voting and Elections/Audio/UI/UI_Fanfare.wav"
+dest_files=["res://.godot/imported/UI_Fanfare.wav-31b0856813be4183b91529de6f12e8ce.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
