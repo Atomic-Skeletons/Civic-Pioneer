@@ -3,25 +3,27 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://86o47law14bm"
-path="res://.godot/imported/optimized_spoonbill_anim0005.png-a86c45611acc171f5fe3324e1fa1b125.ctex"
+path.s3tc="res://.godot/imported/optimized_spoonbill_anim0005.png-a86c45611acc171f5fe3324e1fa1b125.s3tc.ctex"
+path.etc2="res://.godot/imported/optimized_spoonbill_anim0005.png-a86c45611acc171f5fe3324e1fa1b125.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0005.png"
-dest_files=["res://.godot/imported/optimized_spoonbill_anim0005.png-a86c45611acc171f5fe3324e1fa1b125.ctex"]
+dest_files=["res://.godot/imported/optimized_spoonbill_anim0005.png-a86c45611acc171f5fe3324e1fa1b125.s3tc.ctex", "res://.godot/imported/optimized_spoonbill_anim0005.png-a86c45611acc171f5fe3324e1fa1b125.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=2
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
@@ -37,4 +39,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

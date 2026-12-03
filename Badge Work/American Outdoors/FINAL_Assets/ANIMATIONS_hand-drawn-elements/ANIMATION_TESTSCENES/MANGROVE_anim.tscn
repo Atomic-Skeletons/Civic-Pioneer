@@ -80,7 +80,7 @@ animations = [{
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RedMangroveTree" unique_id=307253398]
 sprite_frames = SubResource("SpriteFrames_x5ihe")
 autoplay = "default"
-frame_progress = 0.45699897
+frame_progress = 0.68392044
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="RedMangroveTree/AnimatedSprite2D" unique_id=1699125332]
 root_node = NodePath("")
