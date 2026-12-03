@@ -3,6 +3,7 @@ extends CanvasLayer
 @onready var dialogue_box: PanelContainer = %DialogueBox
 @onready var dialogue_label: RichTextLabel = %DialogueLabel
 @onready var name_label: Label = %NameLabel
+@onready var dialogue_library: DialogueLibrary = $DialogueLibrary
 
 enum {
 	READY,
@@ -22,18 +23,21 @@ func _ready() -> void:
 	hide_textbox()
 	state = READY
 	
-	if Global.dialogue % 2 == 0:
-		name_label.text = "Cartographer"
-		name_label.add_theme_color_override("font_color", Color.BLUE)
-	else:
-		name_label.text = "Uncle Sam"
-		name_label.add_theme_color_override("font_color", Color.RED)
 
 func set_to_ready():
 	if state == FINISHED: state = READY
 
 func _process(delta: float) -> void:
 	pass
+	#if dialogue_library.character_name != null:
+		#match dialogue_library.character_name:
+			#"Judge":
+				#name_label.add_theme_color_override("font_color", Color.DIM_GRAY)
+			#"Uncle Sam":
+				#name_label.add_theme_color_override("font_color", Color.RED)
+			#"Cargorapher:":
+				#name_label.add_theme_color_override("font_color", Color.BLUE) 
+	
 
 func name_character(name):
 	name_label.text = name
