@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://bjrcdvyh4d26k" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/GROUNDSEL_anim.tscn" id="9_t6gb3"]
 [ext_resource type="PackedScene" uid="uid://bjwl2itlfobsp" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/JUNIPER_anim.tscn" id="10_sbsdv"]
 [ext_resource type="PackedScene" uid="uid://v7ooib5ingpb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/SULPHURFLOWER_anim.tscn" id="11_mpu2k"]
-[ext_resource type="Script" uid="uid://bf1a46fdcasra" path="res://Badge Work/American Outdoors/Camera.gd" id="12_l37f1"]
+[ext_resource type="Script" uid="uid://vc2u5ffkvely" path="res://Badge Work/American Outdoors/camera_2.gd" id="12_l37f1"]
 
 [node name="AmericanOutdoors" type="Node2D" unique_id=354968399]
 
@@ -56,7 +56,6 @@ position = Vector2(3401, 1543)
 zoom = Vector2(0.21, 0.21)
 limit_left = 0
 limit_top = 0
-limit_right = 6564
-limit_bottom = 3404
+limit_right = 8126
+limit_bottom = 4214
 script = ExtResource("12_l37f1")
-min_zoom = 0.2
