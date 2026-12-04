@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cs4ee11tom8b1"
+path="res://.godot/imported/AMB_Walla.wav-beb0c9e11398b58eddfc00cdaf0570a2.sample"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/AMB/AMB_Walla.wav"
+dest_files=["res://.godot/imported/AMB_Walla.wav-beb0c9e11398b58eddfc00cdaf0570a2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

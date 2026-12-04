@@ -2,9 +2,33 @@
 
 [ext_resource type="Texture2D" uid="uid://cvxw7elxqu7a3" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/PivotalPointsTempArt/FullHeartTest.png" id="1_slym2"]
 [ext_resource type="Script" uid="uid://qq0rdi0cb0ck" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/intermission_controller.gd" id="1_vjlu7"]
+[ext_resource type="Texture2D" uid="uid://bolih7w8bg7t8" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/intermissionbackground.png" id="2_ajd4u"]
+[ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="3_wyv46"]
+[ext_resource type="AudioStream" uid="uid://d152xqp36ktqq" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_Lose_Life_01.mp3" id="5_8lycp"]
+[ext_resource type="AudioStream" uid="uid://47dkugurlwm0" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_Success.mp3" id="6_ht20e"]
+[ext_resource type="AudioStream" uid="uid://cqpw7ypiyj7qe" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_Page_Turn.mp3" id="7_37u2q"]
+
+[sub_resource type="Gradient" id="Gradient_ajd4u"]
+offsets = PackedFloat32Array(0.017441861)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8lycp"]
+gradient = SubResource("Gradient_ajd4u")
+
+[sub_resource type="Gradient" id="Gradient_ht20e"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_37u2q"]
+gradient = SubResource("Gradient_ht20e")
 
 [node name="IntermissionScreen" type="Node2D" unique_id=826097771]
 script = ExtResource("1_vjlu7")
+
+[node name="Intermissionbackground" type="Sprite2D" parent="." unique_id=501612558]
+position = Vector2(638.8093, 355.8125)
+scale = Vector2(0.6924419, 0.6924419)
+texture = ExtResource("2_ajd4u")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2049230169]
 texture_filter = 1
@@ -63,5 +87,33 @@ theme_override_font_sizes/font_size = 100
 text = "GO!!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2089385492]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer" unique_id=183741042 node_paths=PackedStringArray("timer")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+step = 0.01
+value = 1.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_8lycp")
+texture_progress = SubResource("GradientTexture2D_37u2q")
+script = ExtResource("3_wyv46")
+timer = NodePath("../../Timer")
+metadata/_edit_use_anchors_ = true
+
+[node name="UiLoseLife01" type="AudioStreamPlayer" parent="." unique_id=2127462717]
+stream = ExtResource("5_8lycp")
+
+[node name="UiSuccess" type="AudioStreamPlayer" parent="." unique_id=404001627]
+stream = ExtResource("6_ht20e")
+
+[node name="UiPageTurn" type="AudioStreamPlayer" parent="." unique_id=1124010994]
+stream = ExtResource("7_37u2q")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

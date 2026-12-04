@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b72cee0u0k7le"
+path="res://.godot/imported/UI_timer.wav-783d8f7dfc895d0a4a2958bd26137363.sample"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_timer.wav"
+dest_files=["res://.godot/imported/UI_timer.wav-783d8f7dfc895d0a4a2958bd26137363.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

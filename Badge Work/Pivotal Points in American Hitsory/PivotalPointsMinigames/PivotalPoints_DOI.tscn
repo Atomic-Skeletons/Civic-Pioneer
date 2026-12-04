@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bg8wul2h3m1aq" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/free_draw_line2d.gd" id="2_0pnl5"]
 [ext_resource type="Texture2D" uid="uid://dn0dbbuuc1i4r" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/DOI.png" id="2_gvvqh"]
 [ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="4_7s5kp"]
+[ext_resource type="AudioStream" uid="uid://c8ann7fe4n32b" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/SFX/SFX_Writing.wav" id="5_pawcq"]
 
 [sub_resource type="Gradient" id="Gradient_k5512"]
 offsets = PackedFloat32Array(0.017441861)
@@ -66,5 +67,8 @@ texture_under = SubResource("GradientTexture2D_pawcq")
 texture_progress = SubResource("GradientTexture2D_nqwrd")
 script = ExtResource("4_7s5kp")
 timer = NodePath("../../Timer")
+
+[node name="SfxWriting" type="AudioStreamPlayer" parent="." unique_id=1140456857]
+stream = ExtResource("5_pawcq")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

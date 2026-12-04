@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://nteuipbskcoi"
+path="res://.godot/imported/AMB_Night_Nature.wav-f65427b4b0a63c7c8e7bedcdac613d92.sample"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/AMB/AMB_Night_Nature.wav"
+dest_files=["res://.godot/imported/AMB_Night_Nature.wav-f65427b4b0a63c7c8e7bedcdac613d92.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
