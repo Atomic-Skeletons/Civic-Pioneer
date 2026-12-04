@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://fkf3g2woqgn1"]
+
+[ext_resource type="Script" uid="uid://cwl11wgbwikos" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/pivotal_points_title_screen.gd" id="1_26mmq"]
+[ext_resource type="Texture2D" uid="uid://bhsoxcmm5k3ab" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/StockSnap_FPJBEFJE7H.jpg" id="2_1uxlb"]
+
+[node name="PivotalPointsTitleScreen" type="Node2D" unique_id=1585194411]
+script = ExtResource("1_26mmq")
+minigames_folder_path = "res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsMinigames/"
+
+[node name="StockSnapFpjbefje7h" type="Sprite2D" parent="." unique_id=1737908370]
+position = Vector2(880.00006, 304)
+scale = Vector2(0.29357618, 0.28585654)
+texture = ExtResource("2_1uxlb")
+
+[node name="Label" type="Label" parent="." unique_id=146934361]
+offset_left = 192.0
+offset_top = 136.0
+offset_right = 610.0
+offset_bottom = 278.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "Pivotal Points in
+American History"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="." unique_id=1429934253]
+offset_left = 240.0
+offset_top = 440.0
+offset_right = 551.0
+offset_bottom = 494.0
+text = "Start"
+
+[node name="Button2" type="Button" parent="." unique_id=1470919485]
+offset_left = 240.0
+offset_top = 528.0
+offset_right = 551.0
+offset_bottom = 582.0
+text = "Exit"
+
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
