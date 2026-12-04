@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxns04x06qlwt"
+path="res://.godot/imported/Everglades_AMB_AlligatorCalls.wav-98c972060c6726ef1cce9b1161d0bccf.sample"
+
+[deps]
+
+source_file="res://Badge Work/American Outdoors/Audio/Everglades_AMB_AlligatorCalls.wav"
+dest_files=["res://.godot/imported/Everglades_AMB_AlligatorCalls.wav-98c972060c6726ef1cce9b1161d0bccf.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

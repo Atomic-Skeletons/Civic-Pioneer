@@ -130,6 +130,10 @@
 [ext_resource type="Texture2D" uid="uid://bkcly4xkbs8am" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/yellowstone/eagle/eagle_ON_sil.png" id="128_h322s"]
 [ext_resource type="AudioStream" uid="uid://c87iwjbwvnvt2" path="res://Badge Work/American Outdoors/Audio/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav" id="129_h322s"]
 [ext_resource type="AudioStream" uid="uid://dawisp4erx3tr" path="res://Badge Work/American Outdoors/Audio/quick-camera-click.wav" id="130_lg2dg"]
+[ext_resource type="AudioStream" uid="uid://bt48vt0ahhkhl" path="res://Badge Work/American Outdoors/Audio/Yellowstone_AMB_Bison_Call.mp3" id="131_mhyue"]
+[ext_resource type="AudioStream" uid="uid://ccsshwyc0ysxk" path="res://Badge Work/American Outdoors/Audio/Yellowstone_AMB_Elk_Call.mp3" id="132_npfq5"]
+[ext_resource type="AudioStream" uid="uid://bbtyo8hdlj03h" path="res://Badge Work/American Outdoors/Audio/YellowStone_AMB_MudWaterBubble.wav" id="133_6q2jk"]
+[ext_resource type="AudioStream" uid="uid://crc8oli3fjact" path="res://Badge Work/American Outdoors/Audio/Yellowstone_AMB_Goose_Water.mp3" id="134_j31y2"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
 animations = [{
@@ -893,6 +897,31 @@ bus = &"Music"
 [node name="CameraNoise" type="AudioStreamPlayer" parent="." unique_id=1002151543]
 unique_name_in_owner = true
 stream = ExtResource("130_lg2dg")
+bus = &"SFX"
+
+[node name="BisonNoise" type="AudioStreamPlayer2D" parent="." unique_id=206770448]
+position = Vector2(193, 300)
+stream = ExtResource("131_mhyue")
+volume_db = -15.0
+autoplay = true
+
+[node name="Elk" type="AudioStreamPlayer2D" parent="." unique_id=1576766024]
+position = Vector2(288, 211)
+stream = ExtResource("132_npfq5")
+volume_db = -5.0
+autoplay = true
+
+[node name="Bubble" type="AudioStreamPlayer2D" parent="." unique_id=1225934073]
+position = Vector2(643, 394)
+stream = ExtResource("133_6q2jk")
+volume_db = -15.0
+autoplay = true
+
+[node name="Ambience" type="AudioStreamPlayer" parent="." unique_id=961995080]
+stream = ExtResource("134_j31y2")
+volume_db = -20.0
+autoplay = true
+bus = &"SFX"
 
 [connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" method="_on_mouse_exited"]
