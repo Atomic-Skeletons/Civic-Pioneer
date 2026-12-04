@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c0iyjkmochfs8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/BROMELIAD_anim.tscn" id="2_x1ibl"]
 [ext_resource type="PackedScene" uid="uid://uj26gg74pk3x" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/CROC_anim.tscn" id="3_rt5n0"]
 [ext_resource type="PackedScene" uid="uid://bl5plvckbuwua" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/FALCON_anim.tscn" id="4_r2eq1"]
+[ext_resource type="Script" uid="uid://c2pobmbea3exc" path="res://Badge Work/American Outdoors/Scripts/clickable_enviroment.gd" id="4_x1ibl"]
 [ext_resource type="PackedScene" uid="uid://d14ivhyawfcxg" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/MANGROVE_anim.tscn" id="5_3j2ys"]
 [ext_resource type="PackedScene" uid="uid://cb7lta8d2h4gb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SPOONBILL_anim.tscn" id="6_gwevs"]
 [ext_resource type="PackedScene" uid="uid://da68y2wej220f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/ANOLE_anim.tscn" id="7_8bjib"]
@@ -13,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://d4ipu6rielcvy" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/anole/anole_OFF_sil.png" id="11_c5o41"]
 [ext_resource type="Texture2D" uid="uid://cnb0c2jn6ewll" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/anole/anole_ON_sil.png" id="12_muv5x"]
 [ext_resource type="Texture2D" uid="uid://87eoiwlage7v" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/bromeliad/bromeliad_OFF_sil.png" id="13_e3mod"]
+[ext_resource type="Script" uid="uid://ce63d6rg3fnqn" path="res://Badge Work/American Outdoors/Scripts/findable.gd" id="13_rt5n0"]
 [ext_resource type="Texture2D" uid="uid://bda1kv00f0bte" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/bromeliad/bromeliad_ON_sil.png" id="14_dw3fe"]
 [ext_resource type="Texture2D" uid="uid://b48mofwb55qnx" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/croc/croc_OFF_sil.png" id="15_tcbjc"]
 [ext_resource type="Texture2D" uid="uid://bqi1guaee87g8" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/croc/croc_ON_sil.png" id="16_putq6"]
@@ -58,23 +60,93 @@ centered = false
 [node name="BromeliadAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=394407981 instance=ExtResource("2_x1ibl")]
 position = Vector2(721, 1160)
 
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim" unique_id=273941154]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Bromeliad"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" unique_id=1739581951]
+position = Vector2(118.10308, 20.510666)
+scale = Vector2(3.2535207, 3.491253)
+polygon = PackedVector2Array(26.606781, 0, 9.210022, 45.66681, -86.044495, 48.3873, -115.93347, 4.860138, -86.044495, -42.14917, 18.420074, -44.651978)
+
 [node name="CrocAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=862015891 instance=ExtResource("3_rt5n0")]
 position = Vector2(5787, 2895)
+
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CrocAnim" unique_id=591889392]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Croc"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CrocAnim/Clickable" unique_id=1521898521]
+position = Vector2(341.6105, -105.99632)
+scale = Vector2(7.5614147, 2.4421434)
+polygon = PackedVector2Array(47.934937, -14.499878, 38.28949, 45.23694, -4.3113403, 157.24329, -122.4682, 114.92981, -62.184082, -54.32434, 32.662964, -61.791504)
 
 [node name="FalconAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=903625003 instance=ExtResource("4_r2eq1")]
 position = Vector2(3264, 452)
 
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim" unique_id=1346270801]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Falcon"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim/Clickable" unique_id=1505245040]
+position = Vector2(693.87573, 0)
+scale = Vector2(60.5871, 0.9853983)
+polygon = PackedVector2Array(36.29342, -20.72406, 13.221039, 77.974304, -23.895409, 71.8056, -61.413113, -82.41046, -24.697926, -76.24182, 10.111282, -70.07318)
+
 [node name="MangroveAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_3j2ys")]
 position = Vector2(1828, 2310)
+
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/MangroveAnim" unique_id=547748819]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Mangrove"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/MangroveAnim/Clickable" unique_id=1139422226]
+position = Vector2(-319.1294, -570.47833)
+scale = Vector2(8.113384, 8.825685)
+polygon = PackedVector2Array(147.37872, -26.291, 79.210175, 161.04535, -5.4387054, 171.3764, -36.152023, 43.271393, -24.56009, -41.607544, 38.0094, 8.834564)
 
 [node name="SpoonbillAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=944059372 instance=ExtResource("6_gwevs")]
 position = Vector2(4634, 1627)
 
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SpoonbillAnim" unique_id=1724756961]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Spoonbill"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SpoonbillAnim/Clickable" unique_id=1266827070]
+position = Vector2(-36.879635, -15.396653)
+scale = Vector2(1.801876, 1.197)
+polygon = PackedVector2Array(93.15698, -0.65319824, 62.79956, 75.51941, -18.153076, 65.36304, -33.77014, 0, -24.56009, -41.607544, 18.420074, -44.651978)
+
 [node name="AnoleAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("7_8bjib")]
 position = Vector2(3510, 2021)
 
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/AnoleAnim" unique_id=852343150]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Anole"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/AnoleAnim/Clickable" unique_id=927441453]
+position = Vector2(36.8732, 20.29579)
+scale = Vector2(1.687891, 1.2682757)
+polygon = PackedVector2Array(26.606781, 0, 9.210022, 45.66681, -11.256714, 41.607544, -77.70776, -3.921997, -45.300537, -61.435425, 26.71582, -51.849854)
+
 [node name="SawgrassAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=686736624 instance=ExtResource("8_65141")]
-position = Vector2(3283, 1702)
+position = Vector2(3591.9666, 1787.1)
+
+[node name="Clickable" type="Area2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SawgrassAnim" unique_id=1567642760]
+script = ExtResource("4_x1ibl")
+Findable = true
+Name = "Sawgrass"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SawgrassAnim/Clickable" unique_id=882480367]
+position = Vector2(-3196.9111, 1501.4071)
+scale = Vector2(0.9771948, 0.9853983)
+polygon = PackedVector2Array(1075.994, 37.01172, 920.50366, 111.0354, -335.85913, 61.68628, 155.49072, -1443.4629, 466.47156, -777.24927, 640.62085, -1949.2917)
 
 [node name="Camera2D" type="Camera2D" parent="SubViewportContainer/SubViewport" unique_id=1044876543]
 position = Vector2(3401, 1543)
@@ -93,8 +165,10 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("10_7n3d7")
 expand_mode = 1
+metadata/_edit_lock_ = true
 
-[node name="VBoxContainerL" type="VBoxContainer" parent="TextureRect2" unique_id=651458809]
+[node name="LBox" type="VBoxContainer" parent="TextureRect2" unique_id=651458809]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.047000002
@@ -104,14 +178,17 @@ offset_top = 120.32
 offset_right = 127.0
 offset_bottom = 639.67
 
-[node name="anoleOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=1982540500]
+[node name="anoleOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=1982540500 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("11_c5o41")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("anoleON")
+Name = "Anole"
 
-[node name="anoleON" type="TextureRect" parent="TextureRect2/VBoxContainerL/anoleOFF" unique_id=215569589]
+[node name="anoleON" type="TextureRect" parent="TextureRect2/LBox/anoleOFF" unique_id=215569589]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -124,14 +201,17 @@ texture = ExtResource("12_muv5x")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="bromeiadOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=1769758076]
+[node name="bromeiadOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=1769758076 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("13_e3mod")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("bromeiadON")
+Name = "Bromeliad"
 
-[node name="bromeiadON" type="TextureRect" parent="TextureRect2/VBoxContainerL/bromeiadOFF" unique_id=456873526]
+[node name="bromeiadON" type="TextureRect" parent="TextureRect2/LBox/bromeiadOFF" unique_id=456873526]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -144,7 +224,7 @@ texture = ExtResource("14_dw3fe")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="crocOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=262687644]
+[node name="crocOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=262687644 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -152,8 +232,11 @@ offset_transform_scale = Vector2(0.58, 0.58)
 texture = ExtResource("15_tcbjc")
 expand_mode = 1
 stretch_mode = 4
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("crocON")
+Name = "Croc"
 
-[node name="crocON" type="TextureRect" parent="TextureRect2/VBoxContainerL/crocOFF" unique_id=485034941]
+[node name="crocON" type="TextureRect" parent="TextureRect2/LBox/crocOFF" unique_id=485034941]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -167,7 +250,8 @@ texture = ExtResource("16_putq6")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="VBoxContainerR" type="VBoxContainer" parent="TextureRect2" unique_id=1853871825]
+[node name="RBox" type="VBoxContainer" parent="TextureRect2" unique_id=1853871825]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.047000002
@@ -177,14 +261,17 @@ offset_top = 120.32
 offset_right = 1305.0
 offset_bottom = 639.67
 
-[node name="falconOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=265641324]
+[node name="falconOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=265641324 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("17_bdtkj")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("falconON")
+Name = "Falcon"
 
-[node name="falconON" type="TextureRect" parent="TextureRect2/VBoxContainerR/falconOFF" unique_id=579292541]
+[node name="falconON" type="TextureRect" parent="TextureRect2/RBox/falconOFF" unique_id=579292541]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -197,14 +284,17 @@ texture = ExtResource("18_djbs7")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="sawgrassOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1221601010]
+[node name="sawgrassOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=1221601010 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("19_2rrom")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("sawgrassON")
+Name = "Sawgrass"
 
-[node name="sawgrassON" type="TextureRect" parent="TextureRect2/VBoxContainerR/sawgrassOFF" unique_id=674537961]
+[node name="sawgrassON" type="TextureRect" parent="TextureRect2/RBox/sawgrassOFF" unique_id=674537961]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -217,14 +307,17 @@ texture = ExtResource("20_w2bkt")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="spoonbillOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1775416103]
+[node name="spoonbillOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=1775416103 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("21_kv3yb")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("spoonbillON")
+Name = "Spoonbill"
 
-[node name="spoonbillON" type="TextureRect" parent="TextureRect2/VBoxContainerR/spoonbillOFF" unique_id=1150964088]
+[node name="spoonbillON" type="TextureRect" parent="TextureRect2/RBox/spoonbillOFF" unique_id=1150964088]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -237,7 +330,7 @@ texture = ExtResource("22_gxklx")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="mangroveOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1569134311]
+[node name="mangroveOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=1569134311 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -245,8 +338,11 @@ offset_transform_scale = Vector2(0.65, 0.65)
 texture = ExtResource("23_1qo6k")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("13_rt5n0")
+filled_in = NodePath("mangroveON")
+Name = "Mangrove"
 
-[node name="mangroveON" type="TextureRect" parent="TextureRect2/VBoxContainerR/mangroveOFF" unique_id=1072759263]
+[node name="mangroveON" type="TextureRect" parent="TextureRect2/RBox/mangroveOFF" unique_id=1072759263]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -259,3 +355,18 @@ offset_transform_enabled = true
 texture = ExtResource("24_iqc4x")
 expand_mode = 1
 stretch_mode = 5
+
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CrocAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CrocAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CrocAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CrocAnim/Clickable" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim/Clickable" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/MangroveAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/MangroveAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/MangroveAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/MangroveAnim/Clickable" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SpoonbillAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SpoonbillAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SpoonbillAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SpoonbillAnim/Clickable" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/AnoleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/AnoleAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/AnoleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/AnoleAnim/Clickable" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SawgrassAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SawgrassAnim/Clickable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SawgrassAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SawgrassAnim/Clickable" method="_on_mouse_exited"]

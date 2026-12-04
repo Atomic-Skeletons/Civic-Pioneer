@@ -4,6 +4,7 @@ extends Area2D
 var mouse_inside = false
 const TRASH = preload("uid://d2g3f5yo38kj2")
 
+
 @export_category("Trash")
 @export var has_trash = false
 @export var trash_num = 2
@@ -11,6 +12,9 @@ const TRASH = preload("uid://d2g3f5yo38kj2")
 @export_category("Findable")
 @export var Findable = false
 @export var Name:String
+
+@export_category("Level")
+@export var current_level = "Everglades"
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -24,10 +28,18 @@ func trashy_time():
 			trash.scale.y = .2
 			trash_num-=1
 		else:has_trash = false
+func check_completion():
+	var LBox = %LBox
+	var RBox = %RBox
+	var Box_list = LBox.get_children() + RBox.get_children()
+	for child in Box_list:
+		if !child.found: return false
+	return true
 
 func findy_time():
-	var Box = %FindablesBox
-	var Box_list = Box.get_children()
+	var LBox = %LBox
+	var RBox = %RBox
+	var Box_list = LBox.get_children() + RBox.get_children()
 	for child in Box_list:
 		child.check_name(Name)
 #can be rewritten in any nodes using this class
@@ -63,5 +75,12 @@ func check_mouse_inside() -> bool:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	mouse_inside = check_mouse_inside()
+	#if check_completion():
+		#print("complete")
+		#match current_level:
+			#"Everglades":
+				#get_tree().change_scene_to_file("res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOGRAPHS/YELLOWSTONE_PHOTO-ANIMATED.tscn")
+			#"YellowStone":
+				#get_tree().change_scene_to_file("res://Menu Scenes/Main Menu/Main Menu.tscn")
 	if Input.is_action_just_pressed("left click") and mouse_inside:
 		clicked()

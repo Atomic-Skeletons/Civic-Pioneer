@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c4tvhyhp3m3ok"]
+
+[ext_resource type="Script" uid="uid://c2pobmbea3exc" path="res://Badge Work/American Outdoors/Scripts/clickable_enviroment.gd" id="1_o5xdx"]
+
+[node name="Clickable" type="Area2D" unique_id=273941154]
+script = ExtResource("1_o5xdx")
+Findable = true
+Name = "Flower"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1739581951]
+scale = Vector2(0.9771948, 0.9853983)
+polygon = PackedVector2Array(26.606781, 0, 9.210022, 45.66681, -11.256714, 41.607544, -33.77014, 0, -24.56009, -41.607544, 18.420074, -44.651978)
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

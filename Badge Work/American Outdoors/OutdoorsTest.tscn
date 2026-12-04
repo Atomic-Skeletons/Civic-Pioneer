@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://dow3f4bcq7uf3" path="res://Badge Work/American Outdoors/PlaceholderAssets/photograph-drawn-elements_TEST-pixelart-UI_icon.jpg.png" id="7_b2tdv"]
 [ext_resource type="Texture2D" uid="uid://u6aktunyk5qs" path="res://Resources/Drag and Drop/newspaper transparent.png" id="7_df7fe"]
 [ext_resource type="PackedScene" uid="uid://c2c0jhh5db2ei" path="res://Badge Work/American Outdoors/ground_line.tscn" id="8_2noah"]
+[ext_resource type="PackedScene" uid="uid://c4tvhyhp3m3ok" path="res://Badge Work/American Outdoors/clickable.tscn" id="10_f72c4"]
 [ext_resource type="Script" uid="uid://bf1a46fdcasra" path="res://Badge Work/American Outdoors/Camera.gd" id="16_b2tdv"]
 
 [node name="OutdoorsTest" type="Node2D" unique_id=157864007]
@@ -220,6 +221,9 @@ texture = ExtResource("2_3vxec")
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="OutdoorScene/Flower" unique_id=171467043]
 scale = Vector2(0.9771948, 0.9853983)
 polygon = PackedVector2Array(26.606781, 0, 9.210022, 45.66681, -11.256714, 41.607544, -33.77014, 0, -24.56009, -41.607544, 18.420074, -44.651978)
+
+[node name="Clickable" parent="OutdoorScene" unique_id=273941154 instance=ExtResource("10_f72c4")]
+position = Vector2(366, 552)
 
 [node name="Tree" type="Area2D" parent="OutdoorScene" unique_id=490003258]
 position = Vector2(555, 526)
