@@ -24,6 +24,10 @@ func _ready() -> void:
 	state = READY
 	
 
+func set_color(color: Color):
+	print(str(color))
+	name_label.add_theme_color_override("font_color",color)
+
 func set_to_ready():
 	if state == FINISHED: state = READY
 

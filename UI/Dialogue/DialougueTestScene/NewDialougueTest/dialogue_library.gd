@@ -69,6 +69,14 @@ func dialogue():
 			var temp_array = text_queue[0].split(">")
 			character_name = temp_array[1]
 			chatbox.name_character(character_name)
+			match character_name:
+				"Jeremy": chatbox.set_color(Color("Red"))
+				"Judge":
+					chatbox.set_color(Color("DARK_GRAY"))
+				"Uncle Sam":
+					chatbox.set_color(Color("Red"))
+				"Cargorapher:":
+					chatbox.set_color(Color("Blue"))
 			text_queue.pop_front()
 		#NORMAL DIALOUGUE
 		chatbox.add_text(text_queue[0]);text_queue.pop_front();print(str(text_queue))
