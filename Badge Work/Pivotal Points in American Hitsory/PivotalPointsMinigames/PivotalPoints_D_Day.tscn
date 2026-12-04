@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bv3bq1cgiqpph" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_d_day.gd" id="1_kh6n0"]
 [ext_resource type="Texture2D" uid="uid://ct2e540bp1s7a" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Westeuropemap.png" id="2_my8hp"]
 [ext_resource type="Texture2D" uid="uid://mrdbhft20jt7" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/clickabletargetasset.png" id="3_bnd23"]
+[ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="4_bnd23"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_my8hp"]
 content_margin_left = 4.0
@@ -39,6 +40,20 @@ corner_radius_top_right = 3
 corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 corner_detail = 5
+
+[sub_resource type="Gradient" id="Gradient_8g2by"]
+offsets = PackedFloat32Array(0.017441861)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0gn4c"]
+gradient = SubResource("Gradient_8g2by")
+
+[sub_resource type="Gradient" id="Gradient_sj5op"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sfq51"]
+gradient = SubResource("Gradient_sj5op")
 
 [node name="PivotalPointsDDay" type="Node2D" unique_id=761910110]
 script = ExtResource("1_kh6n0")
@@ -93,6 +108,25 @@ theme_override_font_sizes/font_size = 50
 text = "Where Do We Deploy?"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=884656709]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer" unique_id=2028500235 node_paths=PackedStringArray("timer")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+step = 0.01
+value = 1.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_0gn4c")
+texture_progress = SubResource("GradientTexture2D_sfq51")
+script = ExtResource("4_bnd23")
+timer = NodePath("../../Timer")
+metadata/_edit_use_anchors_ = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CorrectButton" to="." method="_on_correct_button_pressed"]

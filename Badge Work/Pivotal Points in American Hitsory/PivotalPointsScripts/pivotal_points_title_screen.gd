@@ -17,3 +17,7 @@ func _process(delta: float) -> void:
 
 func _on_start_pressed() -> void:
 	get_tree().change_scene_to_packed(PivotalPointsGlobals.INTERMISSION_SCREEN)
+
+
+func _on_button_2_pressed() -> void:
+	get_tree().change_scene_to_packed(PivotalPointsGlobals.MAIN_MENU)

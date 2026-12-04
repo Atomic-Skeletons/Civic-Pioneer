@@ -1,27 +1,48 @@
 [gd_scene format=3 uid="uid://cnt6pdu846i3e"]
 
 [ext_resource type="Script" uid="uid://dpibgwig1q624" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/McCarthyism.gd" id="1_6lgjj"]
+[ext_resource type="Texture2D" uid="uid://bwl15p20ja13d" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Courtroom.png" id="2_2aepg"]
 [ext_resource type="Texture2D" uid="uid://b2wk4htjfj18g" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/PivotalPointsTempArt/JudgeSprite.png" id="2_6lgjj"]
 [ext_resource type="Texture2D" uid="uid://b8h0idc8x3nxt" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/New Piskel (4).png" id="3_10se0"]
+[ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="4_rhib3"]
+
+[sub_resource type="Gradient" id="Gradient_2aepg"]
+offsets = PackedFloat32Array(0.017441861)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_d7ka0"]
+gradient = SubResource("Gradient_2aepg")
+
+[sub_resource type="Gradient" id="Gradient_ewv64"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_jlqpf"]
+gradient = SubResource("Gradient_ewv64")
 
 [node name="PivotalPointsMcCarthyism" type="Node2D" unique_id=601332603]
 script = ExtResource("1_6lgjj")
 
+[node name="Courtroom" type="Sprite2D" parent="." unique_id=439495243]
+position = Vector2(645.3333, 360.5)
+scale = Vector2(0.6805556, 0.6805556)
+texture = ExtResource("2_2aepg")
+
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1764068565]
 texture_filter = 1
-offset_left = 90.0
-offset_top = 113.0
-offset_right = 488.0
-offset_bottom = 511.0
+offset_left = 544.0
+offset_top = 96.0
+offset_right = 790.0
+offset_bottom = 342.0
 texture = ExtResource("2_6lgjj")
 stretch_mode = 5
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=1894057474]
 texture_filter = 1
-offset_left = 300.0
-offset_top = 160.0
-offset_right = 968.0
-offset_bottom = 678.0
+offset_left = 312.0
+offset_top = 208.0
+offset_right = 980.0
+offset_bottom = 726.0
 texture = ExtResource("3_10se0")
 stretch_mode = 5
 
@@ -49,10 +70,11 @@ theme_override_font_sizes/font_size = 30
 alignment = 0
 
 [node name="Label" type="Label" parent="." unique_id=1606607812]
-offset_left = 377.0
-offset_top = 35.0
-offset_right = 961.0
-offset_bottom = 206.0
+offset_left = 32.0
+offset_top = 24.0
+offset_right = 616.0
+offset_bottom = 195.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 text = "Are you or anyone you know
 a member of 
@@ -62,6 +84,25 @@ vertical_alignment = 1
 [node name="Timer" type="Timer" parent="." unique_id=1007579524]
 wait_time = 3.0
 autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=949132949]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer" unique_id=356789667 node_paths=PackedStringArray("timer")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+step = 0.01
+value = 1.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_d7ka0")
+texture_progress = SubResource("GradientTexture2D_jlqpf")
+script = ExtResource("4_rhib3")
+timer = NodePath("../../Timer")
+metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="VBoxContainer/Button1" to="." method="_on_button_1_pressed"]
 [connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]

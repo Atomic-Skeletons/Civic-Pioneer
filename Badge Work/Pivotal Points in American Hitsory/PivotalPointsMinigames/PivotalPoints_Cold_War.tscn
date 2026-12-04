@@ -5,12 +5,27 @@
 [ext_resource type="Texture2D" uid="uid://ik2ri7kfj0at" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/coldwarmap.png" id="2_xr37n"]
 [ext_resource type="Texture2D" uid="uid://dgibkxlo6d30j" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Flag_of_the_United_States.svg" id="3_xr37n"]
 [ext_resource type="Texture2D" uid="uid://c1m8nf04tk3yw" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Flag_of_the_Soviet_Union.svg" id="4_30n6t"]
+[ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="6_30n6t"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8lycp"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ht20e"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_37u2q"]
+
+[sub_resource type="Gradient" id="Gradient_8xjsx"]
+offsets = PackedFloat32Array(0.017441861)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_p27pf"]
+gradient = SubResource("Gradient_8xjsx")
+
+[sub_resource type="Gradient" id="Gradient_jl0pv"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_smp6v"]
+gradient = SubResource("Gradient_jl0pv")
 
 [node name="PivotalPointsColdWar" type="Node2D" unique_id=1107935986]
 script = ExtResource("1_2faxa")
@@ -54,6 +69,25 @@ texture = ExtResource("3_xr37n")
 position = Vector2(240, 152)
 scale = Vector2(0.28406247, 0.28406247)
 texture = ExtResource("4_30n6t")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2059211803]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer" unique_id=1463836392 node_paths=PackedStringArray("timer")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+step = 0.01
+value = 1.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_p27pf")
+texture_progress = SubResource("GradientTexture2D_smp6v")
+script = ExtResource("6_30n6t")
+timer = NodePath("../../Timer")
+metadata/_edit_use_anchors_ = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

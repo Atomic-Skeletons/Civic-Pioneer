@@ -12,6 +12,8 @@ const FULL_HEART_TEST = preload("uid://cvxw7elxqu7a3")
 @onready var score_display: Label = $ScoreDisplay
 @onready var ready_text: Label = $ReadyText
 
+var Game_Over = false
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if PivotalPointsGlobals.health < 4:
@@ -23,6 +25,7 @@ func _ready() -> void:
 	if PivotalPointsGlobals.health < 1:
 		heart_1.texture = EMPTY_HEART_TEST
 		ready_text.text = "GAME OVER"
+		Game_Over = true
 	score_display.text = str(PivotalPointsGlobals.score)
 
 
@@ -33,8 +36,11 @@ func _process(delta: float) -> void:
 
 
 func _on_timer_timeout() -> void:
-	randomize()
-	PivotalPointsGlobals.minigame_scenes.shuffle()
-	var next_game = PivotalPointsGlobals.minigame_scenes.get(0)
-	get_tree().change_scene_to_packed(next_game)
+	if Game_Over:
+		get_tree().change_scene_to_packed(PivotalPointsGlobals.MAIN_MENU)
+	else:
+		randomize()
+		PivotalPointsGlobals.minigame_scenes.shuffle()
+		var next_game = PivotalPointsGlobals.minigame_scenes.get(0)
+		get_tree().change_scene_to_packed(next_game)
 	pass # Replace with function body.
