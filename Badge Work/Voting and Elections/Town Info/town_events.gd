@@ -23,11 +23,25 @@ func minus_hospital(amount: int):
 #endregion
 
 #region School functions
-func broke_down_school():
-	print("school is now broken down")
+func worse_school():
+	#print("school is now broken down")
+	if %"School".get_node("Fancy School").visible:
+		%"School".get_node("Fancy School").hide()
+		%"School".get_node("Normal School").show()
+	else:
+		%"School".get_node("Normal School").hide()
+		%"School".get_node("Rundown School").show()
 
 func fancy_school():
-	pass
+	if %"School".get_node("Rundown School").visible:
+		%"School".get_node("Rundown School").hide()
+		%"School".get_node("Normal School").show()
+	else:
+		%"School".get_node("Normal School").hide()
+		%"School".get_node("Fancy School").show()
+
+func free_school():
+	%"School".get_node("Free").show()
 
 func add_school(amount: int):
 	pass

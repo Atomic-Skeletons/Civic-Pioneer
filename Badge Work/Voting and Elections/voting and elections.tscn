@@ -43,12 +43,15 @@
 [ext_resource type="Texture2D" uid="uid://sn4jucenerht" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_E_Streets.png" id="23_ne1hv"]
 [ext_resource type="PackedScene" uid="uid://7lvkmv7wplr0" path="res://Badge Work/Voting and Elections/Building Scripts/office.tscn" id="23_plu0b"]
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
+[ext_resource type="Texture2D" uid="uid://c2wyop1y5ves" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Rundown_School.png" id="24_ltoav"]
 [ext_resource type="Texture2D" uid="uid://dxwr3o5i1q1wd" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Ad1.png" id="24_x4rpk"]
+[ext_resource type="Texture2D" uid="uid://bovnktg0tybyj" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/School 2.0.png" id="25_5em8l"]
 [ext_resource type="Texture2D" uid="uid://j0n453x2qrr8" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Ad2.png" id="25_5itpa"]
 [ext_resource type="Script" uid="uid://clq5vuy4cqaax" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_labor_laws_less_jobs.gd" id="25_in2an"]
 [ext_resource type="Script" uid="uid://bv1dn770b6fo7" path="res://Badge Work/Voting and Elections/debug_controls.gd" id="25_ne1hv"]
 [ext_resource type="PackedScene" uid="uid://b4qvl2roi5wnd" path="res://Badge Work/Voting and Elections/Building Scripts/tree.tscn" id="25_plu0b"]
 [ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://Badge Work/Voting and Elections/UI/ui theme.tres" id="25_rv02b"]
+[ext_resource type="Texture2D" uid="uid://bh6mqdp66l8s4" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Fancy_School2.png" id="26_bek8p"]
 [ext_resource type="Script" uid="uid://dns1qbujveny1" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_less_food_variety.gd" id="26_mddu2"]
 [ext_resource type="Texture2D" uid="uid://bo4jflsro3v1i" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/AdWar.png" id="26_ndjqp"]
 [ext_resource type="FontFile" uid="uid://dvgbola2ka1it" path="res://Badge Work/Voting and Elections/UI/Redaction35-Regular.ttf" id="26_rv02b"]
@@ -70,6 +73,7 @@
 [ext_resource type="Script" uid="uid://plllptroqhvm" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/debt_erased_worse_environment.gd" id="40_x60kr"]
 [ext_resource type="Script" uid="uid://cyb0t1o0bohmj" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_voting_locations_public_voting_data.gd" id="41_3gkog"]
 [ext_resource type="Script" uid="uid://dgp4gvs64tdll" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_taxes.gd" id="42_f0w5k"]
+[ext_resource type="Script" uid="uid://bpromwn7eikcj" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_money_schools_less_money_hospitals.gd" id="60_5em8l"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_qyv3g"]
 random_pitch = 1.0293022
@@ -442,6 +446,40 @@ vertices = PackedVector2Array(-91, -33, 72, -31, 74, 43, -91, 45)
 affect_navigation_mesh = true
 carve_navigation_mesh = true
 
+[node name="School" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1456998897 groups=["Lake"]]
+unique_name_in_owner = true
+y_sort_enabled = true
+position = Vector2(805, 527)
+
+[node name="Rundown School" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=253051681]
+visible = false
+position = Vector2(0, -7.9999995)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("24_ltoav")
+
+[node name="Normal School" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=1522072665]
+position = Vector2(-19.999998, 6.00003)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("25_5em8l")
+
+[node name="Fancy School" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=619856984]
+visible = false
+position = Vector2(11.999999, 3.9999692)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("26_bek8p")
+
+[node name="Free" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=1931129626]
+visible = false
+position = Vector2(-51, 9)
+scale = Vector2(0.24399999, 0.24399999)
+texture = ExtResource("18_ndjqp")
+offset = Vector2(-11.985, -85.15)
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/School" unique_id=539933156]
+vertices = PackedVector2Array(-91, -33, 72, -33, 72, 29, -91, 28)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+
 [node name="New Person Spawn Point" type="Marker2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1771133542]
 unique_name_in_owner = true
 position = Vector2(1256, 379)
@@ -479,7 +517,7 @@ texture = ExtResource("25_5itpa")
 [node name="AdWar" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1329481556]
 unique_name_in_owner = true
 visible = false
-position = Vector2(920, 596)
+position = Vector2(983, 609)
 
 [node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/AdWar" unique_id=2050721116]
 position = Vector2(-33, -60)
@@ -603,6 +641,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Ballot Controller" type="Control" parent="CanvasLayer" unique_id=897316481]
+visible = false
 texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
@@ -1071,22 +1110,14 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
-unique_name_in_owner = true
-layout_mode = 0
-offset_left = 2939.0
-offset_top = 6.0
-offset_right = 4479.0
-offset_bottom = 1826.0
-
-[node name="Button" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=534210088]
+[node name="Button" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=534210088]
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("7_xkars")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button" unique_id=1126521691]
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button" unique_id=1126521691]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1100,6 +1131,58 @@ text = "[color=green]More money invested in hospitals, [color=red]but less money
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Button7" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1382013529]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("60_5em8l")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button7" unique_id=141930925]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]More money invested in schools, [color=red]but less money invested in hospitals"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button24" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=696253262]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("34_qbe76")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button24" unique_id=687014235]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]College is free, [color=red]but less voting booths during elections"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2939.0
+offset_top = 6.0
+offset_right = 4479.0
+offset_bottom = 1826.0
 
 [node name="Button7" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1569961477]
 custom_minimum_size = Vector2(500, 100)
@@ -1296,28 +1379,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More money invested in schools, [color=red]but less money invested in hospitals"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button24" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=696253262]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("34_qbe76")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button24" unique_id=687014235]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]College is free, [color=red]but less voting booths during elections"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1

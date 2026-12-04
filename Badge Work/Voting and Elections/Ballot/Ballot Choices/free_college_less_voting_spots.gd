@@ -7,6 +7,7 @@ func _ready() -> void:
 	
 	event_queue = [
 		town_events.less_voting_locations, 
+		town_events.free_school,
 		func():
 			town_variables.add_people(2)
 			,
