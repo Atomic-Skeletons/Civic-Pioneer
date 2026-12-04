@@ -22,7 +22,6 @@
 [ext_resource type="Texture2D" uid="uid://cdkspi8owrn8a" path="res://Badge Work/Voting and Elections/Citizens/Textures/Picket1.png" id="19_nwphp"]
 [ext_resource type="Texture2D" uid="uid://dd05s25wj60sb" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign1.png" id="20_6by8u"]
 [ext_resource type="Texture2D" uid="uid://cqlg710i3jdiq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign2.png" id="21_drepq"]
-[ext_resource type="Script" uid="uid://d0ashb4ect8pa" path="res://Badge Work/Voting and Elections/Building Scripts/happiness_controller.gd" id="23_drepq"]
 
 [sub_resource type="Animation" id="Animation_0sx5c"]
 length = 0.001
@@ -125,9 +124,6 @@ _data = {
 &"spin_gun_intro1": SubResource("Animation_6kjku"),
 &"spin_gun_intro2": SubResource("Animation_nwphp")
 }
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_bhunq"]
-radius = 250.0
 
 [node name="Citizen" type="Node2D" unique_id=1087789938]
 script = ExtResource("1_7isy0")
@@ -247,11 +243,3 @@ texture = ExtResource("20_6by8u")
 visible = false
 position = Vector2(-2, -18)
 texture = ExtResource("21_drepq")
-
-[node name="Happiness Controller" type="Area2D" parent="." unique_id=365212313]
-monitoring = false
-script = ExtResource("23_drepq")
-happiness_impact = -1
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Happiness Controller" unique_id=1911488177]
-shape = SubResource("CircleShape2D_bhunq")

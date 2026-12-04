@@ -118,6 +118,7 @@ func more_guns():
 		citizen.blicky_status = 1
 		if i == 0:
 			citizen.citizen.spin_gun(randi_range(1,2))
+			citizen.get_node("Special Mood Controller").monitoring = true
 			i += 1
 		
 func less_guns():

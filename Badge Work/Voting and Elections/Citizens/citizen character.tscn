@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cukig8pvt0bv0" path="res://Badge Work/Voting and Elections/Citizens/citizen_town_controller.gd" id="1_kir5p"]
 [ext_resource type="PackedScene" uid="uid://d2a1jcgfy8qao" path="res://Badge Work/Voting and Elections/Citizens/citizen.tscn" id="2_12b7o"]
+[ext_resource type="Script" uid="uid://c4lc6wigsjiw0" path="res://Badge Work/Voting and Elections/Building Scripts/special_face_controller.gd" id="3_12b7o"]
 
 [sub_resource type="Animation" id="Animation_a4xjs"]
 length = 0.001
@@ -170,6 +171,9 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(20, 16)
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_ushj7"]
+radius = 100.0
+
 [node name="Citizen" type="CharacterBody2D" unique_id=1920521262 node_paths=PackedStringArray("citizen") groups=["Available Citizen", "Citizen"]]
 collision_mask = 0
 motion_mode = 1
@@ -193,5 +197,13 @@ avoidance_enabled = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=779834731]
 position = Vector2(0, -7)
 shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Special Mood Controller" type="Area2D" parent="." unique_id=969634445]
+monitoring = false
+script = ExtResource("3_12b7o")
+face = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Special Mood Controller" unique_id=1866343150]
+shape = SubResource("CircleShape2D_ushj7")
 
 [connection signal="target_reached" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_target_reached"]
