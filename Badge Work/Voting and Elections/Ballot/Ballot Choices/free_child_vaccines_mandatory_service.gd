@@ -9,7 +9,7 @@ func _ready() -> void:
 		town_events.start_war, 
 		town_events.free_hospital,
 		func():
-			town_variables.add_people(-4)
+			town_variables.add_people(-4, true)
 			,
 		func():
 			town_variables.add_happiness(+2)

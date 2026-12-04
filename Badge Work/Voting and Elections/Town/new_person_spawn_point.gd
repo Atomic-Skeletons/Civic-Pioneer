@@ -29,12 +29,15 @@ func spawn_citizen():
 	#new_citizen.add_to_group("Citizen")
 	spawned_citizen.emit()
 
-func remove_citizens(amount: int):
+func remove_citizens(amount: int, war: bool = false):
 	var citizens := get_tree().get_nodes_in_group("Citizen")
 	citizens.shuffle()
 	for i in amount:
 		var citizen : CitizenController = citizens.get(i)
 		if citizen:
+			if war:
+				citizen.citizen.helmet()
+				citizen.citizen.special_face(6)
 			citizen.nav_agent.target_position = global_position
 			citizen.leave()
 			

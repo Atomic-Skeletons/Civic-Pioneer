@@ -5,7 +5,7 @@ extends CharacterBody2D
 @onready var nav_agent: NavigationAgent2D = $NavigationAgent2D
 @export var move_speed: float = 50
 @onready var animation_player: AnimationPlayer = $"Wobble Pivot Point/AnimationPlayer"
-@onready var town_var: TownVariables = %"Town Variables"
+#@onready var town_var: TownVariables = %"Town Variables"
 var pathfinding = false
 var leaving = false
 

@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://cdkspi8owrn8a" path="res://Badge Work/Voting and Elections/Citizens/Textures/Picket1.png" id="19_nwphp"]
 [ext_resource type="Texture2D" uid="uid://dd05s25wj60sb" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign1.png" id="20_6by8u"]
 [ext_resource type="Texture2D" uid="uid://cqlg710i3jdiq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign2.png" id="21_drepq"]
+[ext_resource type="Texture2D" uid="uid://bc8m7j0iab0rq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Helmet.png" id="23_drepq"]
 
 [sub_resource type="Animation" id="Animation_0sx5c"]
 length = 0.001
@@ -84,6 +85,106 @@ tracks/4/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("HelmetPivot/Helmet:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.991347]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("HelmetPivot/Helmet:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-68, -21)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("HelmetPivot:show_behind_parent")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_st3hx"]
+resource_name = "helmet_intro"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HelmetPivot:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.73333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-1.4920511, 1.3212142437597072]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("HelmetPivot:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.345, 0.345), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("HelmetPivot/Helmet:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.6333333, 0.73333335, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.4119713648634122, -0.9913470151327792, -1.5969762655748114, -1.3212142437597072]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("HelmetPivot/Helmet:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.6333333, 0.7, 0.76666665, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-68, -21), Vector2(-32.745, -4.84), Vector2(-35.65, -4.84), Vector2(-32.745, -4.84)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("HelmetPivot:show_behind_parent")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.26666668),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
 }
 
 [sub_resource type="Animation" id="Animation_drepq"]
@@ -195,6 +296,7 @@ tracks/0/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_6by8u"]
 _data = {
 &"RESET": SubResource("Animation_0sx5c"),
+&"helmet_intro": SubResource("Animation_st3hx"),
 &"picket_intro": SubResource("Animation_drepq"),
 &"spin_gun1": SubResource("Animation_pj4dn"),
 &"spin_gun2": SubResource("Animation_6by8u"),
@@ -316,6 +418,9 @@ libraries/ = SubResource("AnimationLibrary_6by8u")
 [node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=1489204102]
 libraries/ = SubResource("AnimationLibrary_6by8u")
 
+[node name="AnimationPlayer3" type="AnimationPlayer" parent="." unique_id=155253322]
+libraries/ = SubResource("AnimationLibrary_6by8u")
+
 [node name="GunPivot" type="Node2D" parent="." unique_id=759923894]
 
 [node name="Gun" type="Sprite2D" parent="GunPivot" unique_id=1228095444]
@@ -324,3 +429,14 @@ position = Vector2(43.999996, 0)
 scale = Vector2(1.3064514, 1.3064514)
 texture = ExtResource("18_0sx5c")
 offset = Vector2(8.339508, -2.1049383)
+
+[node name="HelmetPivot" type="Node2D" parent="." unique_id=1685756965]
+show_behind_parent = true
+rotation = -1.4920511
+scale = Vector2(0.345, 0.345)
+
+[node name="Helmet" type="Sprite2D" parent="HelmetPivot" unique_id=403831210]
+self_modulate = Color(0.20392157, 0.24705882, 0.07450981, 1)
+position = Vector2(-68, -21)
+rotation = -0.991347
+texture = ExtResource("23_drepq")
