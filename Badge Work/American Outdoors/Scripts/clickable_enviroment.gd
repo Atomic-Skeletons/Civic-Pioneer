@@ -79,8 +79,9 @@ func _process(delta: float) -> void:
 		#print("complete")
 		match current_level:
 			"Everglades":
-				get_tree().change_scene_to_file("res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOGRAPHS/YELLOWSTONE_PHOTO-ANIMATED.tscn")
+				TransitionScreen.transition_to_scene_path("res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOGRAPHS/YELLOWSTONE_PHOTO-ANIMATED.tscn")
 			"YellowStone":
-				get_tree().change_scene_to_file("res://Menu Scenes/Main Menu/Main Menu.tscn")
+				SaveDataController.SAVE_FLAGS.badge_american_outdoors = true
+				TransitionScreen.transition_to_main_menu()
 	if Input.is_action_just_pressed("left click") and mouse_inside:
 		clicked()

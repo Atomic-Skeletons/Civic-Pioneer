@@ -1,4 +1,4 @@
-class_name SaveFlags
+class_name SaveFlagsScript
 extends Resource
 
 ## Any data here will be saved

@@ -1,7 +1,7 @@
 extends Node
 
 
-const SAVE_FLAGS = preload("uid://cvpmbf1g6l0lk")
+var SAVE_FLAGS : SaveFlagsScript = preload("uid://cvpmbf1g6l0lk")
 const save_file_path := "user://data.dat"
 
 
