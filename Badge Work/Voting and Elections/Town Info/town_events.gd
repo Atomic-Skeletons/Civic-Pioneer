@@ -123,6 +123,14 @@ func more_voting_locations():
 	
 func less_voting_locations():
 	pass
+
+const OFFICE = preload("uid://7lvkmv7wplr0")
+
+func more_jobs():
+	building_controller.spawn_building(OFFICE)
+	
+func less_jobs():
+	pass
 #endregion
 
 #func start_war():
