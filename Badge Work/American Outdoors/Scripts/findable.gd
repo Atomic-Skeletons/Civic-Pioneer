@@ -17,4 +17,7 @@ func _process(delta: float) -> void:
 	if !found:filled_in.hide()
 	else: 
 		filled_in.show()
-		if just_clicked: found = true; just_clicked = false
+		if just_clicked:
+			found = true
+			%CameraNoise.play()
+			just_clicked = false

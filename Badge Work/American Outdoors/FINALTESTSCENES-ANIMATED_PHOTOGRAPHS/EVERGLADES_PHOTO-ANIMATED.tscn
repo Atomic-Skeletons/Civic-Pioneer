@@ -27,6 +27,8 @@
 [ext_resource type="Texture2D" uid="uid://2n8rq1j75gbj" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/mangrove/mangrove_OFF_sil.png" id="23_1qo6k"]
 [ext_resource type="Texture2D" uid="uid://dvvk6bcm3v7x1" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/mangrove/mangrove_ON_sil.png" id="24_iqc4x"]
 [ext_resource type="AudioStream" uid="uid://c87iwjbwvnvt2" path="res://Badge Work/American Outdoors/Audio/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav" id="27_r2eq1"]
+[ext_resource type="AudioStream" uid="uid://dawisp4erx3tr" path="res://Badge Work/American Outdoors/Audio/quick-camera-click.wav" id="28_3j2ys"]
+[ext_resource type="AudioStream" uid="uid://cxns04x06qlwt" path="res://Badge Work/American Outdoors/Audio/Everglades_AMB_AlligatorCalls.wav" id="29_gwevs"]
 
 [node name="AmericanOutdoors" type="Control" unique_id=1147017361]
 layout_mode = 3
@@ -357,11 +359,22 @@ texture = ExtResource("24_iqc4x")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1140583608]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1140583608]
 stream = ExtResource("27_r2eq1")
 volume_db = -8.024
 autoplay = true
 bus = &"Music"
+
+[node name="CameraNoise" type="AudioStreamPlayer" parent="." unique_id=1555992192]
+unique_name_in_owner = true
+stream = ExtResource("28_3j2ys")
+bus = &"SFX"
+
+[node name="Ambience" type="AudioStreamPlayer" parent="." unique_id=1219587088]
+stream = ExtResource("29_gwevs")
+volume_db = -20.0
+autoplay = true
+bus = &"SFX"
 
 [connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BromeliadAnim/Clickable" method="_on_mouse_exited"]
