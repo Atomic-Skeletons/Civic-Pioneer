@@ -1,0 +1,326 @@
+[gd_scene format=3 uid="uid://d2a1jcgfy8qao"]
+
+[ext_resource type="Script" uid="uid://u2pwdmicqfcv" path="res://Badge Work/Voting and Elections/Citizens/citizen.gd" id="1_7isy0"]
+[ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="1_dr2ux"]
+[ext_resource type="Texture2D" uid="uid://cjxkh1sdn8j5n" path="res://Badge Work/Voting and Elections/Citizens/Textures/Joy1.png" id="2_7isy0"]
+[ext_resource type="Texture2D" uid="uid://b1rl2yoj0pemg" path="res://Badge Work/Voting and Elections/Citizens/Textures/Smile.png" id="3_0sx5c"]
+[ext_resource type="Texture2D" uid="uid://qpqdmjmsh6o7" path="res://Badge Work/Voting and Elections/Citizens/Textures/Flat.png" id="4_pj4dn"]
+[ext_resource type="Texture2D" uid="uid://bqrv4c6wq0r3w" path="res://Badge Work/Voting and Elections/Citizens/Textures/Frown.png" id="5_6kjku"]
+[ext_resource type="Texture2D" uid="uid://kshjaol4xiwp" path="res://Badge Work/Voting and Elections/Citizens/Textures/Rage.png" id="6_nwphp"]
+[ext_resource type="Texture2D" uid="uid://ogcs4hligf60" path="res://Badge Work/Voting and Elections/Citizens/Textures/Baseballhat.png" id="7_6by8u"]
+[ext_resource type="Texture2D" uid="uid://c2dm7vf2r3wxy" path="res://Badge Work/Voting and Elections/Citizens/Textures/Fear.png" id="8_6by8u"]
+[ext_resource type="Texture2D" uid="uid://b04c3ihp8sqa3" path="res://Badge Work/Voting and Elections/Citizens/Textures/Bowlerhat.png" id="8_drepq"]
+[ext_resource type="Texture2D" uid="uid://dot5iag0tl1u3" path="res://Badge Work/Voting and Elections/Citizens/Textures/Flowerhat.png" id="9_st3hx"]
+[ext_resource type="Texture2D" uid="uid://butf46hreou54" path="res://Badge Work/Voting and Elections/Citizens/Textures/Spinnyhat.png" id="10_1c2cd"]
+[ext_resource type="Texture2D" uid="uid://b3ilcu4dxfnmg" path="res://Badge Work/Voting and Elections/Citizens/Textures/Tophat.png" id="11_3n17b"]
+[ext_resource type="Texture2D" uid="uid://b2g31flomhjlf" path="res://Badge Work/Voting and Elections/Citizens/Textures/Tie.png" id="12_yb18x"]
+[ext_resource type="Texture2D" uid="uid://bsncc6d8lda5v" path="res://Badge Work/Voting and Elections/Citizens/Textures/Shirt1.png" id="13_2cco5"]
+[ext_resource type="Texture2D" uid="uid://dmo0w6rw4yula" path="res://Badge Work/Voting and Elections/Citizens/Textures/Pants1.png" id="14_jw8b8"]
+[ext_resource type="Texture2D" uid="uid://dkuq0emxus167" path="res://Badge Work/Voting and Elections/Citizens/Textures/Bowtie.png" id="15_u5t1h"]
+[ext_resource type="Texture2D" uid="uid://b2bkx87cin4oa" path="res://Badge Work/Voting and Elections/Citizens/Textures/Undies.png" id="16_ehlpi"]
+[ext_resource type="Texture2D" uid="uid://rsqwpewxc0uq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Blicky.png" id="18_0sx5c"]
+[ext_resource type="Texture2D" uid="uid://cdkspi8owrn8a" path="res://Badge Work/Voting and Elections/Citizens/Textures/Picket1.png" id="19_nwphp"]
+[ext_resource type="Texture2D" uid="uid://dd05s25wj60sb" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign1.png" id="20_6by8u"]
+[ext_resource type="Texture2D" uid="uid://cqlg710i3jdiq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign2.png" id="21_drepq"]
+
+[sub_resource type="Animation" id="Animation_0sx5c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GunPivot/Gun:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GunPivot:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PicketPivot:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-1.4920511]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PicketPivot:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.345, 0.345)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("PicketPivot/Picket:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_drepq"]
+resource_name = "picket_intro"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PicketPivot:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6, 0.76666665),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-1.4920511, 0.08203047484373328, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PicketPivot:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.345, 0.345), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PicketPivot/Picket:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.6333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.4119713648634122, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_pj4dn"]
+resource_name = "spin_gun1"
+length = 0.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GunPivot/Gun:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 3.141592653589793, 6.283185307179586]
+}
+
+[sub_resource type="Animation" id="Animation_6by8u"]
+resource_name = "spin_gun2"
+length = 0.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GunPivot/Gun:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -3.141592653589793, -6.283185307179586]
+}
+
+[sub_resource type="Animation" id="Animation_6kjku"]
+resource_name = "spin_gun_intro1"
+length = 0.33333334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GunPivot:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.19999999, 0.26666668, 0.33333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -0.2617993877991494, -0.2617993877991494, 0.17453292519943295, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_nwphp"]
+resource_name = "spin_gun_intro2"
+length = 0.33333334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GunPivot:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.19999999, 0.26666668, 0.33333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.2617993877991494, 0.2617993877991494, -0.17453292519943295, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6by8u"]
+_data = {
+&"RESET": SubResource("Animation_0sx5c"),
+&"picket_intro": SubResource("Animation_drepq"),
+&"spin_gun1": SubResource("Animation_pj4dn"),
+&"spin_gun2": SubResource("Animation_6by8u"),
+&"spin_gun_intro1": SubResource("Animation_6kjku"),
+&"spin_gun_intro2": SubResource("Animation_nwphp")
+}
+
+[node name="Citizen" type="Node2D" unique_id=1087789938]
+script = ExtResource("1_7isy0")
+
+[node name="PicketPivot" type="Node2D" parent="." unique_id=711913582]
+rotation = -1.4920511
+scale = Vector2(0.345, 0.345)
+
+[node name="Picket" type="Sprite2D" parent="PicketPivot" unique_id=1994070176]
+position = Vector2(-68, -21)
+texture = ExtResource("19_nwphp")
+
+[node name="Sign1" type="Sprite2D" parent="PicketPivot/Picket" unique_id=957998266]
+position = Vector2(-4, -17)
+texture = ExtResource("20_6by8u")
+
+[node name="Sign2" type="Sprite2D" parent="PicketPivot/Picket" unique_id=229932824]
+visible = false
+position = Vector2(-2, -18)
+texture = ExtResource("21_drepq")
+
+[node name="Body" type="Sprite2D" parent="." unique_id=1473094502]
+texture = ExtResource("1_dr2ux")
+
+[node name="Faces" type="Node2D" parent="Body" unique_id=659431336]
+
+[node name="Rage" type="Sprite2D" parent="Body/Faces" unique_id=3924301]
+visible = false
+position = Vector2(-2, -30)
+texture = ExtResource("6_nwphp")
+
+[node name="Frown" type="Sprite2D" parent="Body/Faces" unique_id=844906380]
+visible = false
+position = Vector2(-2, -21)
+texture = ExtResource("5_6kjku")
+
+[node name="Flat" type="Sprite2D" parent="Body/Faces" unique_id=1118227493]
+position = Vector2(-2, -21)
+texture = ExtResource("4_pj4dn")
+
+[node name="Smile" type="Sprite2D" parent="Body/Faces" unique_id=1167011036]
+visible = false
+position = Vector2(-3, -21)
+texture = ExtResource("3_0sx5c")
+
+[node name="Joy" type="Sprite2D" parent="Body/Faces" unique_id=1700128455]
+visible = false
+position = Vector2(-3, -21)
+texture = ExtResource("2_7isy0")
+
+[node name="Fear" type="Sprite2D" parent="Body/Faces" unique_id=1965393573]
+visible = false
+position = Vector2(-3, -31)
+texture = ExtResource("8_6by8u")
+
+[node name="Outfits" type="Node2D" parent="Body" unique_id=1680432562]
+
+[node name="Speedo" type="Sprite2D" parent="Body/Outfits" unique_id=2136893801]
+visible = false
+position = Vector2(-2, 38)
+texture = ExtResource("16_ehlpi")
+
+[node name="Pants1" type="Sprite2D" parent="Body/Outfits" unique_id=1912039903]
+visible = false
+position = Vector2(-1, 40)
+texture = ExtResource("14_jw8b8")
+
+[node name="Shirt1" type="Sprite2D" parent="Body/Outfits" unique_id=2069996560]
+visible = false
+position = Vector2(-3, 20)
+texture = ExtResource("13_2cco5")
+
+[node name="Tie" type="Sprite2D" parent="Body/Outfits" unique_id=1896110516]
+visible = false
+position = Vector2(-1, 21)
+texture = ExtResource("12_yb18x")
+
+[node name="Bowtie" type="Sprite2D" parent="Body/Outfits" unique_id=1964884923]
+visible = false
+position = Vector2(-3, 13)
+texture = ExtResource("15_u5t1h")
+
+[node name="Hats" type="Node2D" parent="Body" unique_id=1124133016]
+
+[node name="Flower Hat" type="Sprite2D" parent="Body/Hats" unique_id=1386553060]
+visible = false
+position = Vector2(6, -82)
+texture = ExtResource("9_st3hx")
+
+[node name="Baseball Hat" type="Sprite2D" parent="Body/Hats" unique_id=332134203]
+visible = false
+position = Vector2(11, -64)
+texture = ExtResource("7_6by8u")
+
+[node name="Spinner Hat" type="Sprite2D" parent="Body/Hats" unique_id=633127787]
+visible = false
+position = Vector2(-24, -75)
+texture = ExtResource("10_1c2cd")
+
+[node name="Bowler Hat" type="Sprite2D" parent="Body/Hats" unique_id=1895595601]
+visible = false
+position = Vector2(-14, -70)
+texture = ExtResource("8_drepq")
+
+[node name="Top Hat" type="Sprite2D" parent="Body/Hats" unique_id=365367367]
+visible = false
+position = Vector2(-15, -77)
+texture = ExtResource("11_3n17b")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=949530863]
+libraries/ = SubResource("AnimationLibrary_6by8u")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=1489204102]
+libraries/ = SubResource("AnimationLibrary_6by8u")
+
+[node name="GunPivot" type="Node2D" parent="." unique_id=759923894]
+
+[node name="Gun" type="Sprite2D" parent="GunPivot" unique_id=1228095444]
+visible = false
+position = Vector2(43.999996, 0)
+scale = Vector2(1.3064514, 1.3064514)
+texture = ExtResource("18_0sx5c")
+offset = Vector2(8.339508, -2.1049383)

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://7lvkmv7wplr0"]
+
+[ext_resource type="Texture2D" uid="uid://dh788gqn1hdmh" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Office_Building.png" id="2_f3lhx"]
+
+[node name="Office" type="Node2D" unique_id=923107217 groups=["Building", "Office"]]
+
+[node name="Office Sprite" type="Sprite2D" parent="." unique_id=3861876]
+position = Vector2(9, -17.999996)
+scale = Vector2(0.344, 0.344)
+texture = ExtResource("2_f3lhx")
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="." unique_id=648482677]
+position = Vector2(15, 21)
+vertices = PackedVector2Array(-66, -27, 36, -27, 36, 14, -66, 15)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
