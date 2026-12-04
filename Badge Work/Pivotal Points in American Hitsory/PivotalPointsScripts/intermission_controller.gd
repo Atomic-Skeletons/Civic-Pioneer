@@ -48,7 +48,8 @@ func _on_timer_timeout() -> void:
 	PivotalPointsGlobals.JustWon = false
 	PivotalPointsGlobals.JustLost = false
 	if Game_Over == true:
-		get_tree().change_scene_to_packed(PivotalPointsGlobals.MAIN_MENU)
+		SaveDataController.SAVE_FLAGS.badge_pivotal_points_in_american_history = true
+		TransitionScreen.transition_to_main_menu()
 	else:
 		randomize()
 		PivotalPointsGlobals.minigame_scenes.shuffle()

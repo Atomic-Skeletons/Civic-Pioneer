@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ost365r4uk8e" path="res://Menu Scenes/Pause Menu/pause_menu.gd" id="1_ikxlh"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=1035131197]
+layer = 10
 script = ExtResource("1_ikxlh")
 
 [node name="PauseMenu" type="Control" parent="." unique_id=1062958088]

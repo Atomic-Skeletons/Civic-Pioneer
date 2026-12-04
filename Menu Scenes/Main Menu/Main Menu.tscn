@@ -58,17 +58,59 @@ script = ExtResource("5_d7n13")
 scene_path = "res://Badge Work/Voting and Elections/Tutorial/Voting&Election_Tutorial.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/GridContainer/Voting and Elections" unique_id=1420972299]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="MarginContainer/GridContainer/Voting and Elections/VBoxContainer" unique_id=734764806]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="MarginContainer/GridContainer/Voting and Elections/VBoxContainer" unique_id=1184511660]
+layout_mode = 2
+text = "Badge Collected!"
+horizontal_alignment = 1
+
 [node name="Debating the Constitution" type="Button" parent="MarginContainer/GridContainer" unique_id=1244788667]
 self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 16
+disabled = true
 text = "Debating the Constitution"
 autowrap_mode = 2
 script = ExtResource("5_d7n13")
-scene_path = "res://Badge Work/Debating the Constitution/Scenes/Main.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/GridContainer/Debating the Constitution" unique_id=1458053042]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="MarginContainer/GridContainer/Debating the Constitution/VBoxContainer" unique_id=2104995222]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="MarginContainer/GridContainer/Debating the Constitution/VBoxContainer" unique_id=734474785]
+visible = false
+layout_mode = 2
+text = "Badge Collected!"
+horizontal_alignment = 1
 
 [node name="Pivotal Points in American History" type="Button" parent="MarginContainer/GridContainer" unique_id=669029421]
 self_modulate = Color(1, 1, 1, 0.84313726)
@@ -82,6 +124,26 @@ script = ExtResource("5_d7n13")
 scene_path = "res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsTitleScreen.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/GridContainer/Pivotal Points in American History" unique_id=1204242410]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="MarginContainer/GridContainer/Pivotal Points in American History/VBoxContainer" unique_id=291180123]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="MarginContainer/GridContainer/Pivotal Points in American History/VBoxContainer" unique_id=1133374993]
+layout_mode = 2
+text = "Badge Collected!"
+horizontal_alignment = 1
+
 [node name="American Outdoors" type="Button" parent="MarginContainer/GridContainer" unique_id=438362197]
 self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
@@ -93,6 +155,26 @@ autowrap_mode = 2
 script = ExtResource("5_d7n13")
 scene_path = "res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOGRAPHS/EVERGLADES_PHOTO-ANIMATED.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/GridContainer/American Outdoors" unique_id=216619437]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="MarginContainer/GridContainer/American Outdoors/VBoxContainer" unique_id=1869058764]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="MarginContainer/GridContainer/American Outdoors/VBoxContainer" unique_id=127161785]
+layout_mode = 2
+text = "Badge Collected!"
+horizontal_alignment = 1
 
 [node name="American Literature" type="Button" parent="MarginContainer/GridContainer" unique_id=1766980166]
 self_modulate = Color(1, 1, 1, 0.84313726)

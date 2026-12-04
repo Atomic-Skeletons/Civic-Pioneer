@@ -92,6 +92,7 @@ _data = {
 }
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=5275702]
+layer = 200
 script = ExtResource("1_e4m28")
 
 [node name="TransitionScreen" type="Control" parent="." unique_id=596481579]
