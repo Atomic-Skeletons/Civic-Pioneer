@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d4nx18j6gm7fc"
+path="res://.godot/imported/SFX_explosion_also_distant.wav-5671c5a293ef25b301579c61654ed14a.sample"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/SFX/SFX_explosion_also_distant.wav"
+dest_files=["res://.godot/imported/SFX_explosion_also_distant.wav-5671c5a293ef25b301579c61654ed14a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

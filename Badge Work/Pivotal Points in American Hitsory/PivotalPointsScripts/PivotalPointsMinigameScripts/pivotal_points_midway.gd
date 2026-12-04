@@ -7,6 +7,14 @@ var has_drawn = false
 @onready var target_2: Area2D = $Clickabletargetasset3/Area2D
 @onready var target_3: Area2D = $Clickabletargetasset2/Area2D
 @onready var targets = [target_1, target_2, target_3]
+@onready var sfx_boat_engine: AudioStreamPlayer = $SfxBoatEngine
+
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("left click"):
+		sfx_boat_engine.play()
+	if Input.is_action_just_released("left click"):
+		sfx_boat_engine.stop()
+	pass
 
 func _on_timer_timeout() -> void:
 	end()

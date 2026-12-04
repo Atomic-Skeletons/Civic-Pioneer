@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d152xqp36ktqq"
+path="res://.godot/imported/UI_Lose_Life_01.mp3-5c0b48858f72b74f8a0a6be1b6c8977d.mp3str"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_Lose_Life_01.mp3"
+dest_files=["res://.godot/imported/UI_Lose_Life_01.mp3-5c0b48858f72b74f8a0a6be1b6c8977d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

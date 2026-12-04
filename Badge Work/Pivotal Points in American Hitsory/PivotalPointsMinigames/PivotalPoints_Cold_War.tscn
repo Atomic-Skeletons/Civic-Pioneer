@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dgibkxlo6d30j" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Flag_of_the_United_States.svg" id="3_xr37n"]
 [ext_resource type="Texture2D" uid="uid://c1m8nf04tk3yw" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Flag_of_the_Soviet_Union.svg" id="4_30n6t"]
 [ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="6_30n6t"]
+[ext_resource type="AudioStream" uid="uid://d4nx18j6gm7fc" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/SFX/SFX_explosion_also_distant.wav" id="7_8xjsx"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8lycp"]
 
@@ -27,6 +28,8 @@ colors = PackedColorArray(0, 1, 0, 1)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_smp6v"]
 gradient = SubResource("Gradient_jl0pv")
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+
 [node name="PivotalPointsColdWar" type="Node2D" unique_id=1107935986]
 script = ExtResource("1_2faxa")
 
@@ -38,6 +41,9 @@ texture = ExtResource("2_xr37n")
 [node name="Timer" type="Timer" parent="." unique_id=453064545]
 wait_time = 3.0
 autostart = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=936231193]
+wait_time = 2.0
 
 [node name="Button" type="Button" parent="." unique_id=1595445323]
 offset_left = 360.0
@@ -89,5 +95,12 @@ script = ExtResource("6_30n6t")
 timer = NodePath("../../Timer")
 metadata/_edit_use_anchors_ = true
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=405265238]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+
+[node name="SfxExplosionAlsoDistant" type="AudioStreamPlayer" parent="." unique_id=2042117456]
+stream = ExtResource("7_8xjsx")
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

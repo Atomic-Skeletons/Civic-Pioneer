@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://mrdbhft20jt7" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/clickabletargetasset.png" id="3_77skg"]
 [ext_resource type="Script" uid="uid://dvt640vg2tcej" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/bus_boycott_button_randomizer.gd" id="4_dh4f5"]
 [ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="5_77skg"]
+[ext_resource type="AudioStream" uid="uid://cs4ee11tom8b1" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/AMB/AMB_Walla.wav" id="6_f5jfe"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_my8hp"]
 content_margin_left = 4.0
@@ -135,6 +136,9 @@ texture_progress = SubResource("GradientTexture2D_tks3v")
 script = ExtResource("5_77skg")
 timer = NodePath("../../Timer")
 metadata/_edit_use_anchors_ = true
+
+[node name="AmbWalla" type="AudioStreamPlayer" parent="." unique_id=548477366]
+stream = ExtResource("6_f5jfe")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CorrectButton" to="." method="_on_correct_button_pressed"]

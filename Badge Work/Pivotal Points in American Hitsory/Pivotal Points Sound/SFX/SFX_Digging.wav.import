@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bjvhpf1d3iqfn"
+path="res://.godot/imported/SFX_Digging.wav-79869b34905f4aee4c8d2a409f93a388.sample"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/SFX/SFX_Digging.wav"
+dest_files=["res://.godot/imported/SFX_Digging.wav-79869b34905f4aee4c8d2a409f93a388.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

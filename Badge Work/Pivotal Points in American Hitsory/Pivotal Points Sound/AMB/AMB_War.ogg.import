@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ce88082a0moc1"
+path="res://.godot/imported/AMB_War.ogg-2c1501f7330f5751f85c9d11e4a302bd.oggvorbisstr"
+
+[deps]
+
+source_file="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/AMB/AMB_War.ogg"
+dest_files=["res://.godot/imported/AMB_War.ogg-2c1501f7330f5751f85c9d11e4a302bd.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

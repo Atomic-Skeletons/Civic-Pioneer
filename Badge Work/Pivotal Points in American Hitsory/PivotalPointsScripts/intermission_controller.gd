@@ -12,6 +12,9 @@ const FULL_HEART_TEST = preload("uid://cvxw7elxqu7a3")
 @onready var score_display: Label = $ScoreDisplay
 @onready var ready_text: Label = $ReadyText
 
+@onready var ui_success: AudioStreamPlayer = $UiSuccess
+@onready var ui_lose_life_01: AudioStreamPlayer = $UiLoseLife01
+
 var Game_Over = false
 
 # Called when the node enters the scene tree for the first time.
@@ -27,6 +30,11 @@ func _ready() -> void:
 		ready_text.text = "GAME OVER"
 		Game_Over = true
 	score_display.text = str(PivotalPointsGlobals.score)
+	
+	if PivotalPointsGlobals.JustWon:
+		ui_success.play()
+	if PivotalPointsGlobals.JustLost:
+		ui_lose_life_01.play()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -36,8 +44,10 @@ func _process(delta: float) -> void:
 
 
 func _on_timer_timeout() -> void:
+	PivotalPointsGlobals.JustWon = false
+	PivotalPointsGlobals.JustLost = false
 	if Game_Over:
-		get_tree().change_scene_to_packed(PivotalPointsGlobals.MAIN_MENU)
+		get_tree().change_scene_to_packed(PivotalPointsGlobals.PIVOTAL_POINTS_TITLE_SCREEN)
 	else:
 		randomize()
 		PivotalPointsGlobals.minigame_scenes.shuffle()

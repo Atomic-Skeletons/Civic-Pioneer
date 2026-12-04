@@ -104,7 +104,10 @@ script = ExtResource("4_rhib3")
 timer = NodePath("../../Timer")
 metadata/_edit_use_anchors_ = true
 
+[node name="Timer2" type="Timer" parent="." unique_id=1736992459]
+
 [connection signal="pressed" from="VBoxContainer/Button1" to="." method="_on_button_1_pressed"]
 [connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]

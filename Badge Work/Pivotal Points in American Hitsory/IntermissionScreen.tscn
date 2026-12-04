@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://qq0rdi0cb0ck" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/intermission_controller.gd" id="1_vjlu7"]
 [ext_resource type="Texture2D" uid="uid://bolih7w8bg7t8" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/intermissionbackground.png" id="2_ajd4u"]
 [ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="3_wyv46"]
+[ext_resource type="AudioStream" uid="uid://d152xqp36ktqq" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_Lose_Life_01.mp3" id="5_8lycp"]
+[ext_resource type="AudioStream" uid="uid://47dkugurlwm0" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/UI/UI_Success.mp3" id="6_ht20e"]
 
 [sub_resource type="Gradient" id="Gradient_ajd4u"]
 offsets = PackedFloat32Array(0.017441861)
@@ -103,5 +105,11 @@ texture_progress = SubResource("GradientTexture2D_37u2q")
 script = ExtResource("3_wyv46")
 timer = NodePath("../../Timer")
 metadata/_edit_use_anchors_ = true
+
+[node name="UiLoseLife01" type="AudioStreamPlayer" parent="." unique_id=2127462717]
+stream = ExtResource("5_8lycp")
+
+[node name="UiSuccess" type="AudioStreamPlayer" parent="." unique_id=404001627]
+stream = ExtResource("6_ht20e")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
