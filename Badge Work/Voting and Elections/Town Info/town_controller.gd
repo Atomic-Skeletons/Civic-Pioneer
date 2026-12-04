@@ -41,8 +41,11 @@ func start_time_pass():
 	
 	# after the last event happens
 	event_tween.tween_interval(event_delay_seconds)
-	event_tween.tween_callback(event_queue_done)
-	ballot_count += 1
+	if ballot_count < end_at_ballot-1:
+		event_tween.tween_callback(event_queue_done)
+		ballot_count += 1
+	else:
+		%"EndScreen".show()
 
 func _on_happiness_changed(amount):
 	#Update citizen happiness

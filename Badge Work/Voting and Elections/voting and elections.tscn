@@ -69,6 +69,7 @@
 [ext_resource type="Script" uid="uid://cvafqsff5oq2f" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/free_healthcare_more_execution.gd" id="36_xw1d6"]
 [ext_resource type="Script" uid="uid://cjtxiqmvo4707" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/less_guns_no_unions.gd" id="37_bd64r"]
 [ext_resource type="Script" uid="uid://d3g5ibhwrx24r" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/stimulus_oil_homes.gd" id="38_pw176"]
+[ext_resource type="Script" uid="uid://bsf5ihs3rg1m1" path="res://Badge Work/Voting and Elections/UI/exit_button.gd" id="39_bek8p"]
 [ext_resource type="Script" uid="uid://nnxt02ixpcwr" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_homes_children_are_property.gd" id="39_q1fqj"]
 [ext_resource type="Script" uid="uid://plllptroqhvm" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/debt_erased_worse_environment.gd" id="40_x60kr"]
 [ext_resource type="Script" uid="uid://cyb0t1o0bohmj" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_voting_locations_public_voting_data.gd" id="41_3gkog"]
@@ -639,6 +640,50 @@ size_flags_vertical = 3
 texture = ExtResource("22_05xo1")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="EndScreen" type="CanvasLayer" parent="CanvasLayer/GUI" unique_id=254692839]
+unique_name_in_owner = true
+layer = 2
+visible = false
+
+[node name="Sprite2D" type="TextureRect" parent="CanvasLayer/GUI/EndScreen" unique_id=487597282]
+offset_left = 198.0
+offset_top = 150.00002
+offset_right = 1079.0
+offset_bottom = 571.0
+texture = ExtResource("27_35bgv")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/GUI/EndScreen/Sprite2D" unique_id=78363075]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.49887085
+offset_top = -5.132721
+offset_right = 0.49887085
+offset_bottom = -5.132721
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+mouse_filter = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 21
+bbcode_enabled = true
+text = "[color=black]All 10 Votes Complete!"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/GUI/EndScreen/Sprite2D/RichTextLabel" unique_id=527671870]
+layout_mode = 0
+offset_left = 366.50113
+offset_top = 230.1327
+offset_right = 511.50113
+offset_bottom = 258.1327
+text = "Back to Main Menu"
+script = ExtResource("39_bek8p")
 
 [node name="Ballot Controller" type="Control" parent="CanvasLayer" unique_id=897316481]
 texture_filter = 1
@@ -1509,6 +1554,7 @@ autowrap_mode = 2
 [connection signal="people_removed" from="Town Variables" to="Citiy Map Mask/City Map/Town/Town Navigation Region/New Person Spawn Point" method="remove_citizens"]
 [connection signal="body_entered" from="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D/Happiness Controller" to="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" method="_on_happiness_controller_body_entered"]
 [connection signal="body_exited" from="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake/Node2D/Happiness Controller" to="Citiy Map Mask/City Map/Town/Town Navigation Region/Lake" method="_on_happiness_controller_body_exited"]
+[connection signal="pressed" from="CanvasLayer/GUI/EndScreen/Sprite2D/RichTextLabel/Button" to="CanvasLayer/GUI/EndScreen/Sprite2D/RichTextLabel/Button" method="_on_pressed"]
 [connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot Controller/CenterContainer" method="_on_toggle_ballot_pressed"]
 [connection signal="selected_ballot" from="CanvasLayer/Ballot Controller" to="CanvasLayer/Ballot History Controller" method="_add_ballot_to_history"]
 [connection signal="pressed" from="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/CenterContainer/Pass Ballot Button" to="CanvasLayer/Ballot Controller" method="on_ballot_passed"]
