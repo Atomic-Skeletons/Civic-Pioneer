@@ -37,9 +37,12 @@ func generate_ballot():
 		
 		ballot_button.reparent(child)
 		
-		ballot_button.pressed.connect(on_ballot_choice_pressed.bind(ballot_button))
+		if not ballot_button.pressed.is_connected(on_ballot_choice_pressed):
+			ballot_button.pressed.connect(on_ballot_choice_pressed.bind(ballot_button))
 		
 		current_ballot_choices.append(ballot_button)
+		ballot_button.on_hover()
+		ballot_button.on_unhover()
 	# make the menu and the button visible
 	show()
 
@@ -70,14 +73,33 @@ func on_ballot_passed():
 	
 	selected_ballot.emit(selected_ballot_choice)
 	hide()
+	return_unselected_ballots()
+
+func return_unselected_ballots():
+	var unselected : Array[BallotChoice] = get_unselected_ballots()
+	for ballot in unselected:
+		ballot.reparent(all_ballot_buttons)
+		current_ballot_choices.remove_at(current_ballot_choices.find(ballot))
+
+func get_unselected_ballots() -> Array[BallotChoice]:
+	if selected_ballot_choice:
+		return current_ballot_choices
+	var unselected_ballot_choices : Array[BallotChoice] = []
+	for ballot in current_ballot_choices:
+		if ballot != selected_ballot_choice:
+			unselected_ballot_choices.append(ballot)
+	return unselected_ballot_choices
 
 func clear_ballot():
+	return_unselected_ballots()
 	for ballot_button : BallotChoice in current_ballot_choices:
 		ballot_button.queue_free()
+	selected_ballot_choice = null
 	
 	current_ballot_choices.clear()
 
 func clear_ballot_nodes():
+	return_unselected_ballots()
 	for child in ballot_holder.get_children():
 		if child.get_children().size() > 0:
 			var child_child = child.get_child(0)
