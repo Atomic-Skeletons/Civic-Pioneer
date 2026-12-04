@@ -81,6 +81,7 @@ func _process(delta: float) -> void:
 			"Everglades":
 				get_tree().change_scene_to_file("res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOGRAPHS/YELLOWSTONE_PHOTO-ANIMATED.tscn")
 			"YellowStone":
+				#SaveFlags.badge_american_outdoors = true
 				get_tree().change_scene_to_file("res://Menu Scenes/Main Menu/Main Menu.tscn")
 	if Input.is_action_just_pressed("left click") and mouse_inside:
 		clicked()
