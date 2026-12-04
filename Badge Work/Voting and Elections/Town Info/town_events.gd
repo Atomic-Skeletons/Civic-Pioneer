@@ -113,7 +113,10 @@ func less_guns():
 		citizen.blicky_status = 0
 	
 func bigger_prison():
-	pass
+	var prison = %"Prison"
+	prison.get_node("Normal Prison").hide()
+	prison.get_node("Bigger Prison").show()
+	prison.get_node("Happiness Controller").happiness_impact = -2
 	
 func more_voting_locations():
 	pass

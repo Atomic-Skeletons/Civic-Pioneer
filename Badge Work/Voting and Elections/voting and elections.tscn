@@ -10,7 +10,6 @@
 [ext_resource type="Script" uid="uid://b6wdc4rseeh72" path="res://Badge Work/Voting and Elections/Events/custom_town_events.gd" id="4_e0rjd"]
 [ext_resource type="Script" uid="uid://cs107gil8lln0" path="res://Badge Work/Voting and Elections/Town Info/town_checks.gd" id="5_ehikg"]
 [ext_resource type="Script" uid="uid://8r1lnmgx42ky" path="res://Badge Work/Voting and Elections/Ballot/voting_ballot_controller.gd" id="5_uj6sv"]
-[ext_resource type="Texture2D" uid="uid://o4r408g80xpf" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Grocery Store.png" id="6_a4xjs"]
 [ext_resource type="Texture2D" uid="uid://mrof4n4w3mu4" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_D.png" id="6_ehikg"]
 [ext_resource type="Script" uid="uid://doljjad7hjdr5" path="res://Badge Work/Voting and Elections/Town/town_navigation_region.gd" id="7_01u81"]
 [ext_resource type="Texture2D" uid="uid://tmdjsjdals6o" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Lake Dirty.png" id="7_4e643"]
@@ -20,20 +19,22 @@
 [ext_resource type="Script" uid="uid://67v2l0inx2kn" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/build_community_tax_increase.gd" id="8_1gur6"]
 [ext_resource type="Script" uid="uid://kp4t41s53mbt" path="res://Badge Work/Voting and Elections/Building Scripts/lake_controller.gd" id="8_6l022"]
 [ext_resource type="Script" uid="uid://bka42i8ytlhnt" path="res://Badge Work/Voting and Elections/UI/happiness_bar.gd" id="8_a4xjs"]
-[ext_resource type="Texture2D" uid="uid://crp0si2k1e76d" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Hospital.png" id="9_8e2of"]
 [ext_resource type="Script" uid="uid://dtd2a5tnj4y3a" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/minus_taxes_immediate_jail.gd" id="9_80bto"]
 [ext_resource type="Script" uid="uid://cuxd7xh2g3jj7" path="res://Badge Work/Voting and Elections/Town/new_person_spawn_point.gd" id="9_syrl7"]
 [ext_resource type="Script" uid="uid://divxobgy2kf4h" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/college_free_companies_turn_down.gd" id="10_2vl3h"]
-[ext_resource type="Texture2D" uid="uid://dkxml8tst6an3" path="res://Badge Work/Voting and Elections/Town/Art/Buildings/Hospital Fancy.png" id="10_hk3q0"]
 [ext_resource type="AudioStream" uid="uid://8v0lovbq4gn7" path="res://Badge Work/Voting and Elections/Audio/SFX/SFX_Building.wav" id="10_qyv3g"]
 [ext_resource type="PackedScene" uid="uid://crqm50076swh5" path="res://Badge Work/Voting and Elections/Building Scripts/house.tscn" id="12_plu0b"]
 [ext_resource type="Script" uid="uid://bh8letn838n0m" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/minus_taxes_start_war.gd" id="16_syrl7"]
+[ext_resource type="Texture2D" uid="uid://cqri2nfqtb0mg" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Grocery Store.png" id="17_6l022"]
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
+[ext_resource type="Texture2D" uid="uid://cj5r3608gpxld" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Hospital.png" id="18_35bgv"]
 [ext_resource type="Script" uid="uid://c6lv4jglobolw" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheap_rent_one_language.gd" id="18_yp86b"]
 [ext_resource type="Script" uid="uid://4cbh0yde464p" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_rich_tax_more_coup_risk.gd" id="19_d7cqg"]
+[ext_resource type="Texture2D" uid="uid://bbynddetovq5e" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/fancy_hospital.png" id="19_rv02b"]
 [ext_resource type="Script" uid="uid://d3pxky03eq42w" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/anti_corruption_harsher_drug_laws.gd" id="20_nvi2e"]
 [ext_resource type="Script" uid="uid://bhhurrvbqt8om" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/less_ads_expensive_food.gd" id="21_t111m"]
 [ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="22_05xo1"]
+[ext_resource type="PackedScene" uid="uid://brssi4pxohk0s" path="res://Badge Work/Voting and Elections/Building Scripts/prison.tscn" id="22_35bgv"]
 [ext_resource type="Script" uid="uid://clajfvi5w7h14" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheaper_food_more_guns.gd" id="22_jcffi"]
 [ext_resource type="Script" uid="uid://4ig2vevs7lal" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_languages_worse_environment.gd" id="23_0roc6"]
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
@@ -366,7 +367,7 @@ position = Vector2(427, 332)
 [node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Grocery Store" unique_id=1160797426]
 position = Vector2(10.999999, 0)
 scale = Vector2(0.344, 0.344)
-texture = ExtResource("6_a4xjs")
+texture = ExtResource("17_6l022")
 
 [node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Grocery Store" unique_id=1548311948]
 position = Vector2(0, -17)
@@ -382,14 +383,14 @@ position = Vector2(786, 224)
 unique_name_in_owner = true
 position = Vector2(0, -3.0517578e-05)
 scale = Vector2(0.344, 0.344)
-texture = ExtResource("9_8e2of")
+texture = ExtResource("18_35bgv")
 
 [node name="Fancy Hospital" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Hospital" unique_id=1089408242]
 unique_name_in_owner = true
 visible = false
 position = Vector2(0, -3.0517578e-05)
 scale = Vector2(0.344, 0.344)
-texture = ExtResource("10_hk3q0")
+texture = ExtResource("19_rv02b")
 
 [node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Hospital" unique_id=60411379]
 vertices = PackedVector2Array(-91, -33, 72, -31, 74, 43, -91, 45)
@@ -403,6 +404,9 @@ script = ExtResource("9_syrl7")
 
 [node name="Tree" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=140938577 instance=ExtResource("25_plu0b")]
 position = Vector2(1027, 330)
+
+[node name="Prison" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1143384408 groups=["Lake"] instance=ExtResource("22_35bgv")]
+position = Vector2(525, 570)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=822260490]
 
