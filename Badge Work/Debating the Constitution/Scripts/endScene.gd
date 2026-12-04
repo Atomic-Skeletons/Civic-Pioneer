@@ -32,9 +32,11 @@ func _ready() -> void:
 		rulingcount +=1
 	
 	endText.text = "We hope this was an interesting view into the inner workings of the US Constitution\n\nOverall you agreed with the court on "+str(rulingcount)+"/5 cases.\nAnd you agreed with the relevant amendment on "+str(amendmentcount)+"/5 cases.
-	\nRemember. There's no right or wrong answer here. Just a comparison of if you agree or not."
+	\nRemember. There's no right or wrong answer here. Just a comparison of if you agree or not.\n\n\nPress enter to go back to the main menu"
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if Input.is_action_just_pressed("Enter"):
+		SaveDataController.SAVE_FLAGS.badge_debating_the_constitution = true
+		TransitionScreen.transition_to_main_menu()
