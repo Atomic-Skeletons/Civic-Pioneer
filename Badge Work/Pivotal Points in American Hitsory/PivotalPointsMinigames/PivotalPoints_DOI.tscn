@@ -3,6 +3,21 @@
 [ext_resource type="Script" uid="uid://taelj6ssdbfk" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_doi.gd" id="1_s2fch"]
 [ext_resource type="Script" uid="uid://bg8wul2h3m1aq" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/free_draw_line2d.gd" id="2_0pnl5"]
 [ext_resource type="Texture2D" uid="uid://dn0dbbuuc1i4r" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/DOI.png" id="2_gvvqh"]
+[ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="4_7s5kp"]
+
+[sub_resource type="Gradient" id="Gradient_k5512"]
+offsets = PackedFloat32Array(0.017441861)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pawcq"]
+gradient = SubResource("Gradient_k5512")
+
+[sub_resource type="Gradient" id="Gradient_3dni5"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nqwrd"]
+gradient = SubResource("Gradient_3dni5")
 
 [node name="PivotalPointsDoi" type="Node2D" unique_id=1557395610]
 script = ExtResource("1_s2fch")
@@ -13,7 +28,7 @@ scale = Vector2(1.6364003, 1.6364003)
 texture = ExtResource("2_gvvqh")
 
 [node name="Timer" type="Timer" parent="." unique_id=1891891135]
-wait_time = 3.0
+wait_time = 4.0
 autostart = true
 
 [node name="Label" type="Label" parent="." unique_id=2102315783]
@@ -33,5 +48,23 @@ vertical_alignment = 1
 width = 2.0
 default_color = Color(0, 0, 0, 1)
 script = ExtResource("2_0pnl5")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=483756928]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer" unique_id=1228421068 node_paths=PackedStringArray("timer")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+step = 0.01
+value = 1.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_pawcq")
+texture_progress = SubResource("GradientTexture2D_nqwrd")
+script = ExtResource("4_7s5kp")
+timer = NodePath("../../Timer")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

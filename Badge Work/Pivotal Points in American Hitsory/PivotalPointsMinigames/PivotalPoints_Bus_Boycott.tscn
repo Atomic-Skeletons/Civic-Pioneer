@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bv3bq1cgiqpph" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_d_day.gd" id="1_4hkld"]
 [ext_resource type="Texture2D" uid="uid://c0w16c33ai1hw" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/busbg.png" id="2_4hkld"]
 [ext_resource type="Texture2D" uid="uid://mrdbhft20jt7" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/clickabletargetasset.png" id="3_77skg"]
+[ext_resource type="Script" uid="uid://dvt640vg2tcej" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/bus_boycott_button_randomizer.gd" id="4_dh4f5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_my8hp"]
 content_margin_left = 4.0
@@ -62,6 +63,13 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_my8hp")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_my8hp")
 theme_override_styles/hover = SubResource("StyleBoxFlat_my8hp")
 icon = ExtResource("3_77skg")
+script = ExtResource("4_dh4f5")
+
+[node name="Marker Left" type="Marker2D" parent="." unique_id=434955197]
+position = Vector2(272, 536)
+
+[node name="Marker Right" type="Marker2D" parent="." unique_id=1730135344]
+position = Vector2(1005, 528)
 
 [node name="WrongButton1" type="Button" parent="." unique_id=1720362955]
 offset_left = 408.0
