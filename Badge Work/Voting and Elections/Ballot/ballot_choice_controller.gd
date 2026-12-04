@@ -5,7 +5,7 @@ signal selected_ballot(ballot: BallotChoice)
 
 
 @onready var all_ballot_buttons: FlowContainer = %"All Ballot Buttons"
-@onready var ballot_holder: HBoxContainer = %"Ballot Holder"
+@onready var ballot_holder: VBoxContainer = %"Ballot Holder"
 var current_ballot_choices : Array[BallotChoice] = []
 @onready var pass_ballot_button: Button = %"Pass Ballot Button"
 

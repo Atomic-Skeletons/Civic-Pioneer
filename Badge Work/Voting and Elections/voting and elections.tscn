@@ -42,6 +42,8 @@
 [ext_resource type="PackedScene" uid="uid://b4qvl2roi5wnd" path="res://Badge Work/Voting and Elections/Building Scripts/tree.tscn" id="25_plu0b"]
 [ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://Badge Work/Voting and Elections/UI/ui theme.tres" id="25_rv02b"]
 [ext_resource type="Script" uid="uid://dns1qbujveny1" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_less_food_variety.gd" id="26_mddu2"]
+[ext_resource type="FontFile" uid="uid://dvgbola2ka1it" path="res://Badge Work/Voting and Elections/UI/Redaction35-Regular.ttf" id="26_rv02b"]
+[ext_resource type="Texture2D" uid="uid://b78fpg34t0g23" path="res://Badge Work/Voting and Elections/Tutorial/New Piskel.png" id="27_35bgv"]
 [ext_resource type="Script" uid="uid://d1ghyfp3dxc6q" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_fruit_trees_higher_rent.gd" id="27_mh2vn"]
 [ext_resource type="Script" uid="uid://bdculur8gp4q7" path="res://Badge Work/Voting and Elections/Ballot/ballot_history_controller.gd" id="27_ywet3"]
 [ext_resource type="Script" uid="uid://bvy5esafq3h0n" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/win_400_pay_200.gd" id="28_ywet3"]
@@ -90,6 +92,108 @@ colors = PackedColorArray(0.75933266, 0, 0.0967742, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_05xo1"]
 gradient = SubResource("Gradient_e0rjd")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rv02b"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.003849296, 0.052079387, 0.10231718, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ne1hv"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.4164972, 0.6741863, 1, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_plu0b"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mc3wj"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fkail"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="Theme" id="Theme_qyv3g"]
+Button/colors/font_color = Color(0, 0.3021677, 0, 1)
+Button/colors/font_hover_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+Button/colors/font_hover_pressed_color = Color(0, 0.3019608, 0, 1)
+Button/fonts/font = ExtResource("26_rv02b")
+Button/styles/disabled = SubResource("StyleBoxFlat_rv02b")
+Button/styles/hover = SubResource("StyleBoxFlat_ne1hv")
+Button/styles/normal = SubResource("StyleBoxFlat_plu0b")
+Button/styles/pressed = SubResource("StyleBoxFlat_mc3wj")
+Label/fonts/font = ExtResource("26_rv02b")
+Panel/styles/panel = SubResource("StyleBoxFlat_fkail")
+RichTextLabel/fonts/normal_font = ExtResource("26_rv02b")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qyv3g"]
+bg_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+border_blend = true
 
 [node name="Town Controller" type="Node2D" unique_id=1314251985]
 script = ExtResource("1_35tyh")
@@ -440,14 +544,19 @@ theme_override_constants/margin_top = 150
 theme_override_constants/margin_right = 200
 theme_override_constants/margin_bottom = 150
 
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Ballot Controller/MarginContainer" unique_id=1373399150]
+layout_mode = 2
+texture = ExtResource("27_35bgv")
+
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer" unique_id=519185645]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Ballot Holder" type="HBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=275958992]
+[node name="Ballot Holder" type="VBoxContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer" unique_id=1429725733]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
+theme = SubResource("Theme_qyv3g")
 
 [node name="CenterContainer" type="CenterContainer" parent="CanvasLayer/Ballot Controller/MarginContainer/VBoxContainer/Ballot Holder" unique_id=509411854]
 layout_mode = 2
@@ -504,9 +613,10 @@ offset_right = 2889.0
 offset_bottom = 914.0
 
 [node name="Button32" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1077975617]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_qyv3g")
 autowrap_mode = 2
 script = ExtResource("42_f0w5k")
 
@@ -518,7 +628,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Lake and rivers are cleaned up, [color=red]but taxes increase"
 scroll_active = false
@@ -526,7 +637,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button4" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=420232439]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -540,7 +651,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]College is free, [color=red]but companies can turn down applicants for any reason "
 scroll_active = false
@@ -548,7 +659,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button3" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=333047104]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -562,7 +673,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]-10% off taxes per person in household, [color=red]but debt immediately sends you to jail"
 scroll_active = false
@@ -570,7 +681,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button5" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1971080546]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -584,7 +695,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Taxes are reduced, [color=red]but go to war."
 scroll_active = false
@@ -592,7 +703,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button2" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=232320234]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -606,7 +717,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Build a community park, [color=red]but taxes are increased."
 scroll_active = false
@@ -614,7 +725,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button9" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1205065520]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -628,7 +739,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]More anti-corruption laws put into practice, [color=red]but possession of drugs is a lifetime sentence"
 scroll_active = false
@@ -636,7 +747,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button28" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1477802677]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -650,7 +761,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Receive a $50,000 check from the government, [color=red]but crude oil is poured daily over your house"
 scroll_active = false
@@ -658,7 +769,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button29" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=739534912]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -672,7 +783,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Create housing for homeless population, [color=red]but children are considered their parents’ property"
 scroll_active = false
@@ -680,7 +791,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button16" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=970556892]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -694,7 +805,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Restore forests and lakes, [color=red]but less different types of groceries at the store"
 scroll_active = false
@@ -702,7 +813,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button21" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=565428661]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -716,7 +827,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Everyone has the right to a fair job, [color=red]but waste is disposed in lakes and rivers"
 scroll_active = false
@@ -724,7 +835,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button27" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1958990894]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -738,7 +849,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_colors/selection_color = Color(0.101960786, 0.101960786, 1, 0.8)
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Stricter gun safety laws, [color=red]but unions are banned"
 scroll_active = false
@@ -746,7 +858,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button12" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1145606697]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 29
 autowrap_mode = 2
@@ -760,7 +872,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
 text = "[color=green]Groceries are less expensive, [color=red]but less gun safety laws"
 scroll_active = false
@@ -776,9 +888,9 @@ offset_right = 4479.0
 offset_bottom = 1826.0
 
 [node name="Button" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=534210088]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("7_xkars")
 
@@ -790,7 +902,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More money invested in hospitals, [color=red]but less money invested in schools"
 scroll_active = false
@@ -798,9 +910,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button6" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=460661445]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("17_lf6tb")
 
@@ -812,7 +924,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Certain medications and medical procedures are free, [color=red]but more ads in public spaces"
 scroll_active = false
@@ -820,9 +932,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button7" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1569961477]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("18_yp86b")
 
@@ -834,7 +946,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Rent is cheaper, [color=red]but only one language is legal in all public spaces"
 scroll_active = false
@@ -843,9 +955,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button8" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=38305592]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("19_d7cqg")
 
@@ -857,7 +969,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More taxes on the bourgeoise, [color=red]but risk of coup increases"
 scroll_active = false
@@ -865,9 +977,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button10" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=371288133]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("20_nvi2e")
 
@@ -879,7 +991,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More anti-corruption laws put into practice, [color=red]but possession of drugs is a lifetime sentence"
 scroll_active = false
@@ -887,9 +999,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button11" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=615618093]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("21_t111m")
 
@@ -901,7 +1013,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Less ads in public spaces, [color=red]but groceries are more expensive"
 scroll_active = false
@@ -909,9 +1021,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button13" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=2003753227]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("23_0roc6")
 
@@ -923,7 +1035,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More languages on all signage, [color=red]but less money invested in agriculture"
 scroll_active = false
@@ -931,9 +1043,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button14" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=2134826922]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("24_hjrj4")
 
@@ -945,7 +1057,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More money invested in agriculture, [color=red]but more C02 emissions"
 scroll_active = false
@@ -953,9 +1065,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button15" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=221651386]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("25_in2an")
 
@@ -967,7 +1079,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More union protection laws, [color=red]but companies are less likely to hire"
 scroll_active = false
@@ -975,9 +1087,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button17" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=55610123]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("27_mh2vn")
 
@@ -989,7 +1101,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Fruit trees are grown in public spaces, [color=red]but rent becomes more expensive"
 scroll_active = false
@@ -997,9 +1109,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button18" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=65569980]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("28_ywet3")
 
@@ -1011,7 +1123,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Each day a random citizen wins $400, [color=red]but two other citizens pay $200"
 scroll_active = false
@@ -1019,9 +1131,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button19" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1134982815]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("29_8esw7")
 
@@ -1033,7 +1145,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Children get free access to latest vaccines and medicine, [color=red]but must go to war when they turn 18"
 scroll_active = false
@@ -1041,9 +1153,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button20" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1325528151]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("30_j4xlc")
 
@@ -1055,7 +1167,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Solar panels are installed in public spaces, [color=red]but rent is more expensive"
 scroll_active = false
@@ -1063,9 +1175,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button22" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=40062503]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("32_b14xi")
 
@@ -1077,7 +1189,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Build overdose prevention centers, [color=red]but public transit becomes more expensive"
 scroll_active = false
@@ -1085,9 +1197,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button23" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=97804444]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("33_4d0y1")
 
@@ -1099,7 +1211,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More money invested in schools, [color=red]but less money invested in hospitals"
 scroll_active = false
@@ -1107,9 +1219,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button24" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=696253262]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("34_qbe76")
 
@@ -1121,7 +1233,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]College is free, [color=red]but less voting booths during elections"
 scroll_active = false
@@ -1129,9 +1241,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button25" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=245984234]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("35_pqj5x")
 
@@ -1143,7 +1255,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Stricter gun safety laws, [color=red]but prison sentences are twice as long"
 scroll_active = false
@@ -1151,9 +1263,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button26" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=829990533]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("36_xw1d6")
 
@@ -1165,7 +1277,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Free healthcare, [color=red]but death penalty is more common"
 scroll_active = false
@@ -1173,9 +1285,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button30" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=256162050]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("40_x60kr")
 
@@ -1187,7 +1299,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]All debt is erased, [color=red]but the government cuts funds on garbage"
 scroll_active = false
@@ -1195,9 +1307,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button31" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=947633699]
-custom_minimum_size = Vector2(250, 300)
+custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
-theme_override_font_sizes/font_size = 29
+theme_override_font_sizes/font_size = 20
 autowrap_mode = 2
 script = ExtResource("41_3gkog")
 
@@ -1209,7 +1321,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More voting booths, [color=red]but companies can collect your ballot data"
 scroll_active = false
