@@ -126,6 +126,9 @@
 [ext_resource type="Texture2D" uid="uid://cdwwx3rgonp6f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/TIGERBEETLE_OPT/TIGERBEETLE_optimized_anim0092.png" id="94_1whon"]
 [ext_resource type="Texture2D" uid="uid://c7yug3pyxm445" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/TIGERBEETLE_OPT/TIGERBEETLE_optimized_anim0093.png" id="95_ubgis"]
 [ext_resource type="Script" uid="uid://ce63d6rg3fnqn" path="res://Badge Work/American Outdoors/Scripts/findable.gd" id="109_qq8f7"]
+[ext_resource type="Texture2D" uid="uid://dpg7j7pb4evqd" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/yellowstone/eagle/eagle_OFF_sil.png" id="127_yafon"]
+[ext_resource type="Texture2D" uid="uid://bkcly4xkbs8am" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/yellowstone/eagle/eagle_ON_sil.png" id="128_h322s"]
+[ext_resource type="AudioStream" uid="uid://c87iwjbwvnvt2" path="res://Badge Work/American Outdoors/Audio/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav" id="129_h322s"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
 animations = [{
@@ -830,7 +833,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
-offset_transform_position = Vector2(10.26, 0)
+offset_transform_position = Vector2(24.115, 0)
 offset_transform_scale = Vector2(1.44, 1.44)
 texture = ExtResource("30_4ydbe")
 expand_mode = 1
@@ -852,6 +855,39 @@ offset_transform_enabled = true
 texture = ExtResource("31_agd8h")
 expand_mode = 1
 stretch_mode = 4
+
+[node name="eagleOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=1426546996 node_paths=PackedStringArray("filled_in")]
+layout_mode = 2
+size_flags_vertical = 3
+offset_transform_enabled = true
+offset_transform_position = Vector2(27.175, 0)
+offset_transform_scale = Vector2(1.44, 1.44)
+texture = ExtResource("127_yafon")
+expand_mode = 1
+stretch_mode = 4
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("eagleON")
+Name = "Eagle"
+
+[node name="eagleON" type="TextureRect" parent="TextureRect2/RBox/eagleOFF" unique_id=17750961]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+offset_transform_enabled = true
+texture = ExtResource("128_h322s")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2013607408]
+stream = ExtResource("129_h322s")
+volume_db = -8.024
+autoplay = true
+bus = &"Music"
 
 [connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" method="_on_mouse_exited"]

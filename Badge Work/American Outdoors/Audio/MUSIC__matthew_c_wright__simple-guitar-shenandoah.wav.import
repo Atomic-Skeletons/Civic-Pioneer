@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c87iwjbwvnvt2"
+path="res://.godot/imported/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav-db0a1cc7e2948c2864a976a8e42106a5.sample"
+
+[deps]
+
+source_file="res://Badge Work/American Outdoors/Audio/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav"
+dest_files=["res://.godot/imported/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav-db0a1cc7e2948c2864a976a8e42106a5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
