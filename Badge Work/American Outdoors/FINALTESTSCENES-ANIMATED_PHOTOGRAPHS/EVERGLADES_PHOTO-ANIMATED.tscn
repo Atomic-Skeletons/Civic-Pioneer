@@ -1,0 +1,263 @@
+[gd_scene format=3 uid="uid://rryno8f454tu"]
+
+[ext_resource type="Texture2D" uid="uid://d08ys0iqxre53" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_mangrove-biome_highres_everglades.jpg" id="1_31cy4"]
+[ext_resource type="PackedScene" uid="uid://c0iyjkmochfs8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/BROMELIAD_anim.tscn" id="2_x1ibl"]
+[ext_resource type="PackedScene" uid="uid://uj26gg74pk3x" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/CROC_anim.tscn" id="3_rt5n0"]
+[ext_resource type="PackedScene" uid="uid://bl5plvckbuwua" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/FALCON_anim.tscn" id="4_r2eq1"]
+[ext_resource type="PackedScene" uid="uid://d14ivhyawfcxg" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/MANGROVE_anim.tscn" id="5_3j2ys"]
+[ext_resource type="PackedScene" uid="uid://cb7lta8d2h4gb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SPOONBILL_anim.tscn" id="6_gwevs"]
+[ext_resource type="PackedScene" uid="uid://da68y2wej220f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/ANOLE_anim.tscn" id="7_8bjib"]
+[ext_resource type="PackedScene" uid="uid://bt3pwt0sk3ygs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/SAWGRASS_anim.tscn" id="8_65141"]
+[ext_resource type="Script" uid="uid://vc2u5ffkvely" path="res://Badge Work/American Outdoors/camera_2.gd" id="9_r7hg4"]
+[ext_resource type="Texture2D" uid="uid://bkvkqnuydc22r" path="res://Badge Work/American Outdoors/FINAL_Assets/PICTUREFRAME_middlelayer/everglade-PHOTOFRAME_final-everglades01.png" id="10_7n3d7"]
+[ext_resource type="Texture2D" uid="uid://d4ipu6rielcvy" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/anole/anole_OFF_sil.png" id="11_c5o41"]
+[ext_resource type="Texture2D" uid="uid://cnb0c2jn6ewll" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/anole/anole_ON_sil.png" id="12_muv5x"]
+[ext_resource type="Texture2D" uid="uid://87eoiwlage7v" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/bromeliad/bromeliad_OFF_sil.png" id="13_e3mod"]
+[ext_resource type="Texture2D" uid="uid://bda1kv00f0bte" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/bromeliad/bromeliad_ON_sil.png" id="14_dw3fe"]
+[ext_resource type="Texture2D" uid="uid://b48mofwb55qnx" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/croc/croc_OFF_sil.png" id="15_tcbjc"]
+[ext_resource type="Texture2D" uid="uid://bqi1guaee87g8" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/croc/croc_ON_sil.png" id="16_putq6"]
+[ext_resource type="Texture2D" uid="uid://v3fx3ba2yx61" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/falcon/falcon_OFF_sil.png" id="17_bdtkj"]
+[ext_resource type="Texture2D" uid="uid://bv4ci77kqehn0" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/falcon/falcon_ON_sil.png" id="18_djbs7"]
+[ext_resource type="Texture2D" uid="uid://cw2f1epuo6yqk" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/sawgrass/sawgrass_OFF_sil.png" id="19_2rrom"]
+[ext_resource type="Texture2D" uid="uid://t5r1h3jp8khb" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/sawgrass/sawgrass_ON_sil.png" id="20_w2bkt"]
+[ext_resource type="Texture2D" uid="uid://cknd7un4kx8tp" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/spoonbill/spoonbill_OFF_sil.png" id="21_kv3yb"]
+[ext_resource type="Texture2D" uid="uid://cv8jaa3ydfkpc" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/spoonbill/spoonbill_ON_sil.png" id="22_gxklx"]
+[ext_resource type="Texture2D" uid="uid://2n8rq1j75gbj" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/mangrove/mangrove_OFF_sil.png" id="23_1qo6k"]
+[ext_resource type="Texture2D" uid="uid://dvvk6bcm3v7x1" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/everglades/mangrove/mangrove_ON_sil.png" id="24_iqc4x"]
+
+[node name="AmericanOutdoors" type="Control" unique_id=1147017361]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=70214060]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 80.0
+offset_right = 1181.0
+offset_bottom = 640.0
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1575165053]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1081, 560)
+size_2d_override = Vector2i(6564, 3404)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="photograph_bg" type="Sprite2D" parent="SubViewportContainer/SubViewport" unique_id=424652665]
+scale = Vector2(1.5997747, 1.5997747)
+texture = ExtResource("1_31cy4")
+centered = false
+
+[node name="ANIMATED_ELEMENTS" type="Node2D" parent="SubViewportContainer/SubViewport" unique_id=1215149836]
+
+[node name="BromeliadAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=394407981 instance=ExtResource("2_x1ibl")]
+position = Vector2(721, 1160)
+
+[node name="CrocAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=862015891 instance=ExtResource("3_rt5n0")]
+position = Vector2(5787, 2895)
+
+[node name="FalconAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=903625003 instance=ExtResource("4_r2eq1")]
+position = Vector2(3598.0444, 452)
+scale = Vector2(3, 3)
+
+[node name="MangroveAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_3j2ys")]
+position = Vector2(1828, 2310)
+
+[node name="SpoonbillAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=944059372 instance=ExtResource("6_gwevs")]
+position = Vector2(4634, 1627)
+
+[node name="AnoleAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=1313162581 instance=ExtResource("7_8bjib")]
+position = Vector2(3510, 2021)
+
+[node name="SawgrassAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=686736624 instance=ExtResource("8_65141")]
+position = Vector2(3283, 1702)
+
+[node name="Camera2D" type="Camera2D" parent="SubViewportContainer/SubViewport" unique_id=1044876543]
+position = Vector2(3401, 1543)
+limit_left = 0
+limit_top = 0
+limit_right = 6564
+limit_bottom = 3404
+script = ExtResource("9_r7hg4")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1381062867]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_7n3d7")
+expand_mode = 1
+
+[node name="VBoxContainerL" type="VBoxContainer" parent="TextureRect2" unique_id=651458809]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.047000002
+anchor_top = -0.056
+offset_left = 37.160004
+offset_top = 120.32
+offset_right = 127.0
+offset_bottom = 639.67
+
+[node name="anoleOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=1982540500]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("11_c5o41")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="anoleON" type="TextureRect" parent="TextureRect2/VBoxContainerL/anoleOFF" unique_id=215569589]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("12_muv5x")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="bromeiadOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=1769758076]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("13_e3mod")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="bromeiadON" type="TextureRect" parent="TextureRect2/VBoxContainerL/bromeiadOFF" unique_id=456873526]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("14_dw3fe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="crocOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=262687644]
+layout_mode = 2
+size_flags_vertical = 3
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.58, 0.58)
+texture = ExtResource("15_tcbjc")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="crocON" type="TextureRect" parent="TextureRect2/VBoxContainerL/crocOFF" unique_id=485034941]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+offset_transform_enabled = true
+texture = ExtResource("16_putq6")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="VBoxContainerR" type="VBoxContainer" parent="TextureRect2" unique_id=1853871825]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.047000002
+anchor_top = -0.056
+offset_left = 1215.16
+offset_top = 120.32
+offset_right = 1305.0
+offset_bottom = 639.67
+
+[node name="falconOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=265641324]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("17_bdtkj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="falconON" type="TextureRect" parent="TextureRect2/VBoxContainerR/falconOFF" unique_id=579292541]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("18_djbs7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="sawgrassOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1221601010]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("19_2rrom")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="sawgrassON" type="TextureRect" parent="TextureRect2/VBoxContainerR/sawgrassOFF" unique_id=674537961]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("20_w2bkt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="spoonbillOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1775416103]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("21_kv3yb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="spoonbillON" type="TextureRect" parent="TextureRect2/VBoxContainerR/spoonbillOFF" unique_id=1150964088]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("22_gxklx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="mangroveOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1569134311]
+layout_mode = 2
+size_flags_vertical = 3
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.65, 0.65)
+texture = ExtResource("23_1qo6k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="mangroveON" type="TextureRect" parent="TextureRect2/VBoxContainerR/mangroveOFF" unique_id=1072759263]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+offset_transform_enabled = true
+texture = ExtResource("24_iqc4x")
+expand_mode = 1
+stretch_mode = 5

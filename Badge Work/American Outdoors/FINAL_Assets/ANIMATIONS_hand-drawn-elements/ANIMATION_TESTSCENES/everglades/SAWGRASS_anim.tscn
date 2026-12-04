@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://bt3pwt0sk3ygs"]
+
+[ext_resource type="Texture2D" uid="uid://bc0lb14c1sisq" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0000.png" id="1_4uf85"]
+[ext_resource type="Texture2D" uid="uid://c7dxmkghddkqk" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0001.png" id="2_xurbw"]
+[ext_resource type="Texture2D" uid="uid://dyt5chemfi6us" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0002.png" id="3_hajbv"]
+[ext_resource type="Texture2D" uid="uid://dhph6grutxmbp" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0003.png" id="4_g6dsx"]
+[ext_resource type="Texture2D" uid="uid://fesl0hhxx3w4" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0004.png" id="5_1v2ea"]
+[ext_resource type="Texture2D" uid="uid://cmf8erblonqpd" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0005.png" id="6_fqkph"]
+[ext_resource type="Texture2D" uid="uid://2cpiw0s46kjr" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0006.png" id="7_l136p"]
+[ext_resource type="Texture2D" uid="uid://b4ltuthdmp8ev" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0007.png" id="8_kfdjy"]
+[ext_resource type="Texture2D" uid="uid://xp7xthem11jk" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0008.png" id="9_660f6"]
+[ext_resource type="Texture2D" uid="uid://h7t3ea5wnita" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0009.png" id="10_uyouj"]
+[ext_resource type="Texture2D" uid="uid://dia3w5s8e3as6" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0010.png" id="11_vk5tc"]
+[ext_resource type="Texture2D" uid="uid://chyrcncikyj1x" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0011.png" id="12_yh2lg"]
+[ext_resource type="Texture2D" uid="uid://df1snjetyafre" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0012.png" id="13_a0ume"]
+[ext_resource type="Texture2D" uid="uid://dikrk740nx1pk" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0013.png" id="14_unyet"]
+[ext_resource type="Texture2D" uid="uid://b2k7aowgibqk5" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0014.png" id="15_7d20f"]
+[ext_resource type="Texture2D" uid="uid://o0bg63pbspub" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0015.png" id="16_uegk3"]
+[ext_resource type="Texture2D" uid="uid://ccqe5ah36n2rn" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0016.png" id="17_1mum2"]
+[ext_resource type="Texture2D" uid="uid://bty7o5p2xml4o" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0017.png" id="18_d1sa7"]
+[ext_resource type="Texture2D" uid="uid://l2styti5v3wr" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0018.png" id="19_o8ntf"]
+[ext_resource type="Texture2D" uid="uid://ef5cnl6b7xrv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0019.png" id="20_kloyl"]
+[ext_resource type="Texture2D" uid="uid://bogocie28iwq7" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0020.png" id="21_do065"]
+[ext_resource type="Texture2D" uid="uid://ccyjm4ivyh441" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0021.png" id="22_ujtru"]
+[ext_resource type="Texture2D" uid="uid://3f2icsnmlr63" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0022.png" id="23_8he1w"]
+[ext_resource type="Texture2D" uid="uid://dq1e2uitci3lv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SAWGRASS_opt/optimized_sawgrass_anim0023.png" id="24_l3u8j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4uf85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xurbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hajbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_g6dsx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1v2ea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_fqkph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_l136p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_kfdjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_660f6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uyouj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vk5tc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yh2lg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a0ume")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_unyet")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7d20f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_uegk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1mum2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_d1sa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_o8ntf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_kloyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_do065")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ujtru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_8he1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_l3u8j")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="SawgrassAnim" type="Node2D" unique_id=686736624]
+
+[node name="Sawgrass" type="Node2D" parent="." unique_id=1689273243]
+scale = Vector2(4, 4)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sawgrass" unique_id=780603418]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame_progress = 0.66515034
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sawgrass/AnimatedSprite2D" unique_id=96392656]

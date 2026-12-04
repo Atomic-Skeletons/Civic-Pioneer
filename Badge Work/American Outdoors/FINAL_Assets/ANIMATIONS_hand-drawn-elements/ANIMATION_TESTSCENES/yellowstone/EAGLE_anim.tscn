@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://chm5upxyj5pl8"]
+
+[ext_resource type="Texture2D" uid="uid://d0gqos3kjkiav" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0000.png" id="1_i5jf6"]
+[ext_resource type="Texture2D" uid="uid://d32xpdqembg4i" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0001.png" id="2_ecmfq"]
+[ext_resource type="Texture2D" uid="uid://c5r4j083xj57y" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0002.png" id="3_wt30r"]
+[ext_resource type="Texture2D" uid="uid://chmd8of5fojp3" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0003.png" id="4_07obi"]
+[ext_resource type="Texture2D" uid="uid://d3sec5dlv53dr" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0004.png" id="5_tf246"]
+[ext_resource type="Texture2D" uid="uid://dgnka67lmd1v1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0005.png" id="6_4kp2s"]
+[ext_resource type="Texture2D" uid="uid://dpggwbk2d2uke" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0006.png" id="7_lq0xv"]
+[ext_resource type="Texture2D" uid="uid://cq7yb14v1ca6o" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0007.png" id="8_d7pha"]
+[ext_resource type="Texture2D" uid="uid://dh6e7ym12wo3k" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0008.png" id="9_oyb5r"]
+[ext_resource type="Texture2D" uid="uid://cfyuwive3vqqo" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0009.png" id="10_u1rah"]
+[ext_resource type="Texture2D" uid="uid://yuvvpoix5nt5" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0010.png" id="11_378d4"]
+[ext_resource type="Texture2D" uid="uid://cq1jstd5cnxoq" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0011.png" id="12_w64ng"]
+[ext_resource type="Texture2D" uid="uid://c6hea814k888m" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0012.png" id="13_npinq"]
+[ext_resource type="Texture2D" uid="uid://bsarbpuysdd7w" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0013.png" id="14_yoxuq"]
+[ext_resource type="Texture2D" uid="uid://bcyqtlyx104dr" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0014.png" id="15_0b7j3"]
+[ext_resource type="Texture2D" uid="uid://dyeqmo6amtixp" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0015.png" id="16_frxgr"]
+[ext_resource type="Texture2D" uid="uid://ccppqvlh0sixo" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0016.png" id="17_n3e4c"]
+[ext_resource type="Texture2D" uid="uid://munbbgsk8n38" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0017.png" id="18_6kf86"]
+[ext_resource type="Texture2D" uid="uid://c7cy6g42f074g" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0018.png" id="19_h58ev"]
+[ext_resource type="Texture2D" uid="uid://cu4okmfhnw72g" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0019.png" id="20_i2asf"]
+[ext_resource type="Texture2D" uid="uid://dwbly2t4kp14b" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0020.png" id="21_t1bqx"]
+[ext_resource type="Texture2D" uid="uid://bbscskjwe77pm" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0021.png" id="22_js0tm"]
+[ext_resource type="Texture2D" uid="uid://1vhng3gvt4d2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0022.png" id="23_wf5wl"]
+[ext_resource type="Texture2D" uid="uid://dmsex1vo35r20" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0023.png" id="24_wtd82"]
+[ext_resource type="Texture2D" uid="uid://ce6by15q0uxas" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0024.png" id="25_px6r8"]
+[ext_resource type="Texture2D" uid="uid://cbsgj6wttcfxw" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0025.png" id="26_0rbw0"]
+[ext_resource type="Texture2D" uid="uid://cgeon2hqev7mc" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0026.png" id="27_jxeix"]
+[ext_resource type="Texture2D" uid="uid://djtc7y5xh7rnt" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0027.png" id="28_ewsar"]
+[ext_resource type="Texture2D" uid="uid://ca1pbc6jl811j" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0028.png" id="29_lmbgn"]
+[ext_resource type="Texture2D" uid="uid://d4hnbhyycfk8i" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0029.png" id="30_28kom"]
+[ext_resource type="Texture2D" uid="uid://dalo8fn2xrods" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0030.png" id="31_d15s8"]
+[ext_resource type="Texture2D" uid="uid://cvu7jtbclsna2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0031.png" id="32_2sdco"]
+[ext_resource type="Texture2D" uid="uid://bos0ydi25nr1n" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0032.png" id="33_ow688"]
+[ext_resource type="Texture2D" uid="uid://2j1too40n5u2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0033.png" id="34_2h5kv"]
+[ext_resource type="Texture2D" uid="uid://djeyq200iykh5" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0034.png" id="35_lt2ql"]
+[ext_resource type="Texture2D" uid="uid://d25h2teprookp" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0035.png" id="36_piuca"]
+[ext_resource type="Texture2D" uid="uid://b4adjgmb04inl" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0036.png" id="37_il37f"]
+[ext_resource type="Texture2D" uid="uid://cuuer0fiq7h3j" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/EAGLE_OPT/EAGLE_optimized_anim0037.png" id="38_o1ayf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_i5jf6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ecmfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wt30r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_07obi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tf246")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4kp2s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lq0xv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_d7pha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_oyb5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_u1rah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_378d4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_w64ng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_npinq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_yoxuq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0b7j3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_frxgr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_n3e4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6kf86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_h58ev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_i2asf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_t1bqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_js0tm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_wf5wl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_wtd82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_px6r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_0rbw0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_jxeix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ewsar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_lmbgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_28kom")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_d15s8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2sdco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ow688")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_2h5kv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_lt2ql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_piuca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_il37f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_o1ayf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="EagleAnim" type="Node2D" unique_id=1313162581]
+
+[node name="Eagle" type="Node2D" parent="." unique_id=426693191]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Eagle" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame = 16
+frame_progress = 0.8092803
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Eagle/AnimatedSprite2D" unique_id=561120445]

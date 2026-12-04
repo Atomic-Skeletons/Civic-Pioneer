@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://ckvdh3e0lxwao"]
+
+[ext_resource type="Texture2D" uid="uid://clcm2w6idpjk7" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0000.png" id="1_64ey4"]
+[ext_resource type="Texture2D" uid="uid://pqq13122g6g1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0001.png" id="2_u3ch7"]
+[ext_resource type="Texture2D" uid="uid://366c3krkfgac" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0002.png" id="3_oqjkh"]
+[ext_resource type="Texture2D" uid="uid://bk0k4kbb1ej" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0003.png" id="4_cofp6"]
+[ext_resource type="Texture2D" uid="uid://dfre72q4acrpt" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0004.png" id="5_5i1ne"]
+[ext_resource type="Texture2D" uid="uid://di1oxmjmtrhb1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0005.png" id="6_cjqdr"]
+[ext_resource type="Texture2D" uid="uid://h321oy8i6x06" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0006.png" id="7_jn7pv"]
+[ext_resource type="Texture2D" uid="uid://b0ty0h6ns2of4" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0007.png" id="8_hb1bt"]
+[ext_resource type="Texture2D" uid="uid://c621gih4nus07" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0008.png" id="9_vefao"]
+[ext_resource type="Texture2D" uid="uid://rx0c2g2t4obu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0009.png" id="10_p2njr"]
+[ext_resource type="Texture2D" uid="uid://w47hbvbl3emu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0010.png" id="11_n24fp"]
+[ext_resource type="Texture2D" uid="uid://ceuakqj8pnt8v" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/CORALROOT_OPT/CORALROOT_optimized_anim0011.png" id="12_opt21"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_64ey4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_u3ch7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_oqjkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_cofp6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_5i1ne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cjqdr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jn7pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hb1bt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vefao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p2njr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_n24fp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_opt21")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="CoralrootAnim" type="Node2D" unique_id=1313162581]
+
+[node name="Coralroot" type="Node2D" parent="." unique_id=426693191]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Coralroot" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame_progress = 0.97758985
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Coralroot/AnimatedSprite2D" unique_id=561120445]

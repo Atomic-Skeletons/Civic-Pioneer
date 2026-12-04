@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://blo8xu7m0h53l"]
+
+[ext_resource type="Texture2D" uid="uid://balhmol7ego6v" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0000.png" id="1_vj8ml"]
+[ext_resource type="Texture2D" uid="uid://c57b6r3wi4bk0" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0001.png" id="2_sd4vq"]
+[ext_resource type="Texture2D" uid="uid://bmql7c17aksu8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0002.png" id="3_2o3hp"]
+[ext_resource type="Texture2D" uid="uid://bmxta2iq5s7fn" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0003.png" id="4_usj74"]
+[ext_resource type="Texture2D" uid="uid://b4xhc3tjrnnlu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0004.png" id="5_bdl8t"]
+[ext_resource type="Texture2D" uid="uid://bmlhoeoo01veu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0005.png" id="6_yjrjo"]
+[ext_resource type="Texture2D" uid="uid://seo7ae075oy5" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0006.png" id="7_bo4p5"]
+[ext_resource type="Texture2D" uid="uid://bj6em6b17ohoj" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0007.png" id="8_jiajp"]
+[ext_resource type="Texture2D" uid="uid://e1fims5rdv42" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0008.png" id="9_1tu0y"]
+[ext_resource type="Texture2D" uid="uid://doi7t7mprhsqu" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/BISON_OPT/BISON_optimized_anim0009.png" id="10_g5qsy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vj8ml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_sd4vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2o3hp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_usj74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bdl8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yjrjo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_bo4p5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jiajp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1tu0y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_g5qsy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="BisonAnim" type="Node2D" unique_id=1313162581]
+
+[node name="Bison" type="Node2D" parent="." unique_id=426693191]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Bison" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame = 9
+frame_progress = 0.088188045
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Bison/AnimatedSprite2D" unique_id=561120445]

@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://cb7lta8d2h4gb"]
+
+[ext_resource type="Texture2D" uid="uid://t3ld8daih53v" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0000.png" id="1_ouo4l"]
+[ext_resource type="Texture2D" uid="uid://bxknubm3g5gx" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0001.png" id="2_3ieg2"]
+[ext_resource type="Texture2D" uid="uid://b5fpgtbhg5ric" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0002.png" id="3_f2n86"]
+[ext_resource type="Texture2D" uid="uid://cemlv710bgrii" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0003.png" id="4_x8yrq"]
+[ext_resource type="Texture2D" uid="uid://xi7a43vm63jm" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0004.png" id="5_bldxf"]
+[ext_resource type="Texture2D" uid="uid://86o47law14bm" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0005.png" id="6_dw1so"]
+[ext_resource type="Texture2D" uid="uid://bvlwasfol1qse" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0006.png" id="7_jgv8l"]
+[ext_resource type="Texture2D" uid="uid://dq654epx8mykr" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0007.png" id="8_mj0ie"]
+[ext_resource type="Texture2D" uid="uid://b7he6fsyqv75l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0008.png" id="9_cnifr"]
+[ext_resource type="Texture2D" uid="uid://cvucs1bxq10gk" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0009.png" id="10_o4aog"]
+[ext_resource type="Texture2D" uid="uid://ddoqyg2t4uukr" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0010.png" id="11_k8vk5"]
+[ext_resource type="Texture2D" uid="uid://oltslakmw075" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0011.png" id="12_kgyxq"]
+[ext_resource type="Texture2D" uid="uid://blv3buwdpehld" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0012.png" id="13_s7amc"]
+[ext_resource type="Texture2D" uid="uid://d3we66hmvd7cb" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0013.png" id="14_yat7a"]
+[ext_resource type="Texture2D" uid="uid://b3v5atk5qfg6h" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0014.png" id="15_qhp74"]
+[ext_resource type="Texture2D" uid="uid://dn1gwdtavlm48" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0015.png" id="16_ad80v"]
+[ext_resource type="Texture2D" uid="uid://b73rjm22oatxq" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0016.png" id="17_kw8ib"]
+[ext_resource type="Texture2D" uid="uid://1o0bfp2b4x7k" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0017.png" id="18_ldneo"]
+[ext_resource type="Texture2D" uid="uid://8pwdwaa67oj5" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0018.png" id="19_xhvf8"]
+[ext_resource type="Texture2D" uid="uid://cebffljsvydd0" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0019.png" id="20_slty8"]
+[ext_resource type="Texture2D" uid="uid://2sbkaqaf7rhc" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0020.png" id="21_6m4na"]
+[ext_resource type="Texture2D" uid="uid://q4dx1bagqhrj" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0021.png" id="22_l20br"]
+[ext_resource type="Texture2D" uid="uid://bktbcaw4awn5i" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0022.png" id="23_rttmo"]
+[ext_resource type="Texture2D" uid="uid://dhcdbsl6na5ju" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0023.png" id="24_av58p"]
+[ext_resource type="Texture2D" uid="uid://b7rexmqy5kxb2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0024.png" id="25_xe4d2"]
+[ext_resource type="Texture2D" uid="uid://dhj22okvjx1x7" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0025.png" id="26_ofb15"]
+[ext_resource type="Texture2D" uid="uid://dn0eea37r4mau" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0026.png" id="27_xpas6"]
+[ext_resource type="Texture2D" uid="uid://vxi26v6m5k3o" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0027.png" id="28_h1r5v"]
+[ext_resource type="Texture2D" uid="uid://c5ddlobg0ug7" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0028.png" id="29_7samb"]
+[ext_resource type="Texture2D" uid="uid://150w2xkk7ek7" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0029.png" id="30_7m4my"]
+[ext_resource type="Texture2D" uid="uid://c5u2i8nijo62l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0030.png" id="31_e8lej"]
+[ext_resource type="Texture2D" uid="uid://dw5osswkpon4c" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0031.png" id="32_e4lb4"]
+[ext_resource type="Texture2D" uid="uid://iaracipdngt2" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0032.png" id="33_ryg1u"]
+[ext_resource type="Texture2D" uid="uid://dm1vd6vwel603" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0033.png" id="34_7577d"]
+[ext_resource type="Texture2D" uid="uid://emd7vvgecljf" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0034.png" id="35_yguk2"]
+[ext_resource type="Texture2D" uid="uid://d0626jalksk6" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0035.png" id="36_yvrkl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ouo4l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3ieg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_f2n86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_x8yrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bldxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dw1so")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jgv8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mj0ie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_cnifr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_o4aog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_k8vk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_kgyxq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_s7amc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_yat7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qhp74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ad80v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_kw8ib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ldneo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_xhvf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_slty8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_6m4na")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_l20br")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_rttmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_av58p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_xe4d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ofb15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_xpas6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_h1r5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_7samb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_7m4my")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_e8lej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_e4lb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ryg1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_7577d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_yguk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_yvrkl")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="SpoonbillAnim" type="Node2D" unique_id=944059372]
+
+[node name="RoseateSpoonbill" type="Node2D" parent="." unique_id=1094942609]
+scale = Vector2(1.429, 1.429)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RoseateSpoonbill" unique_id=982693995]
+position = Vector2(-4.1987405, 0)
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame = 3
+frame_progress = 0.029415628
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="RoseateSpoonbill/AnimatedSprite2D" unique_id=2074511937]

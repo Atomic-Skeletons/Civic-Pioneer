@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://d14ivhyawfcxg"]
+
+[ext_resource type="Texture2D" uid="uid://bqq4rhxl2gu3j" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0000_result.webp" id="1_hgduh"]
+[ext_resource type="Texture2D" uid="uid://bw7u8qfn2q3hc" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0001_result.webp" id="2_u4jc4"]
+[ext_resource type="Texture2D" uid="uid://dntoxrxgb6ui1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0002_result.webp" id="3_br76n"]
+[ext_resource type="Texture2D" uid="uid://cmaig6eh77bmi" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0003_result.webp" id="4_w1uql"]
+[ext_resource type="Texture2D" uid="uid://cc0xh5qgqoftd" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0004_result.webp" id="5_h0tys"]
+[ext_resource type="Texture2D" uid="uid://di5gxucgqdnrs" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0005_result.webp" id="6_3g56l"]
+[ext_resource type="Texture2D" uid="uid://q0art8ng82i" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0006_result.webp" id="7_uqego"]
+[ext_resource type="Texture2D" uid="uid://b1tbgxodr0fxy" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0007_result.webp" id="8_fg26f"]
+[ext_resource type="Texture2D" uid="uid://cb8u714h8rf43" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0008_result.webp" id="9_xw055"]
+[ext_resource type="Texture2D" uid="uid://dfn2bgokaj7ob" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0009_result.webp" id="10_g6dlc"]
+[ext_resource type="Texture2D" uid="uid://b3xoniexq0fgq" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0010_result.webp" id="11_cnbvq"]
+[ext_resource type="Texture2D" uid="uid://c2q4yisku58n" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0011_result.webp" id="12_rcs8b"]
+[ext_resource type="Texture2D" uid="uid://cvohdtktn2sae" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0012_result.webp" id="13_4acs7"]
+[ext_resource type="Texture2D" uid="uid://n15vos663mm" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0013_result.webp" id="14_qcemi"]
+[ext_resource type="Texture2D" uid="uid://ca72kfx4mluu1" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0014_result.webp" id="15_4mxgy"]
+[ext_resource type="Texture2D" uid="uid://ceuusewe2d7oo" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0015_result.webp" id="16_smgq6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x5ihe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hgduh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_u4jc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_br76n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_w1uql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_h0tys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3g56l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_uqego")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fg26f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xw055")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_g6dlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_cnbvq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rcs8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4acs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qcemi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4mxgy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_smgq6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="MangroveAnim" type="Node2D" unique_id=76189694]
+
+[node name="RedMangroveTree" type="Node2D" parent="." unique_id=2063770093]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RedMangroveTree" unique_id=307253398]
+sprite_frames = SubResource("SpriteFrames_x5ihe")
+autoplay = "default"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="RedMangroveTree/AnimatedSprite2D" unique_id=1699125332]
+root_node = NodePath("")

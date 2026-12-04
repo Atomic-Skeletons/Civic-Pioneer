@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://bjwl2itlfobsp"]
+
+[ext_resource type="Texture2D" uid="uid://btyw4or37k5xw" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0000.png" id="1_h340j"]
+[ext_resource type="Texture2D" uid="uid://dr0xgfvtdsbel" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0001.png" id="2_xvq7e"]
+[ext_resource type="Texture2D" uid="uid://duthx3kjhrayv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0002.png" id="3_rr0xo"]
+[ext_resource type="Texture2D" uid="uid://dsmgv00o3si2k" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0003.png" id="4_raxas"]
+[ext_resource type="Texture2D" uid="uid://bpjlbnh0ae0ak" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0004.png" id="5_m56u5"]
+[ext_resource type="Texture2D" uid="uid://tph3d6mxbk85" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0005.png" id="6_wnocc"]
+[ext_resource type="Texture2D" uid="uid://dh3j8qu53ddr8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0006.png" id="7_rtsop"]
+[ext_resource type="Texture2D" uid="uid://bqaryic0b17a8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0007.png" id="8_hix08"]
+[ext_resource type="Texture2D" uid="uid://fbefu1mhj0r8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0008.png" id="9_jdhyi"]
+[ext_resource type="Texture2D" uid="uid://8a38302wdfpt" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0009.png" id="10_vs3ro"]
+[ext_resource type="Texture2D" uid="uid://dlt0blsgwcam6" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0010.png" id="11_vvy66"]
+[ext_resource type="Texture2D" uid="uid://da6a62iuch3mk" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0011.png" id="12_e4hxh"]
+[ext_resource type="Texture2D" uid="uid://cslv8qgtd003s" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0012.png" id="13_ud55g"]
+[ext_resource type="Texture2D" uid="uid://dkhex1h45yqjv" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0013.png" id="14_sploc"]
+[ext_resource type="Texture2D" uid="uid://bqefw2j1xmb36" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0014.png" id="15_p75w5"]
+[ext_resource type="Texture2D" uid="uid://crwtb3lps360u" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/JUNIPER_OPT/JUNIPER_optimized_anim0015.png" id="16_fiohd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_h340j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xvq7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rr0xo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_raxas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_m56u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wnocc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rtsop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hix08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jdhyi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vs3ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vvy66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_e4hxh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ud55g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_sploc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_p75w5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_fiohd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="JuniperAnim" type="Node2D" unique_id=1313162581]
+
+[node name="Juniper" type="Node2D" parent="." unique_id=426693191]
+scale = Vector2(4, 4)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Juniper" unique_id=1328496056]
+sprite_frames = SubResource("SpriteFrames_hsea2")
+autoplay = "default"
+frame_progress = 0.7490411
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Juniper/AnimatedSprite2D" unique_id=561120445]
