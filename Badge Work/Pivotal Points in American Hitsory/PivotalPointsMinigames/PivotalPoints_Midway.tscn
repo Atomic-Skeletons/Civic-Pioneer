@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://lipkqhiwpmv8"]
+
+[ext_resource type="Script" uid="uid://djyl8f34lecx7" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/pivotal_points_midway.gd" id="1_0vtfa"]
+[ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="2_3dni5"]
+[ext_resource type="Script" uid="uid://bg8wul2h3m1aq" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/free_draw_line2d.gd" id="3_0brt2"]
+[ext_resource type="Texture2D" uid="uid://dmxc0whkw4a6e" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/hawaiitojapan.png" id="3_0vtfa"]
+[ext_resource type="Texture2D" uid="uid://mrdbhft20jt7" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/clickabletargetasset.png" id="4_fteto"]
+[ext_resource type="Texture2D" uid="uid://bwg4pyew6al66" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/arrow.png" id="5_0brt2"]
+[ext_resource type="Texture2D" uid="uid://cm35qa0kjvu4o" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/500px-WIKIPEDIA15_BATTLESHIP.svg.png" id="6_bnyff"]
+[ext_resource type="Script" uid="uid://b1ms0stck757j" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/battleship_controller.gd" id="7_k5512"]
+
+[sub_resource type="Gradient" id="Gradient_3dni5"]
+offsets = PackedFloat32Array(0.017441861)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_k5512"]
+gradient = SubResource("Gradient_3dni5")
+
+[sub_resource type="Gradient" id="Gradient_8o1cw"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 1, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3dni5"]
+gradient = SubResource("Gradient_8o1cw")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 52.03845
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(178.99995, 60.000004)
+
+[node name="PivotalPointsDoi" type="Node2D" unique_id=1557395610]
+script = ExtResource("1_0vtfa")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1773458074]
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="CanvasLayer" unique_id=1233004032 node_paths=PackedStringArray("timer")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+step = 0.01
+value = 1.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_k5512")
+texture_progress = SubResource("GradientTexture2D_3dni5")
+script = ExtResource("2_3dni5")
+timer = NodePath("../../Timer")
+
+[node name="Hawaiitojapan" type="Sprite2D" parent="." unique_id=1113767759]
+position = Vector2(862.7976, 288.74997)
+scale = Vector2(0.47287875, 0.4521958)
+texture = ExtResource("3_0vtfa")
+
+[node name="Timer" type="Timer" parent="." unique_id=1891891135]
+wait_time = 3.0
+autostart = true
+
+[node name="Clickabletargetasset" type="Sprite2D" parent="." unique_id=681487222]
+position = Vector2(925, 541)
+texture = ExtResource("4_fteto")
+
+[node name="Area2D" type="Area2D" parent="Clickabletargetasset" unique_id=420076428]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clickabletargetasset/Area2D" unique_id=289316276]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Clickabletargetasset3" type="Sprite2D" parent="." unique_id=747232373]
+position = Vector2(497, 564)
+texture = ExtResource("4_fteto")
+
+[node name="Area2D" type="Area2D" parent="Clickabletargetasset3" unique_id=1216964822]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clickabletargetasset3/Area2D" unique_id=343915215]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Clickabletargetasset2" type="Sprite2D" parent="." unique_id=1968847897]
+position = Vector2(242, 390)
+texture = ExtResource("4_fteto")
+
+[node name="Area2D" type="Area2D" parent="Clickabletargetasset2" unique_id=241863660]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clickabletargetasset2/Area2D" unique_id=1446400288]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="End Target" type="Sprite2D" parent="." unique_id=1109545120]
+position = Vector2(148, 201)
+texture = ExtResource("4_fteto")
+
+[node name="Area2D" type="Area2D" parent="End Target" unique_id=879540428]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="End Target/Area2D" unique_id=16436153]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Arrow" type="Sprite2D" parent="." unique_id=837128486]
+position = Vector2(1146.0001, 380.00003)
+scale = Vector2(0.242, 0.242)
+texture = ExtResource("5_0brt2")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=2074963314]
+default_color = Color(1, 0, 0, 1)
+script = ExtResource("3_0brt2")
+self_draw = false
+
+[node name="Battleship" type="Node2D" parent="." unique_id=646535470]
+position = Vector2(1149, 493.99997)
+script = ExtResource("7_k5512")
+
+[node name="Battleship" type="Sprite2D" parent="Battleship" unique_id=149225514]
+position = Vector2(0, -22.999964)
+scale = Vector2(0.42, 0.42)
+texture = ExtResource("6_bnyff")
+
+[node name="Area2D" type="Area2D" parent="Battleship" unique_id=1934195018]
+position = Vector2(0, -22.999962)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Battleship/Area2D" unique_id=1907867894]
+position = Vector2(0.5, 22.947906)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="area_entered" from="Battleship/Area2D" to="Battleship" method="_on_area_2d_area_entered"]
+[connection signal="mouse_entered" from="Battleship/Area2D" to="Battleship" method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Battleship/Area2D" to="Battleship" method="_on_area_2d_mouse_exited"]
