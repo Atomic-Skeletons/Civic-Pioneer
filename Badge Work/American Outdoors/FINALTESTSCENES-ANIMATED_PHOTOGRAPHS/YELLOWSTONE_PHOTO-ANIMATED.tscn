@@ -129,6 +129,7 @@
 [ext_resource type="Texture2D" uid="uid://dpg7j7pb4evqd" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/yellowstone/eagle/eagle_OFF_sil.png" id="127_yafon"]
 [ext_resource type="Texture2D" uid="uid://bkcly4xkbs8am" path="res://Badge Work/American Outdoors/FINAL_Assets/silhouette_design/yellowstone/eagle/eagle_ON_sil.png" id="128_h322s"]
 [ext_resource type="AudioStream" uid="uid://c87iwjbwvnvt2" path="res://Badge Work/American Outdoors/Audio/MUSIC__matthew_c_wright__simple-guitar-shenandoah.wav" id="129_h322s"]
+[ext_resource type="AudioStream" uid="uid://dawisp4erx3tr" path="res://Badge Work/American Outdoors/Audio/quick-camera-click.wav" id="130_lg2dg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
 animations = [{
@@ -883,11 +884,15 @@ texture = ExtResource("128_h322s")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2013607408]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=2013607408]
 stream = ExtResource("129_h322s")
 volume_db = -8.024
 autoplay = true
 bus = &"Music"
+
+[node name="CameraNoise" type="AudioStreamPlayer" parent="." unique_id=1002151543]
+unique_name_in_owner = true
+stream = ExtResource("130_lg2dg")
 
 [connection signal="mouse_entered" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" to="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" method="_on_mouse_exited"]
