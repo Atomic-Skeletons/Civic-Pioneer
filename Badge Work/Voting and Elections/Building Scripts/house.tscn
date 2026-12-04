@@ -1,25 +1,27 @@
 [gd_scene format=3 uid="uid://crqm50076swh5"]
 
 [ext_resource type="Script" uid="uid://dy3mbo33nw5wn" path="res://Badge Work/Voting and Elections/Town/house_controller.gd" id="1_xi31d"]
-[ext_resource type="Texture2D" uid="uid://biahqbk5kwwt" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_1.png" id="2_mtg4x"]
-[ext_resource type="Texture2D" uid="uid://c5u7c8h2k547u" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_2.png" id="3_52d37"]
-[ext_resource type="Texture2D" uid="uid://7vt4opsbu74u" path="res://Badge Work/Voting and Elections/Town/Art/Houses/chimney_house_3.png" id="4_8bbhm"]
-[ext_resource type="Texture2D" uid="uid://ddde8tou5ndhg" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_1png(1).png" id="5_fvdiw"]
-[ext_resource type="Texture2D" uid="uid://waxarpyajp2r" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_1png.png" id="6_cooka"]
-[ext_resource type="Texture2D" uid="uid://64m6e8ldm3ko" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_2.png" id="7_vmnbe"]
-[ext_resource type="Texture2D" uid="uid://g25cnyns2tqj" path="res://Badge Work/Voting and Elections/Town/Art/Houses/small_house_3.png" id="8_hv6h0"]
+[ext_resource type="Texture2D" uid="uid://dttu4gn2ma2n1" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/chimney_house_1.png" id="2_52d37"]
+[ext_resource type="Texture2D" uid="uid://bhqhuqsuyn74y" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/chimney_house_2.png" id="3_8bbhm"]
+[ext_resource type="Texture2D" uid="uid://c72sfntow8f6m" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/chimney_house_3.png" id="4_fvdiw"]
+[ext_resource type="Texture2D" uid="uid://2nhbvt6hi7du" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/small_house_1png.png" id="5_cooka"]
+[ext_resource type="Texture2D" uid="uid://trvef8hgpafp" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/small_house_2png.png" id="6_vmnbe"]
+[ext_resource type="Texture2D" uid="uid://c2ygppkwsr54c" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/small_house_3png.png" id="7_hv6h0"]
+[ext_resource type="Texture2D" uid="uid://djvje3o52fmgk" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/mansion_1.png" id="8_rh0t3"]
+[ext_resource type="Texture2D" uid="uid://dyxym3pocs3o5" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/mansion_2.png" id="9_bdmev"]
+[ext_resource type="Texture2D" uid="uid://clmgitxk1ypof" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/mansion_3.png" id="10_63ql7"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_mtg4x")
+"texture": ExtResource("2_52d37")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_52d37")
+"texture": ExtResource("3_8bbhm")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_8bbhm")
+"texture": ExtResource("4_fvdiw")
 }],
 "loop": 1,
 "name": &"random chimney house",
@@ -27,19 +29,30 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("5_fvdiw")
+"texture": ExtResource("5_cooka")
 }, {
 "duration": 1.0,
-"texture": ExtResource("6_cooka")
+"texture": ExtResource("6_vmnbe")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_vmnbe")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_hv6h0")
+"texture": ExtResource("7_hv6h0")
 }],
 "loop": 1,
 "name": &"random house",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_rh0t3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bdmev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_63ql7")
+}],
+"loop": 1,
+"name": &"random mansion",
 "speed": 5.0
 }]
 
