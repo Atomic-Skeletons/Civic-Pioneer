@@ -28,9 +28,11 @@
 [ext_resource type="Texture2D" uid="uid://cqri2nfqtb0mg" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Grocery Store.png" id="17_6l022"]
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
 [ext_resource type="Texture2D" uid="uid://cj5r3608gpxld" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Hospital.png" id="18_35bgv"]
+[ext_resource type="Texture2D" uid="uid://c2u3qav6ur6sk" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Freesign2.png" id="18_ndjqp"]
 [ext_resource type="Script" uid="uid://c6lv4jglobolw" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheap_rent_one_language.gd" id="18_yp86b"]
 [ext_resource type="Script" uid="uid://4cbh0yde464p" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_rich_tax_more_coup_risk.gd" id="19_d7cqg"]
 [ext_resource type="Texture2D" uid="uid://bbynddetovq5e" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/fancy_hospital.png" id="19_rv02b"]
+[ext_resource type="Texture2D" uid="uid://bvv67sirjivda" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Freesign.png" id="20_5itpa"]
 [ext_resource type="Script" uid="uid://d3pxky03eq42w" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/anti_corruption_harsher_drug_laws.gd" id="20_nvi2e"]
 [ext_resource type="Script" uid="uid://bhhurrvbqt8om" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/less_ads_expensive_food.gd" id="21_t111m"]
 [ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="22_05xo1"]
@@ -40,11 +42,14 @@
 [ext_resource type="Texture2D" uid="uid://sn4jucenerht" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_E_Streets.png" id="23_ne1hv"]
 [ext_resource type="PackedScene" uid="uid://7lvkmv7wplr0" path="res://Badge Work/Voting and Elections/Building Scripts/office.tscn" id="23_plu0b"]
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
+[ext_resource type="Texture2D" uid="uid://dxwr3o5i1q1wd" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Ad1.png" id="24_x4rpk"]
+[ext_resource type="Texture2D" uid="uid://j0n453x2qrr8" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Ad2.png" id="25_5itpa"]
 [ext_resource type="Script" uid="uid://clq5vuy4cqaax" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_labor_laws_less_jobs.gd" id="25_in2an"]
 [ext_resource type="Script" uid="uid://bv1dn770b6fo7" path="res://Badge Work/Voting and Elections/debug_controls.gd" id="25_ne1hv"]
 [ext_resource type="PackedScene" uid="uid://b4qvl2roi5wnd" path="res://Badge Work/Voting and Elections/Building Scripts/tree.tscn" id="25_plu0b"]
 [ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://Badge Work/Voting and Elections/UI/ui theme.tres" id="25_rv02b"]
 [ext_resource type="Script" uid="uid://dns1qbujveny1" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_less_food_variety.gd" id="26_mddu2"]
+[ext_resource type="Texture2D" uid="uid://bo4jflsro3v1i" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/AdWar.png" id="26_ndjqp"]
 [ext_resource type="FontFile" uid="uid://dvgbola2ka1it" path="res://Badge Work/Voting and Elections/UI/Redaction35-Regular.ttf" id="26_rv02b"]
 [ext_resource type="Texture2D" uid="uid://b78fpg34t0g23" path="res://Badge Work/Voting and Elections/Tutorial/New Piskel.png" id="27_35bgv"]
 [ext_resource type="Script" uid="uid://d1ghyfp3dxc6q" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_fruit_trees_higher_rent.gd" id="27_mh2vn"]
@@ -364,12 +369,19 @@ position = Vector2(891, 430)
 position = Vector2(1022, 430)
 
 [node name="Grocery Store" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=411164529 groups=["Building", "Grocery Store"]]
+unique_name_in_owner = true
 position = Vector2(427, 332)
 
 [node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Grocery Store" unique_id=1160797426]
 position = Vector2(10.999999, 0)
 scale = Vector2(0.344, 0.344)
 texture = ExtResource("17_6l022")
+
+[node name="Free" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Grocery Store" unique_id=1380868783]
+visible = false
+position = Vector2(-1, -16)
+scale = Vector2(0.244, 0.244)
+texture = ExtResource("18_ndjqp")
 
 [node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Grocery Store" unique_id=1548311948]
 position = Vector2(0, -17)
@@ -378,6 +390,7 @@ affect_navigation_mesh = true
 carve_navigation_mesh = true
 
 [node name="Hospital" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=39884268 groups=["Lake"]]
+unique_name_in_owner = true
 y_sort_enabled = true
 position = Vector2(786, 224)
 
@@ -393,6 +406,19 @@ visible = false
 position = Vector2(0, -3.0517578e-05)
 scale = Vector2(0.344, 0.344)
 texture = ExtResource("19_rv02b")
+
+[node name="Free" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Hospital" unique_id=438425033]
+visible = false
+position = Vector2(-119, 4)
+scale = Vector2(0.244, 0.244)
+texture = ExtResource("20_5itpa")
+
+[node name="Free2" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Hospital" unique_id=1948246046]
+visible = false
+position = Vector2(-128, -35)
+rotation = -0.29746044
+scale = Vector2(0.244, 0.244)
+texture = ExtResource("20_5itpa")
 
 [node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Hospital" unique_id=60411379]
 vertices = PackedVector2Array(-91, -33, 72, -31, 74, 43, -91, 45)
@@ -413,6 +439,35 @@ position = Vector2(525, 570)
 
 [node name="Office" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1441292872 instance=ExtResource("23_plu0b")]
 position = Vector2(773, 436)
+
+[node name="Ad" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=542799030]
+unique_name_in_owner = true
+position = Vector2(498, 243)
+
+[node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Ad" unique_id=1455149296]
+position = Vector2(-33, -60)
+scale = Vector2(0.244, 0.244)
+texture = ExtResource("24_x4rpk")
+
+[node name="Ad2" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1945342660]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1006, 263)
+
+[node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/Ad2" unique_id=1958705481]
+position = Vector2(-33, -60)
+scale = Vector2(0.244, 0.244)
+texture = ExtResource("25_5itpa")
+
+[node name="AdWar" type="Node2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1329481556]
+unique_name_in_owner = true
+visible = false
+position = Vector2(920, 596)
+
+[node name="Sprite2D" type="Sprite2D" parent="Citiy Map Mask/City Map/Town/Town Navigation Region/AdWar" unique_id=2050721116]
+position = Vector2(-33, -60)
+scale = Vector2(0.244, 0.244)
+texture = ExtResource("26_ndjqp")
 
 [node name="Street Map" type="Sprite2D" parent="Citiy Map Mask/City Map" unique_id=2145642847]
 visible = false
@@ -917,6 +972,94 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Button19" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=1134982815]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("29_8esw7")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button19" unique_id=193537967]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]Children get free access to latest vaccines and medicine, [color=red]but must go to war when they turn 18"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button6" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=460661445]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("17_lf6tb")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button6" unique_id=1789321908]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]Certain medications and medical procedures are free, [color=red]but more ads in public spaces"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button26" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=829990533]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("36_xw1d6")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button26" unique_id=1461171509]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]Free healthcare, [color=red]but death penalty is more common"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button11" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=615618093]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("21_t111m")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button11" unique_id=1841393447]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]Less ads in public spaces, [color=red]but groceries are more expensive"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
 unique_name_in_owner = true
 layout_mode = 0
@@ -943,28 +1086,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More money invested in hospitals, [color=red]but less money invested in schools"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button6" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=460661445]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("17_lf6tb")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button6" unique_id=1789321908]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]Certain medications and medical procedures are free, [color=red]but more ads in public spaces"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -1036,28 +1157,6 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button11" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=615618093]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("21_t111m")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button11" unique_id=1841393447]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]Less ads in public spaces, [color=red]but groceries are more expensive"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Button13" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=2003753227]
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
@@ -1102,50 +1201,6 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button15" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=221651386]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("25_in2an")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button15" unique_id=1652241895]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]More union protection laws, [color=red]but companies are less likely to hire"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button17" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=55610123]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("27_mh2vn")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button17" unique_id=494807183]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]Fruit trees are grown in public spaces, [color=red]but rent becomes more expensive"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Button18" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=65569980]
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
@@ -1164,28 +1219,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]Each day a random citizen wins $400, [color=red]but two other citizens pay $200"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button19" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=1134982815]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("29_8esw7")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button19" unique_id=193537967]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]Children get free access to latest vaccines and medicine, [color=red]but must go to war when they turn 18"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -1278,28 +1311,6 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button26" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=829990533]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("36_xw1d6")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button26" unique_id=1461171509]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]Free healthcare, [color=red]but death penalty is more common"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Button30" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=256162050]
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
@@ -1340,6 +1351,50 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More voting booths, [color=red]but companies can collect your ballot data"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button15" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=221651386]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("25_in2an")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button15" unique_id=1652241895]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]More union protection laws, [color=red]but companies are less likely to hire"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button17" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=55610123]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("27_mh2vn")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button17" unique_id=494807183]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]Fruit trees are grown in public spaces, [color=red]but rent becomes more expensive"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
