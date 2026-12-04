@@ -1,11 +1,9 @@
-[gd_scene format=3 uid="uid://cxh1cqdscroa0"]
+[gd_scene format=3 uid="uid://wara5nc6v2hc"]
 
-[ext_resource type="Script" uid="uid://bbqyuetsjdk43" path="res://Badge Work/Debating the Constitution/Scripts/info_dump.gd" id="1_fhauc"]
 [ext_resource type="Texture2D" uid="uid://cd4un1y8ir0e7" path="res://Badge Work/Debating the Constitution/Images/Courtroom.png" id="1_rrei0"]
 [ext_resource type="Texture2D" uid="uid://cis3u0x2qw24u" path="res://Badge Work/Debating the Constitution/Images/Misc/Scroll.png" id="2_fhauc"]
 
 [node name="InfoDump" type="Node2D" unique_id=1190794905]
-script = ExtResource("1_fhauc")
 
 [node name="Sprites" type="Node2D" parent="." unique_id=1375386798]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnyamqmpn7krx"
-path="res://.godot/imported/03_Book_man_png.png-846200d5b4c0a7bbaace257ed95a31ff.ctex"
+uid="uid://c8r4kovf74qks"
+path="res://.godot/imported/Courtroom.png-9162f530be5e0b7f35caf988354038c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Badge Work/Debating the Constitution/Images/People/Final Art/03_Book_man_png.png"
-dest_files=["res://.godot/imported/03_Book_man_png.png-846200d5b4c0a7bbaace257ed95a31ff.ctex"]
+source_file="res://Badge Work/Debating the Constitution/Images/People/Final Art/Courtroom.png"
+dest_files=["res://.godot/imported/Courtroom.png-9162f530be5e0b7f35caf988354038c3.ctex"]
 
 [params]
 

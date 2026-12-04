@@ -3,6 +3,8 @@ Greetings. My name is Cartographer and I need your help. I’ve been falsely acc
 <Name>Uncle Sam
 SILENCE! This woman is a known deviant. An unforgivable crime in the court of law. She has committed the unforgivable crime of making a map of the Virgin Islands. And for that she will be punished with accordance with the law.
 <Name>Cartographer
-Listen. I’m not saying that I didn’t do something wrong, but what I’m saying is that they got the information the wrong way. They showed up to my house, flashed a warrant, and when I went to grab it they burst into my home searching for a criminal that wasn’t there. When they didn’t find what they wanted they instead decided to prosecute me for my map of the Virgin Islands Even to this day they cannot show that they had a valid warrant. I’m not asking you to decide if whether or not I did something good, I’m asking you to live in my shoes for a second and imagine if you were being prosecuted for information that was unlawfully attained.
+Listen, I'm not saying I did nothing wrong. I'm saying the police got their evidence the wrong way. They showed up at my house, flashed a warrant, and rushed inside when I tried to see it. They were looking for a criminal who wasn't even there. Instead, they found my map of the Virgin Islands and decided to prosecute me for it. To this day, they still can't prove they had a valid warrant. 
 <Name>Uncle Sam
 Even if the information was attained illegally, it’s being used for a good cause. Imagine for a second if this was a murderer and we found the murder weapon, would you really want them to go free for a technicality?
+<Name>Judge
+A good case to start with. How would you rule given this information?

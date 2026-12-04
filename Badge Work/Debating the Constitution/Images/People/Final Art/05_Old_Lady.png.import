@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtksr13m6kip8"
-path="res://.godot/imported/05_Old_lady_png.png-a1ef3552aca0d89e93426d6760906144.ctex"
+uid="uid://csfvt2j4ihrmj"
+path="res://.godot/imported/05_Old_Lady.png-acd44424f6e43f77a645325fe772c133.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Badge Work/Debating the Constitution/Images/People/Final Art/05_Old_lady_png.png"
-dest_files=["res://.godot/imported/05_Old_lady_png.png-a1ef3552aca0d89e93426d6760906144.ctex"]
+source_file="res://Badge Work/Debating the Constitution/Images/People/Final Art/05_Old_Lady.png"
+dest_files=["res://.godot/imported/05_Old_Lady.png-acd44424f6e43f77a645325fe772c133.ctex"]
 
 [params]
 
