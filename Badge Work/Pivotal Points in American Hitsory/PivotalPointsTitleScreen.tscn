@@ -8,8 +8,8 @@ script = ExtResource("1_26mmq")
 minigames_folder_path = "res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsMinigames/"
 
 [node name="StockSnapFpjbefje7h" type="Sprite2D" parent="." unique_id=1737908370]
-position = Vector2(880.00006, 304)
-scale = Vector2(0.29357618, 0.28585654)
+position = Vector2(763.00006, 230)
+scale = Vector2(0.38367435, 0.37358555)
 texture = ExtResource("2_1uxlb")
 
 [node name="Label" type="Label" parent="." unique_id=146934361]

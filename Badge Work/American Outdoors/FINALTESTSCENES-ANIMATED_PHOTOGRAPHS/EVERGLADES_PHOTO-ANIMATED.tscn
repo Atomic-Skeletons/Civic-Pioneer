@@ -55,6 +55,7 @@ size_2d_override_stretch = true
 render_target_update_mode = 4
 
 [node name="photograph_bg" type="Sprite2D" parent="SubViewportContainer/SubViewport" unique_id=424652665]
+scale = Vector2(1.6054984, 1.6054984)
 texture = ExtResource("1_31cy4")
 centered = false
 
@@ -97,7 +98,7 @@ Name = "Falcon"
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/FalconAnim/Clickable" unique_id=1505245040]
 position = Vector2(693.87573, 0)
 scale = Vector2(60.5871, 0.9853983)
-polygon = PackedVector2Array(36.29342, -20.72406, 13.221039, 77.974304, -23.895409, 71.8056, -61.413113, -82.41046, -24.697926, -76.24182, 10.111282, -70.07318)
+polygon = PackedVector2Array(40.406326, -137.92828, 40.907898, 53.299683, 13.221039, 77.974304, -23.895409, 71.8056, -63.720352, 47.131042, -65.22507, -107.08502, -24.697926, -76.24182, 10.111282, -70.07318)
 
 [node name="MangroveAnim" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS" unique_id=76189694 instance=ExtResource("5_3j2ys")]
 position = Vector2(1828, 2310)

@@ -296,6 +296,8 @@ animations = [{
 scale = Vector2(1.429, 1.429)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ArcticPeregrineFalcon" unique_id=771476450]
+position = Vector2(5.248413, 5.598324)
+scale = Vector2(2.3628163, 2.3628163)
 sprite_frames = SubResource("SpriteFrames_x5ihe")
 autoplay = "default"
 frame = 42
