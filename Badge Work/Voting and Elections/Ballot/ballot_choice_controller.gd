@@ -5,7 +5,7 @@ signal selected_ballot(ballot: BallotChoice)
 
 
 @onready var all_ballot_buttons: FlowContainer = %"All Ballot Buttons"
-@onready var ballot_holder: Control = %"Ballot Holder"
+@onready var ballot_holder: VBoxContainer = %"Ballot Holder"
 var current_ballot_choices : Array[BallotChoice] = []
 @onready var pass_ballot_button: Button = %"Pass Ballot Button"
 
@@ -36,11 +36,8 @@ func generate_ballot():
 		if not ballot_button: break
 		
 		ballot_button.reparent(child)
-		ballot_button.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-		ballot_button.custom_minimum_size = Vector2.ZERO
 		
-		if not ballot_button.pressed.is_connected(on_ballot_choice_pressed):
-			ballot_button.pressed.connect(on_ballot_choice_pressed.bind(ballot_button))
+		ballot_button.pressed.connect(on_ballot_choice_pressed.bind(ballot_button))
 		
 		current_ballot_choices.append(ballot_button)
 	# make the menu and the button visible
@@ -57,42 +54,30 @@ func update_ballot_visuals():
 		return
 	else:
 		pass_ballot_button.disabled = false
+	
+	for ballot: BallotChoice in current_ballot_choices:
+		ballot.offset_transform_enabled = true
+		if ballot == selected_ballot_choice:
+			ballot.offset_transform_scale = lerp(ballot.offset_transform_scale, Vector2(1.2,1.2), .2)
+		else:
+			ballot.offset_transform_scale = lerp(ballot.offset_transform_scale, Vector2.ONE, .2)
 
 func on_ballot_passed():
 	town_controller.event_queue = selected_ballot_choice.event_queue
 	town_controller.start_time_pass()
 	
-	#current_ballot_choices.remove_at(current_ballot_choices.find(selected_ballot_choice))
+	#current_ballot_choices.remove_at(current_ballot_choices.find(ballot_choice))
 	
 	selected_ballot.emit(selected_ballot_choice)
 	hide()
-	# send the other ballot options back to the pool
-	return_unselected_ballots()
-
-func return_unselected_ballots():
-	var unselected : Array[BallotChoice] = get_unselected_ballots()
-	for ballot in unselected:
-		ballot.reparent(all_ballot_buttons)
-		current_ballot_choices.remove_at(current_ballot_choices.find(ballot))
-
-func get_unselected_ballots() -> Array[BallotChoice]:
-	if selected_ballot_choice:
-		return current_ballot_choices
-	var unselected_ballot_choices : Array[BallotChoice] = []
-	for ballot in current_ballot_choices:
-		if ballot != selected_ballot_choice:
-			unselected_ballot_choices.append(ballot)
-	return unselected_ballot_choices
 
 func clear_ballot():
-	return_unselected_ballots()
 	for ballot_button : BallotChoice in current_ballot_choices:
 		ballot_button.queue_free()
 	
 	current_ballot_choices.clear()
 
 func clear_ballot_nodes():
-	return_unselected_ballots()
 	for child in ballot_holder.get_children():
 		if child.get_children().size() > 0:
 			var child_child = child.get_child(0)

@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://c85n38c0bal1j"]
 
 [ext_resource type="Script" uid="uid://tkka17xjffnv" path="res://Badge Work/Voting and Elections/Tutorial/voting&election_tutorial.gd" id="1_61ky5"]
-[ext_resource type="Texture2D" uid="uid://d1wpwglg42nrq" path="res://Badge Work/Voting and Elections/Tutorial/aged-parchment-paper-texture-background-with-rough-edges-photo.jpeg" id="2_3fjxa"]
-[ext_resource type="FontFile" uid="uid://dap5gwc57sgpy" path="res://Badge Work/Voting and Elections/Tutorial/Grape Squishy.otf" id="3_gdtss"]
+[ext_resource type="Texture2D" uid="uid://b78fpg34t0g23" path="res://Badge Work/Voting and Elections/Tutorial/New Piskel.png" id="2_61ky5"]
+[ext_resource type="FontFile" uid="uid://dvgbola2ka1it" path="res://Badge Work/Voting and Elections/UI/Redaction35-Regular.ttf" id="3_3fjxa"]
+[ext_resource type="Texture2D" uid="uid://boslls6pdxry5" path="res://Badge Work/Voting and Elections/Citizens/Textures/Body1.png" id="4_6hvqk"]
+[ext_resource type="Texture2D" uid="uid://cjxkh1sdn8j5n" path="res://Badge Work/Voting and Elections/Citizens/Textures/Joy1.png" id="5_hqhvm"]
+[ext_resource type="Texture2D" uid="uid://b3ilcu4dxfnmg" path="res://Badge Work/Voting and Elections/Citizens/Textures/Tophat.png" id="6_e3ch1"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yf5fn"]
-texture = ExtResource("2_3fjxa")
-modulate_color = Color(0.50534403, 0.5053441, 0.50534403, 1)
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plu0b"]
+texture = ExtResource("2_61ky5")
 
 [node name="Voting&electionTutorial" type="Control" unique_id=725046140]
 layout_mode = 3
@@ -24,20 +26,21 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_yf5fn")
+theme_override_styles/panel = SubResource("StyleBoxTexture_plu0b")
 
 [node name="Instructions" type="Label" parent="." unique_id=32340239]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 95.0
-offset_top = 20.0
-offset_right = -230.0
-offset_bottom = 20.0
+offset_left = 156.0
+offset_top = 35.0
+offset_right = -169.0
+offset_bottom = 35.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_gdtss")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_3fjxa")
 theme_override_font_sizes/font_size = 28
 text = "How to Play:
 Each round, you will receive 
@@ -58,6 +61,37 @@ You will then see how your decisions changed the town.
 
 REMEBER: YOUR VOTE MATTERS!!"
 
+[node name="MiniAvatar" type="TextureRect" parent="Instructions" unique_id=465653053]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -71.0
+offset_top = -130.0
+offset_right = 71.0
+offset_bottom = 116.52777
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("4_6hvqk")
+
+[node name="Smile" type="TextureRect" parent="Instructions/MiniAvatar" unique_id=1982609547]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 72.0
+offset_right = 85.0
+offset_bottom = 112.0
+texture = ExtResource("5_hqhvm")
+
+[node name="TextureRect" type="TextureRect" parent="Instructions/MiniAvatar/Smile" unique_id=504079739]
+layout_mode = 0
+offset_left = -50.0
+offset_top = -144.0
+offset_right = 71.0
+offset_bottom = -31.0
+texture = ExtResource("6_e3ch1")
+
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=11734445]
 layout_mode = 1
 anchors_preset = 3
@@ -76,7 +110,7 @@ layout_mode = 2
 [node name="Start" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1457587123]
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_fonts/font = ExtResource("3_gdtss")
+theme_override_fonts/font = ExtResource("3_3fjxa")
 theme_override_font_sizes/font_size = 48
 text = "Start"
 
