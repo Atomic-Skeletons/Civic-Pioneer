@@ -14,6 +14,7 @@ const FULL_HEART_TEST = preload("uid://cvxw7elxqu7a3")
 
 @onready var ui_success: AudioStreamPlayer = $UiSuccess
 @onready var ui_lose_life_01: AudioStreamPlayer = $UiLoseLife01
+@onready var ui_page_turn: AudioStreamPlayer = $UiPageTurn
 
 var Game_Over = false
 
@@ -52,5 +53,6 @@ func _on_timer_timeout() -> void:
 		randomize()
 		PivotalPointsGlobals.minigame_scenes.shuffle()
 		var next_game = PivotalPointsGlobals.minigame_scenes.get(0)
+		#ui_page_turn.play()
 		get_tree().change_scene_to_packed(next_game)
 	pass # Replace with function body.
