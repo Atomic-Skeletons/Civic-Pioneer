@@ -19,8 +19,12 @@ position = Vector2(643, 714)
 scale = Vector2(3.274225, 3.2742248)
 texture = ExtResource("2_oemj8")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="Sprites/Scroll" unique_id=1451662901]
-offset_left = -113.61467
-offset_top = -184.47115
-offset_right = 121.25006
-offset_bottom = -3.970398
+[node name="RichTextLabel" type="RichTextLabel" parent="Sprites" unique_id=1451662901]
+offset_left = 271.00003
+offset_top = 109.99994
+offset_right = 1033.4941
+offset_bottom = 696.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 34
+text = "Hello"
+horizontal_alignment = 1

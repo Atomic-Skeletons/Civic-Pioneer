@@ -1,4 +1,6 @@
 <Name>Baba
 Oh sweetie, bless your heart. I knew there were still good people out there.
+<Name>Uncle Sam
+You're right. This old woman should've probably gotten a lawyer.
 <Name>Judge
 Skillfully done. I love letting other people do my work.

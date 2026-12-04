@@ -1,4 +1,6 @@
 <Name>Uncle Sam
 I'm glad you agree. We can't let dissidents run around carrying books!
+<Name>Gadget
+Maybe I should've been a bit more careful.
 <Name>Judge
 Well ruled, once again. At this rate pretty soon you'll be taking my job.

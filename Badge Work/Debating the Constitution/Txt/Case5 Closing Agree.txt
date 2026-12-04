@@ -1,5 +1,7 @@
 <Name>Nuncle Sam
 Another victory for Nuncle Sam! I knew a good red-blooded American patriot would see my way.
+<Name>Uncle Sam
+Agh! I guess there's no harm in letting someone pretend to be a man as handsome as yours truly.
 <Name>Judge
 I need a coffee after that one.
 <Name>Judge

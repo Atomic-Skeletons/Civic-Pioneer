@@ -1,4 +1,6 @@
 <Name>Uncle Sam
 A citizen after my own heart. Laws have limits, even ones ingrained in our constitution.
+<Name>Gunner
+Maybe you're right broski. I'll have to lay old Betsy to rest.
 <Name>Judge
 A good verdict. Let's see now if we can keep our tempers holstered.

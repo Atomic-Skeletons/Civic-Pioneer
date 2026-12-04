@@ -1,5 +1,9 @@
 <Name>Uncle Sam
 Justice prevails! There's only ONE Uncle Sam and that's the handsome man you see before you! 
+<Name>Nuncle Sam
+Nuncle Sam always believes in the rule of law! But before I go, could I interest you in a time-share in...
+<Name>Judge
+That's enough from you Nuncle.
 <Name>Judge
 I need a coffee after that one.
 <Name>Judge

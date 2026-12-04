@@ -1,10 +1,16 @@
 <Name>Cartographer
 Greetings. My name is Cartographer and I need your help. I’ve been falsely accused! I’m not supposed to be here, in fact I -
 <Name>Uncle Sam
-SILENCE! This woman is a known deviant. An unforgivable crime in the court of law. She has committed the unforgivable crime of making a map of the Virgin Islands. And for that she will be punished with accordance with the law.
+SILENCE! This woman is a known deviant. An unforgivable crime in the court of law. She has committed the unthinkable crime of making a map of the Virgin Islands. And for that she will be punished with accordance with the law.
 <Name>Cartographer
-Listen, I'm not saying I did nothing wrong. I'm saying the police got their evidence the wrong way. They showed up at my house, flashed a warrant, and rushed inside when I tried to see it. They were looking for a criminal who wasn't even there. Instead, they found my map of the Virgin Islands and decided to prosecute me for it. To this day, they still can't prove they had a valid warrant. 
+Listen, I'm not saying I did nothing wrong. I'm saying the police got their evidence the wrong way.
+<Name>Cartographer
+They showed up at my house, flashed a warrant, and rushed inside when I tried to see it. They were looking for a criminal who wasn't even there. Instead, they found my map of the Virgin Islands and decided to prosecute me for it. 
+<Name>Cartographer
+To this day, they still can't prove they had a valid warrant. 
 <Name>Uncle Sam
-Even if the information was attained illegally, it’s being used for a good cause. Imagine for a second if this was a murderer and we found the murder weapon, would you really want them to go free for a technicality?
+Even if the information was attained illegally, it’s being used for a good cause. 
+<Name>Uncle Sam
+They committed a crime, that much is obvious, the only answer now is whether you want to let them go on a technicality.
 <Name>Judge
 A good case to start with. How would you rule given this information?

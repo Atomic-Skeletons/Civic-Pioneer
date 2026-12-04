@@ -1,4 +1,6 @@
 <Name>Gadget
 I'm happy to see there's still some of sound mind among us. 
+<Name>Uncle Sam
+First books, now what! Although, I suppose peaceful protest is better than no protest.
 <Name>Judge
 Well ruled, once again. At this rate pretty soon you'll be taking my job.
