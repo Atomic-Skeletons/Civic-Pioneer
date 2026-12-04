@@ -1,0 +1,12 @@
+<Name>Judge
+We've got one last one for you. This one is ... interesting.
+<Name>Nuncle Sam
+Howdy patriots! Nuncle Sam here, bringing you the finest in...
+<Name>Uncle Sam
+HOLD IT RIGHT THERE! I don't know who this Nuncle guy is, but he sure as heck ain't as pretty as the real thing.
+<Name>Nuncle Sam
+Hey! I'm a free American Patriot with the right to dress and talk how I want. Now, can I interest you in some merchandise? How about some mugs? Have you heard of bitcoin?
+<Name>Uncle Sam
+Look right there! This man is using my image to sell merch? How can this be allowed!
+<Name>Judge
+Order, please! That's enough from you two. This case is giving me a headache, please sort this one out for me.

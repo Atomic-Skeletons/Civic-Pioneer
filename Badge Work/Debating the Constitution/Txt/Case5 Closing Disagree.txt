@@ -1,0 +1,10 @@
+<Name>Uncle Sam
+Justice prevails! There's only ONE Uncle Sam and that's the handsome man you see before you! 
+<Name>Judge
+I need a coffee after that one.
+<Name>Judge
+Well, that's all the cases we have for you here today. Thank you kindly for helping out. 
+<Name>Judge
+Remember, it's not about getting it right or wrong, it's about what you think and how you would decide. Supreme Court judges disagree all the time but it doesn't mean our system's a failure.
+<Name>Judge
+I hope to see you again. And with that, I bid thee goodbye.

@@ -1,0 +1,12 @@
+<Name>Judge
+Welcome back, the court is happy to have you here again. We have a new case we'd like you to rule on.
+<Name>Gadget
+Good day your honors. In these dark times of the war against AI, me and some fellow students have decided to protest the US Government by carrying actual paper books.
+<Name>Gadget
+But our school apparently considers these accessories a matter of national security! Can you believe that! We refused to put them away and we got suspended.
+<Name>Uncle Sam
+I was young too, you know. I may have been swole and jaw droppingly handsome, but I understand their plight.
+<Name>Uncle Sam
+Regardless, we have rules in place for a reason.
+<Name>Judge
+Interesting. Very interesting. I'll trust you'll make an intelligent decision, artificial or otherwise.
