@@ -125,6 +125,7 @@
 [ext_resource type="Texture2D" uid="uid://bcmuoi4q77cdy" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/TIGERBEETLE_OPT/TIGERBEETLE_optimized_anim0091.png" id="93_hwon1"]
 [ext_resource type="Texture2D" uid="uid://cdwwx3rgonp6f" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/TIGERBEETLE_OPT/TIGERBEETLE_optimized_anim0092.png" id="94_1whon"]
 [ext_resource type="Texture2D" uid="uid://c7yug3pyxm445" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/YELLOWSTONE_OPT/TIGERBEETLE_OPT/TIGERBEETLE_optimized_anim0093.png" id="95_ubgis"]
+[ext_resource type="Script" uid="uid://ce63d6rg3fnqn" path="res://Badge Work/American Outdoors/Scripts/findable.gd" id="109_qq8f7"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hsea2"]
 animations = [{
@@ -459,6 +460,7 @@ position = Vector2(-18.114906, -218.02477)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Tigerbeetle"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/TigerbeetleAnim/Clickable" unique_id=1739581951]
 scale = Vector2(0.9771948, 0.9853983)
@@ -471,6 +473,7 @@ position = Vector2(4285, 1184)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Bear"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BearAnim/Clickable" unique_id=217245325]
 position = Vector2(1.3712006, 142.45506)
@@ -484,6 +487,7 @@ position = Vector2(621, 1672)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Bison"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/BisonAnim/Clickable" unique_id=1086348359]
 position = Vector2(123.8846, -131.84447)
@@ -497,6 +501,7 @@ position = Vector2(2151, 1119)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Coralroot"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CoralrootAnim/Clickable" unique_id=985043583]
 scale = Vector2(0.9771948, 0.9853983)
@@ -509,6 +514,7 @@ position = Vector2(5921, 948)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Coyote"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/CoyoteAnim/Clickable" unique_id=2050651746]
 scale = Vector2(0.9771948, 0.9853983)
@@ -521,6 +527,7 @@ position = Vector2(7130, 116)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Eagle"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/EagleAnim/Clickable" unique_id=68513221]
 scale = Vector2(0.9771948, 0.9853983)
@@ -533,6 +540,7 @@ position = Vector2(1368, 994)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Elk"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/ElkAnim/Clickable" unique_id=646274443]
 scale = Vector2(0.9771948, 0.9853983)
@@ -545,6 +553,7 @@ position = Vector2(1014, 3730)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Groundsel"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/GroundselAnim/Clickable" unique_id=812660328]
 scale = Vector2(0.9771948, 0.9853983)
@@ -557,6 +566,7 @@ position = Vector2(6923, 2856)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Juniper"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/JuniperAnim/Clickable" unique_id=128219800]
 scale = Vector2(0.9771948, 0.9853983)
@@ -569,6 +579,7 @@ position = Vector2(6431, 1458)
 script = ExtResource("4_ww08n")
 Findable = true
 Name = "Sulphurflower"
+current_level = "YellowStone"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SubViewportContainer/SubViewport/ANIMATED_ELEMENTS/SulphurflowerAnim/Clickable" unique_id=890838373]
 scale = Vector2(0.9771948, 0.9853983)
@@ -595,7 +606,8 @@ texture = ExtResource("13_48anc")
 expand_mode = 1
 metadata/_edit_lock_ = true
 
-[node name="VBoxContainerL" type="VBoxContainer" parent="TextureRect2" unique_id=1977283609]
+[node name="LBox" type="VBoxContainer" parent="TextureRect2" unique_id=1977283609]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.047000002
@@ -605,7 +617,7 @@ offset_top = 120.32
 offset_right = 127.0
 offset_bottom = 639.67
 
-[node name="bearOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=1318597402]
+[node name="bearOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=1318597402 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -613,8 +625,11 @@ offset_transform_scale = Vector2(1.25, 1.25)
 texture = ExtResource("14_qjwg7")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("bearON")
+Name = "Bear"
 
-[node name="bearON" type="TextureRect" parent="TextureRect2/VBoxContainerL/bearOFF" unique_id=503716194]
+[node name="bearON" type="TextureRect" parent="TextureRect2/LBox/bearOFF" unique_id=503716194]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -627,7 +642,7 @@ texture = ExtResource("15_wsafd")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="tigerbeetleOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=12799219]
+[node name="tigerbeetleOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=12799219 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -635,8 +650,11 @@ offset_transform_scale = Vector2(1.23, 1.23)
 texture = ExtResource("16_24v4i")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("tigerbeetleON")
+Name = "Tigerbeetle"
 
-[node name="tigerbeetleON" type="TextureRect" parent="TextureRect2/VBoxContainerL/tigerbeetleOFF" unique_id=1617268927]
+[node name="tigerbeetleON" type="TextureRect" parent="TextureRect2/LBox/tigerbeetleOFF" unique_id=1617268927]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -649,7 +667,7 @@ texture = ExtResource("17_s3a0t")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="coralrootOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=352384670]
+[node name="coralrootOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=352384670 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -657,8 +675,11 @@ offset_transform_scale = Vector2(1.56, 1.56)
 texture = ExtResource("18_y5jx3")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("coralrootON")
+Name = "Coralroot"
 
-[node name="coralrootON" type="TextureRect" parent="TextureRect2/VBoxContainerL/coralrootOFF" unique_id=952849353]
+[node name="coralrootON" type="TextureRect" parent="TextureRect2/LBox/coralrootOFF" unique_id=952849353]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -671,7 +692,7 @@ texture = ExtResource("19_2i6bt")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="coyoteOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=24530025]
+[node name="coyoteOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=24530025 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -680,8 +701,11 @@ offset_transform_scale = Vector2(1.38, 1.38)
 texture = ExtResource("20_f34kd")
 expand_mode = 1
 stretch_mode = 4
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("coyoteON")
+Name = "Coyote"
 
-[node name="coyoteON" type="TextureRect" parent="TextureRect2/VBoxContainerL/coyoteOFF" unique_id=719097311]
+[node name="coyoteON" type="TextureRect" parent="TextureRect2/LBox/coyoteOFF" unique_id=719097311]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -695,7 +719,7 @@ texture = ExtResource("21_5ijsm")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="juniperOFF" type="TextureRect" parent="TextureRect2/VBoxContainerL" unique_id=721307450]
+[node name="juniperOFF" type="TextureRect" parent="TextureRect2/LBox" unique_id=721307450 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -704,8 +728,11 @@ offset_transform_scale = Vector2(1.11, 1.11)
 texture = ExtResource("22_g6xao")
 expand_mode = 1
 stretch_mode = 4
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("juniperON")
+Name = "Juniper"
 
-[node name="juniperON" type="TextureRect" parent="TextureRect2/VBoxContainerL/juniperOFF" unique_id=769185441]
+[node name="juniperON" type="TextureRect" parent="TextureRect2/LBox/juniperOFF" unique_id=769185441]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -719,7 +746,8 @@ texture = ExtResource("23_fm3bo")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="VBoxContainerR" type="VBoxContainer" parent="TextureRect2" unique_id=695941745]
+[node name="RBox" type="VBoxContainer" parent="TextureRect2" unique_id=695941745]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.047000002
@@ -729,14 +757,17 @@ offset_top = 120.32
 offset_right = 1305.0
 offset_bottom = 639.67
 
-[node name="bisonOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=350064401]
+[node name="bisonOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=350064401 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("24_raueo")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("bisonON")
+Name = "Bison"
 
-[node name="bisonON" type="TextureRect" parent="TextureRect2/VBoxContainerR/bisonOFF" unique_id=601787950]
+[node name="bisonON" type="TextureRect" parent="TextureRect2/RBox/bisonOFF" unique_id=601787950]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -749,14 +780,17 @@ texture = ExtResource("25_3c8r3")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="groundselOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1251456947]
+[node name="groundselOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=1251456947 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("26_g8yhi")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("groundselON")
+Name = "Groundsel"
 
-[node name="groundselON" type="TextureRect" parent="TextureRect2/VBoxContainerR/groundselOFF" unique_id=1163348560]
+[node name="groundselON" type="TextureRect" parent="TextureRect2/RBox/groundselOFF" unique_id=1163348560]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -769,14 +803,17 @@ texture = ExtResource("27_4c5e6")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="elkOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=396563391]
+[node name="elkOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=396563391 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("28_56hhb")
 expand_mode = 1
 stretch_mode = 5
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("elkON")
+Name = "Elk"
 
-[node name="elkON" type="TextureRect" parent="TextureRect2/VBoxContainerR/elkOFF" unique_id=1070977136]
+[node name="elkON" type="TextureRect" parent="TextureRect2/RBox/elkOFF" unique_id=1070977136]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -789,7 +826,7 @@ texture = ExtResource("29_jhi6v")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="sulphurflowerOFF" type="TextureRect" parent="TextureRect2/VBoxContainerR" unique_id=1322746326]
+[node name="sulphurflowerOFF" type="TextureRect" parent="TextureRect2/RBox" unique_id=1322746326 node_paths=PackedStringArray("filled_in")]
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
@@ -798,8 +835,11 @@ offset_transform_scale = Vector2(1.44, 1.44)
 texture = ExtResource("30_4ydbe")
 expand_mode = 1
 stretch_mode = 4
+script = ExtResource("109_qq8f7")
+filled_in = NodePath("sulphurflowerON")
+Name = "Sulphurflower"
 
-[node name="sulphurflowerON" type="TextureRect" parent="TextureRect2/VBoxContainerR/sulphurflowerOFF" unique_id=1895888908]
+[node name="sulphurflowerON" type="TextureRect" parent="TextureRect2/RBox/sulphurflowerOFF" unique_id=1895888908]
 visible = false
 layout_mode = 1
 anchors_preset = 15

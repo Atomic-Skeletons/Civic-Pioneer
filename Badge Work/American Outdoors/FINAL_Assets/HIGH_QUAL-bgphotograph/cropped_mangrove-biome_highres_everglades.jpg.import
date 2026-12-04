@@ -4,16 +4,15 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d08ys0iqxre53"
 path.s3tc="res://.godot/imported/cropped_mangrove-biome_highres_everglades.jpg-fed1fd2a6dae76786a742f6b50c50d47.s3tc.ctex"
-path.etc2="res://.godot/imported/cropped_mangrove-biome_highres_everglades.jpg-fed1fd2a6dae76786a742f6b50c50d47.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_mangrove-biome_highres_everglades.jpg"
-dest_files=["res://.godot/imported/cropped_mangrove-biome_highres_everglades.jpg-fed1fd2a6dae76786a742f6b50c50d47.s3tc.ctex", "res://.godot/imported/cropped_mangrove-biome_highres_everglades.jpg-fed1fd2a6dae76786a742f6b50c50d47.etc2.ctex"]
+dest_files=["res://.godot/imported/cropped_mangrove-biome_highres_everglades.jpg-fed1fd2a6dae76786a742f6b50c50d47.s3tc.ctex"]
 
 [params]
 

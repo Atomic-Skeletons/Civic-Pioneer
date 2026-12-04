@@ -4,16 +4,15 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dn0eea37r4mau"
 path.s3tc="res://.godot/imported/optimized_spoonbill_anim0026.png-23cad61ab77c44bff20b53f15d76bf1b.s3tc.ctex"
-path.etc2="res://.godot/imported/optimized_spoonbill_anim0026.png-23cad61ab77c44bff20b53f15d76bf1b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/SPOONBILL_opt/optimized_spoonbill_anim0026.png"
-dest_files=["res://.godot/imported/optimized_spoonbill_anim0026.png-23cad61ab77c44bff20b53f15d76bf1b.s3tc.ctex", "res://.godot/imported/optimized_spoonbill_anim0026.png-23cad61ab77c44bff20b53f15d76bf1b.etc2.ctex"]
+dest_files=["res://.godot/imported/optimized_spoonbill_anim0026.png-23cad61ab77c44bff20b53f15d76bf1b.s3tc.ctex"]
 
 [params]
 

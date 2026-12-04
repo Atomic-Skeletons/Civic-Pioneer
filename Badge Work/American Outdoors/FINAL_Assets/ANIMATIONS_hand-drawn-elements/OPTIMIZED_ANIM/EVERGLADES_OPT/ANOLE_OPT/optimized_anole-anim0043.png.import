@@ -4,16 +4,15 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1hfrdygbvgio"
 path.s3tc="res://.godot/imported/optimized_anole-anim0043.png-134a32dd47c1336769c7ba06b50f807d.s3tc.ctex"
-path.etc2="res://.godot/imported/optimized_anole-anim0043.png-134a32dd47c1336769c7ba06b50f807d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/ANOLE_OPT/optimized_anole-anim0043.png"
-dest_files=["res://.godot/imported/optimized_anole-anim0043.png-134a32dd47c1336769c7ba06b50f807d.s3tc.ctex", "res://.godot/imported/optimized_anole-anim0043.png-134a32dd47c1336769c7ba06b50f807d.etc2.ctex"]
+dest_files=["res://.godot/imported/optimized_anole-anim0043.png-134a32dd47c1336769c7ba06b50f807d.s3tc.ctex"]
 
 [params]
 

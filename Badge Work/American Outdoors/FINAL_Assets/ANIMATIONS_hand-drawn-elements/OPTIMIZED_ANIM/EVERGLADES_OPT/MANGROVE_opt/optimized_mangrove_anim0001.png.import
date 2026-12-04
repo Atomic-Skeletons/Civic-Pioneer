@@ -4,16 +4,15 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://gv0qs8u1tc3o"
 path.s3tc="res://.godot/imported/optimized_mangrove_anim0001.png-1632362c6d9dba70855130ce5aea990d.s3tc.ctex"
-path.etc2="res://.godot/imported/optimized_mangrove_anim0001.png-1632362c6d9dba70855130ce5aea990d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/MANGROVE_opt/optimized_mangrove_anim0001.png"
-dest_files=["res://.godot/imported/optimized_mangrove_anim0001.png-1632362c6d9dba70855130ce5aea990d.s3tc.ctex", "res://.godot/imported/optimized_mangrove_anim0001.png-1632362c6d9dba70855130ce5aea990d.etc2.ctex"]
+dest_files=["res://.godot/imported/optimized_mangrove_anim0001.png-1632362c6d9dba70855130ce5aea990d.s3tc.ctex"]
 
 [params]
 

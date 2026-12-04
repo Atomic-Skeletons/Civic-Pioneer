@@ -4,16 +4,15 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ckb72vb3tk5lc"
 path.s3tc="res://.godot/imported/optimized_croc_anim0024.png-7c0d3b07ce7e93cb4f440af71e8efc49.s3tc.ctex"
-path.etc2="res://.godot/imported/optimized_croc_anim0024.png-7c0d3b07ce7e93cb4f440af71e8efc49.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/OPTIMIZED_ANIM/EVERGLADES_OPT/CROC_opt/optimized_croc_anim0024.png"
-dest_files=["res://.godot/imported/optimized_croc_anim0024.png-7c0d3b07ce7e93cb4f440af71e8efc49.s3tc.ctex", "res://.godot/imported/optimized_croc_anim0024.png-7c0d3b07ce7e93cb4f440af71e8efc49.etc2.ctex"]
+dest_files=["res://.godot/imported/optimized_croc_anim0024.png-7c0d3b07ce7e93cb4f440af71e8efc49.s3tc.ctex"]
 
 [params]
 

@@ -80,7 +80,7 @@ theme_override_font_sizes/font_size = 16
 text = "American Outdoors"
 autowrap_mode = 2
 script = ExtResource("5_d7n13")
-scene_path = "res://Badge Work/American Outdoors/american outdoors.tscn"
+scene_path = "res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOGRAPHS/EVERGLADES_PHOTO-ANIMATED.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="American Literature" type="Button" parent="MarginContainer/GridContainer" unique_id=1766980166]
