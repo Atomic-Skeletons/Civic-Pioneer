@@ -1,4 +1,4 @@
-extends Control
+extends CanvasLayer
 
 
 const MAIN_MENU : PackedScene = preload("uid://ofmadmqvrr2")

@@ -91,7 +91,11 @@ _data = {
 &"fade out": SubResource("Animation_5mtdy")
 }
 
-[node name="TransitionScreen" type="Control" unique_id=596481579]
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1818115559]
+layer = 50
+script = ExtResource("1_e4m28")
+
+[node name="TransitionScreen" type="Control" parent="." unique_id=596481579]
 process_mode = 3
 top_level = true
 z_index = 100
@@ -102,9 +106,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-script = ExtResource("1_e4m28")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1005763069]
+[node name="ColorRect" type="ColorRect" parent="TransitionScreen" unique_id=1005763069]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -112,11 +115,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1533643290]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="TransitionScreen" unique_id=1533643290]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_e4m28")
 
-[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="animation_finished" from="TransitionScreen/AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

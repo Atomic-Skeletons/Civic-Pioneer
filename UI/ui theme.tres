@@ -1,0 +1,129 @@
+[gd_resource type="Theme" format=3 uid="uid://j77iaoojdaxa"]
+
+[ext_resource type="FontFile" uid="uid://dvgbola2ka1it" path="res://Badge Work/Voting and Elections/UI/Redaction35-Regular.ttf" id="1_hk7tn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_adql7"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.003849296, 0.052079387, 0.10231718, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvarf"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.88235295, 0.9490196, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ho5am"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e4o4g"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.0072825407, 0.07676216, 0.13778877, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k6ij0"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.0029280463, 0.040542923, 0.085368134, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_82thh"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.88235295, 0.9490196, 1, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_slfw8"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cru8a"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.0084073385, 0.09327754, 0.16284409, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xgsxn"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[resource]
+Button/colors/font_color = Color(0.88235295, 0.9490196, 1, 1)
+Button/colors/font_hover_color = Color(0.015686275, 0.13725491, 0.22745098, 1)
+Button/colors/font_hover_pressed_color = Color(0.88235295, 0.9490196, 1, 1)
+Button/fonts/font = ExtResource("1_hk7tn")
+Button/styles/disabled = SubResource("StyleBoxFlat_adql7")
+Button/styles/hover = SubResource("StyleBoxFlat_kvarf")
+Button/styles/normal = SubResource("StyleBoxFlat_ho5am")
+Button/styles/pressed = SubResource("StyleBoxFlat_e4o4g")
+Label/fonts/font = ExtResource("1_hk7tn")
+Main_Menu_Button/base_type = &"Button"
+Main_Menu_Button/styles/disabled = SubResource("StyleBoxFlat_k6ij0")
+Main_Menu_Button/styles/hover = SubResource("StyleBoxFlat_82thh")
+Main_Menu_Button/styles/normal = SubResource("StyleBoxFlat_slfw8")
+Main_Menu_Button/styles/pressed = SubResource("StyleBoxFlat_cru8a")
+Panel/styles/panel = SubResource("StyleBoxFlat_xgsxn")
+RichTextLabel/fonts/normal_font = ExtResource("1_hk7tn")

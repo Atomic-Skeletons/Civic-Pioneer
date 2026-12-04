@@ -48,7 +48,7 @@
 [ext_resource type="Script" uid="uid://clq5vuy4cqaax" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_labor_laws_less_jobs.gd" id="25_in2an"]
 [ext_resource type="Script" uid="uid://bv1dn770b6fo7" path="res://Badge Work/Voting and Elections/debug_controls.gd" id="25_ne1hv"]
 [ext_resource type="PackedScene" uid="uid://b4qvl2roi5wnd" path="res://Badge Work/Voting and Elections/Building Scripts/tree.tscn" id="25_plu0b"]
-[ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://Badge Work/Voting and Elections/UI/ui theme.tres" id="25_rv02b"]
+[ext_resource type="Theme" uid="uid://j77iaoojdaxa" path="res://UI/ui theme.tres" id="25_rv02b"]
 [ext_resource type="Script" uid="uid://dns1qbujveny1" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_less_food_variety.gd" id="26_mddu2"]
 [ext_resource type="Texture2D" uid="uid://bo4jflsro3v1i" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/AdWar.png" id="26_ndjqp"]
 [ext_resource type="FontFile" uid="uid://dvgbola2ka1it" path="res://Badge Work/Voting and Elections/UI/Redaction35-Regular.ttf" id="26_rv02b"]
