@@ -37,6 +37,8 @@
 [ext_resource type="PackedScene" uid="uid://brssi4pxohk0s" path="res://Badge Work/Voting and Elections/Building Scripts/prison.tscn" id="22_35bgv"]
 [ext_resource type="Script" uid="uid://clajfvi5w7h14" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/cheaper_food_more_guns.gd" id="22_jcffi"]
 [ext_resource type="Script" uid="uid://4ig2vevs7lal" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_languages_worse_environment.gd" id="23_0roc6"]
+[ext_resource type="Texture2D" uid="uid://sn4jucenerht" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_E_Streets.png" id="23_ne1hv"]
+[ext_resource type="PackedScene" uid="uid://7lvkmv7wplr0" path="res://Badge Work/Voting and Elections/Building Scripts/office.tscn" id="23_plu0b"]
 [ext_resource type="Script" uid="uid://cwllalcpov3qk" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/better_environment_more_emissions.gd" id="24_hjrj4"]
 [ext_resource type="Script" uid="uid://clq5vuy4cqaax" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/more_labor_laws_less_jobs.gd" id="25_in2an"]
 [ext_resource type="Script" uid="uid://bv1dn770b6fo7" path="res://Badge Work/Voting and Elections/debug_controls.gd" id="25_ne1hv"]
@@ -406,7 +408,17 @@ script = ExtResource("9_syrl7")
 position = Vector2(1027, 330)
 
 [node name="Prison" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1143384408 groups=["Lake"] instance=ExtResource("22_35bgv")]
+unique_name_in_owner = true
 position = Vector2(525, 570)
+
+[node name="Office" parent="Citiy Map Mask/City Map/Town/Town Navigation Region" unique_id=1441292872 instance=ExtResource("23_plu0b")]
+position = Vector2(773, 436)
+
+[node name="Street Map" type="Sprite2D" parent="Citiy Map Mask/City Map" unique_id=2145642847]
+visible = false
+position = Vector2(0, 152.81706)
+scale = Vector2(1, 0.9984259)
+texture = ExtResource("23_ne1hv")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=822260490]
 
@@ -883,6 +895,28 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Button25" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=245984234]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("35_pqj5x")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button25" unique_id=137081163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]Stricter gun safety laws, [color=red]but prison sentences are twice as long"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
 unique_name_in_owner = true
 layout_mode = 0
@@ -1240,28 +1274,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]College is free, [color=red]but less voting booths during elections"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button25" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=245984234]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("35_pqj5x")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button25" unique_id=137081163]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]Stricter gun safety laws, [color=red]but prison sentences are twice as long"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
