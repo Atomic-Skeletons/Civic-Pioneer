@@ -1,17 +1,8 @@
 [gd_scene format=3 uid="uid://ofmadmqvrr2"]
 
-[ext_resource type="StyleBox" uid="uid://fq6byrdmxp3u" path="res://UI/Button Styles/disabled button.tres" id="1_81ws6"]
 [ext_resource type="Script" uid="uid://d31vm7nvshigd" path="res://Menu Scenes/Main Menu/main_menu_controller.gd" id="1_xcwhx"]
-[ext_resource type="StyleBox" uid="uid://daf5d030rdp0p" path="res://UI/Button Styles/hover button.tres" id="2_xcwhx"]
-[ext_resource type="StyleBox" uid="uid://p6od3ecfwmeu" path="res://UI/Button Styles/normal button.tres" id="3_u6fsf"]
-[ext_resource type="StyleBox" uid="uid://bhayakbt0laqv" path="res://UI/Button Styles/pressed button.tres" id="4_65dq7"]
+[ext_resource type="Texture2D" uid="uid://bhsoxcmm5k3ab" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/StockSnap_FPJBEFJE7H.jpg" id="2_2nbk2"]
 [ext_resource type="Script" uid="uid://d0a3oawug40c1" path="res://Menu Scenes/Main Menu/badge select button.gd" id="5_d7n13"]
-
-[sub_resource type="Theme" id="Theme_81ws6"]
-Button/styles/disabled = ExtResource("1_81ws6")
-Button/styles/hover = ExtResource("2_xcwhx")
-Button/styles/normal = ExtResource("3_u6fsf")
-Button/styles/pressed = ExtResource("4_65dq7")
 
 [node name="Main Menu" type="Control" unique_id=1868886345]
 layout_mode = 3
@@ -22,6 +13,21 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_xcwhx")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2114716816]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -469.0
+offset_top = -544.0
+offset_right = 732.77783
+offset_bottom = 132.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_2nbk2")
+expand_mode = 1
+stretch_mode = 5
+
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1809322864]
 layout_mode = 1
 anchors_preset = 15
@@ -29,7 +35,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_81ws6")
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_top = 150
 theme_override_constants/margin_right = 50
@@ -42,6 +47,7 @@ theme_override_constants/v_separation = 10
 columns = 5
 
 [node name="Voting and Elections" type="Button" parent="MarginContainer/GridContainer" unique_id=1747882869]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -49,10 +55,11 @@ theme_override_font_sizes/font_size = 16
 text = "Voting and Elections"
 autowrap_mode = 2
 script = ExtResource("5_d7n13")
-scene_path = "res://Badge Work/Voting and Elections/voting and elections.tscn"
+scene_path = "res://Badge Work/Voting and Elections/Tutorial/Voting&Election_Tutorial.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="Debating the Constitution" type="Button" parent="MarginContainer/GridContainer" unique_id=1244788667]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -60,10 +67,11 @@ theme_override_font_sizes/font_size = 16
 text = "Debating the Constitution"
 autowrap_mode = 2
 script = ExtResource("5_d7n13")
-scene_path = "res://Badge Work/Debating the Constitution/debating the constitution.tscn"
+scene_path = "res://Badge Work/Debating the Constitution/Scenes/Main.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="Pivotal Points in American History" type="Button" parent="MarginContainer/GridContainer" unique_id=669029421]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -71,10 +79,11 @@ theme_override_font_sizes/font_size = 16
 text = "Pivotal Points in American History"
 autowrap_mode = 2
 script = ExtResource("5_d7n13")
-scene_path = "res://Badge Work/Pivotal Points in American Hitsory/pivotal points in american history.tscn"
+scene_path = "res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsTitleScreen.tscn"
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="American Outdoors" type="Button" parent="MarginContainer/GridContainer" unique_id=438362197]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -86,6 +95,7 @@ scene_path = "res://Badge Work/American Outdoors/FINALTESTSCENES-ANIMATED_PHOTOG
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="American Literature" type="Button" parent="MarginContainer/GridContainer" unique_id=1766980166]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -97,6 +107,7 @@ script = ExtResource("5_d7n13")
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="American Music and Movies" type="Button" parent="MarginContainer/GridContainer" unique_id=1195344658]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -108,6 +119,7 @@ script = ExtResource("5_d7n13")
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="American Symbols" type="Button" parent="MarginContainer/GridContainer" unique_id=1386690827]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -119,6 +131,7 @@ script = ExtResource("5_d7n13")
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="Citizenship" type="Button" parent="MarginContainer/GridContainer" unique_id=714870443]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -130,6 +143,7 @@ script = ExtResource("5_d7n13")
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="Media Literacy" type="Button" parent="MarginContainer/GridContainer" unique_id=1297479907]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -141,6 +155,7 @@ script = ExtResource("5_d7n13")
 metadata/_custom_type_script = "uid://d0a3oawug40c1"
 
 [node name="Power of Democracy" type="Button" parent="MarginContainer/GridContainer" unique_id=2064352818]
+self_modulate = Color(1, 1, 1, 0.84313726)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
