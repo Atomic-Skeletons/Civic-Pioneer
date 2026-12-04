@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://j2udsvy8mb0"]
 
-[ext_resource type="Texture2D" uid="uid://cwpepw4tx6e74" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_thermalpool-biome_highres_yellowstone.jpg" id="1_h5pdu"]
+[ext_resource type="Texture2D" uid="uid://t4wtqqrvr7rw" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_thermalpool-biome_highres_yellowstone.webp" id="1_h5pdu"]
 [ext_resource type="PackedScene" uid="uid://bqo3u1sglkuis" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/TIGERBEETLE_anim.tscn" id="2_ww08n"]
 [ext_resource type="PackedScene" uid="uid://b8xw5aggigyrj" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/BEAR_anim.tscn" id="3_354tv"]
 [ext_resource type="PackedScene" uid="uid://blo8xu7m0h53l" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/yellowstone/BISON_anim.tscn" id="4_gkn0u"]
@@ -53,6 +53,7 @@ size_2d_override_stretch = true
 render_target_update_mode = 4
 
 [node name="photograph_bg" type="Sprite2D" parent="SubViewportContainer/SubViewport" unique_id=424652665]
+scale = Vector2(1.9875355, 1.9875355)
 texture = ExtResource("1_h5pdu")
 centered = false
 

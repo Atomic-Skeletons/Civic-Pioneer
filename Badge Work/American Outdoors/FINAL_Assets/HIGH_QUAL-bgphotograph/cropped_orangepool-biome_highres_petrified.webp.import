@@ -2,26 +2,27 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhsoxcmm5k3ab"
-path="res://.godot/imported/StockSnap_FPJBEFJE7H.jpg-c0a9de36371b52fbb2e7b568f99775cd.ctex"
+uid="uid://bk4k4tyeyunki"
+path.s3tc="res://.godot/imported/cropped_orangepool-biome_highres_petrified.webp-5fda1d38d53905b2520a0c07aeb43666.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 
 [deps]
 
-source_file="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/StockSnap_FPJBEFJE7H.jpg"
-dest_files=["res://.godot/imported/StockSnap_FPJBEFJE7H.jpg-c0a9de36371b52fbb2e7b568f99775cd.ctex"]
+source_file="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_orangepool-biome_highres_petrified.webp"
+dest_files=["res://.godot/imported/cropped_orangepool-biome_highres_petrified.webp-5fda1d38d53905b2520a0c07aeb43666.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=2
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
@@ -36,5 +37,5 @@ process/premult_alpha=false
 process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
-process/size_limit=0
-detect_3d/compress_to=1
+process/size_limit=4096
+detect_3d/compress_to=0

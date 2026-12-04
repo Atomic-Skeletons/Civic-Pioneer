@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://fkf3g2woqgn1"]
 
 [ext_resource type="Script" uid="uid://cwl11wgbwikos" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/pivotal_points_title_screen.gd" id="1_26mmq"]
-[ext_resource type="Texture2D" uid="uid://bhsoxcmm5k3ab" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/StockSnap_FPJBEFJE7H.jpg" id="2_1uxlb"]
+[ext_resource type="Texture2D" uid="uid://cjyalvpkfw0sg" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/StockSnap_FPJBEFJE7H.webp" id="2_1uxlb"]
 
 [node name="PivotalPointsTitleScreen" type="Node2D" unique_id=1585194411]
 script = ExtResource("1_26mmq")
 minigames_folder_path = "res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsMinigames/"
 
 [node name="StockSnapFpjbefje7h" type="Sprite2D" parent="." unique_id=1737908370]
-position = Vector2(880.00006, 304)
-scale = Vector2(0.29357618, 0.28585654)
+position = Vector2(729, 212.99998)
+scale = Vector2(0.40057826, 0.390045)
 texture = ExtResource("2_1uxlb")
 
 [node name="Label" type="Label" parent="." unique_id=146934361]

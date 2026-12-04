@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://rryno8f454tu"]
 
-[ext_resource type="Texture2D" uid="uid://d08ys0iqxre53" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_mangrove-biome_highres_everglades.jpg" id="1_31cy4"]
+[ext_resource type="Texture2D" uid="uid://deg6b8u2ad5or" path="res://Badge Work/American Outdoors/FINAL_Assets/HIGH_QUAL-bgphotograph/cropped_mangrove-biome_highres_everglades.webp" id="1_31cy4"]
 [ext_resource type="PackedScene" uid="uid://c0iyjkmochfs8" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/BROMELIAD_anim.tscn" id="2_x1ibl"]
 [ext_resource type="PackedScene" uid="uid://uj26gg74pk3x" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/CROC_anim.tscn" id="3_rt5n0"]
 [ext_resource type="PackedScene" uid="uid://bl5plvckbuwua" path="res://Badge Work/American Outdoors/FINAL_Assets/ANIMATIONS_hand-drawn-elements/ANIMATION_TESTSCENES/everglades/FALCON_anim.tscn" id="4_r2eq1"]
