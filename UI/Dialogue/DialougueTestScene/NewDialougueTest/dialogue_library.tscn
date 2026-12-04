@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cgqd3htdpkcal"]
+
+[ext_resource type="Script" uid="uid://c24t51ytw2gpx" path="res://UI/Dialogue/DialougueTestScene/NewDialougueTest/dialogue_library.gd" id="1_mw3r1"]
+[ext_resource type="PackedScene" uid="uid://dhberc4edrcj3" path="res://UI/Dialogue/DialogueUI.tscn" id="2_2824o"]
+
+[node name="DialogueLibrary" type="Node" unique_id=1530884662]
+script = ExtResource("1_mw3r1")
+test = true
+
+[node name="DialogueUi" parent="." unique_id=292721127 instance=ExtResource("2_2824o")]
