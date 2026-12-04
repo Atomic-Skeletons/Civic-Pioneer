@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://cm35qa0kjvu4o" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/500px-WIKIPEDIA15_BATTLESHIP.svg.png" id="6_bnyff"]
 [ext_resource type="Script" uid="uid://b1ms0stck757j" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/PivotalPointsMinigameScripts/battleship_controller.gd" id="7_k5512"]
 [ext_resource type="AudioStream" uid="uid://c8ayg356yi6cr" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/SFX/SFX_Boat_Engine.wav" id="9_8o1cw"]
+[ext_resource type="AudioStream" uid="uid://dgskphxoq8au2" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/SFX/SFX_Ocean.wav" id="10_gtaeu"]
 
 [sub_resource type="Gradient" id="Gradient_3dni5"]
 offsets = PackedFloat32Array(0.017441861)
@@ -128,6 +129,10 @@ shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="SfxBoatEngine" type="AudioStreamPlayer" parent="." unique_id=1283566484]
 stream = ExtResource("9_8o1cw")
+
+[node name="SfxOcean" type="AudioStreamPlayer" parent="." unique_id=1110889590]
+stream = ExtResource("10_gtaeu")
+autoplay = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="area_entered" from="Battleship/Area2D" to="Battleship" method="_on_area_2d_area_entered"]

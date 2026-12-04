@@ -46,8 +46,8 @@ func _process(delta: float) -> void:
 func _on_timer_timeout() -> void:
 	PivotalPointsGlobals.JustWon = false
 	PivotalPointsGlobals.JustLost = false
-	if Game_Over:
-		get_tree().change_scene_to_packed(PivotalPointsGlobals.PIVOTAL_POINTS_TITLE_SCREEN)
+	if Game_Over == true:
+		get_tree().change_scene_to_packed(PivotalPointsGlobals.MAIN_MENU)
 	else:
 		randomize()
 		PivotalPointsGlobals.minigame_scenes.shuffle()

@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ct2e540bp1s7a" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/Westeuropemap.png" id="2_my8hp"]
 [ext_resource type="Texture2D" uid="uid://mrdbhft20jt7" path="res://Badge Work/Pivotal Points in American Hitsory/PivaotalPointsArtAssets/clickabletargetasset.png" id="3_bnd23"]
 [ext_resource type="Script" uid="uid://c0a24lr2ggibb" path="res://Badge Work/Pivotal Points in American Hitsory/PivotalPointsScripts/progress_bar_controller.gd" id="4_bnd23"]
+[ext_resource type="AudioStream" uid="uid://ce88082a0moc1" path="res://Badge Work/Pivotal Points in American Hitsory/Pivotal Points Sound/AMB/AMB_War.ogg" id="5_8g2by"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_my8hp"]
 content_margin_left = 4.0
@@ -127,6 +128,10 @@ texture_progress = SubResource("GradientTexture2D_sfq51")
 script = ExtResource("4_bnd23")
 timer = NodePath("../../Timer")
 metadata/_edit_use_anchors_ = true
+
+[node name="AmbWar" type="AudioStreamPlayer" parent="." unique_id=1654773580]
+stream = ExtResource("5_8g2by")
+autoplay = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CorrectButton" to="." method="_on_correct_button_pressed"]
