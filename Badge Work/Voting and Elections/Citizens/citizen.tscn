@@ -49,6 +49,82 @@ tracks/1/keys = {
 "update": 0,
 "values": [0.0]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PicketPivot:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-1.4920511]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PicketPivot:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.345, 0.345)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("PicketPivot/Picket:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_drepq"]
+resource_name = "picket_intro"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PicketPivot:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6, 0.76666665),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-1.4920511, 0.08203047484373328, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PicketPivot:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.345, 0.345), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PicketPivot/Picket:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.6333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.4119713648634122, 0.0]
+}
 
 [sub_resource type="Animation" id="Animation_pj4dn"]
 resource_name = "spin_gun1"
@@ -119,6 +195,7 @@ tracks/0/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_6by8u"]
 _data = {
 &"RESET": SubResource("Animation_0sx5c"),
+&"picket_intro": SubResource("Animation_drepq"),
 &"spin_gun1": SubResource("Animation_pj4dn"),
 &"spin_gun2": SubResource("Animation_6by8u"),
 &"spin_gun_intro1": SubResource("Animation_6kjku"),
@@ -127,6 +204,23 @@ _data = {
 
 [node name="Citizen" type="Node2D" unique_id=1087789938]
 script = ExtResource("1_7isy0")
+
+[node name="PicketPivot" type="Node2D" parent="." unique_id=711913582]
+rotation = -1.4920511
+scale = Vector2(0.345, 0.345)
+
+[node name="Picket" type="Sprite2D" parent="PicketPivot" unique_id=1994070176]
+position = Vector2(-68, -21)
+texture = ExtResource("19_nwphp")
+
+[node name="Sign1" type="Sprite2D" parent="PicketPivot/Picket" unique_id=957998266]
+position = Vector2(-4, -17)
+texture = ExtResource("20_6by8u")
+
+[node name="Sign2" type="Sprite2D" parent="PicketPivot/Picket" unique_id=229932824]
+visible = false
+position = Vector2(-2, -18)
+texture = ExtResource("21_drepq")
 
 [node name="Body" type="Sprite2D" parent="." unique_id=1473094502]
 texture = ExtResource("1_dr2ux")
@@ -219,6 +313,9 @@ texture = ExtResource("11_3n17b")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=949530863]
 libraries/ = SubResource("AnimationLibrary_6by8u")
 
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=1489204102]
+libraries/ = SubResource("AnimationLibrary_6by8u")
+
 [node name="GunPivot" type="Node2D" parent="." unique_id=759923894]
 
 [node name="Gun" type="Sprite2D" parent="GunPivot" unique_id=1228095444]
@@ -227,19 +324,3 @@ position = Vector2(43.999996, 0)
 scale = Vector2(1.3064514, 1.3064514)
 texture = ExtResource("18_0sx5c")
 offset = Vector2(8.339508, -2.1049383)
-
-[node name="PicketPivot" type="Node2D" parent="." unique_id=711913582]
-
-[node name="Picket" type="Sprite2D" parent="PicketPivot" unique_id=1994070176]
-visible = false
-position = Vector2(-68, -21)
-texture = ExtResource("19_nwphp")
-
-[node name="Sign1" type="Sprite2D" parent="PicketPivot/Picket" unique_id=957998266]
-position = Vector2(-4, -17)
-texture = ExtResource("20_6by8u")
-
-[node name="Sign2" type="Sprite2D" parent="PicketPivot/Picket" unique_id=229932824]
-visible = false
-position = Vector2(-2, -18)
-texture = ExtResource("21_drepq")

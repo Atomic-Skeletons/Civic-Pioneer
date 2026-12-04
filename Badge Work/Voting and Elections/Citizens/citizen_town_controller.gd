@@ -5,6 +5,7 @@ extends CharacterBody2D
 @onready var nav_agent: NavigationAgent2D = $NavigationAgent2D
 @export var move_speed: float = 50
 @onready var animation_player: AnimationPlayer = $"Wobble Pivot Point/AnimationPlayer"
+@onready var town_var: TownVariables = %"Town Variables"
 var pathfinding = false
 var leaving = false
 
@@ -19,30 +20,42 @@ var income_class = 0:
 		income_class = value
 		citizen.income_outfit(value)
 		citizen.income_hat(value)
-		citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness + temp_happiness, 1, 5))
 
 # Main happiness value. 1 to 5.
 var base_happiness = 3:
 	set(value):
 		base_happiness = value
-		print("New base happiness: " + str(value))
-		print("New happiness: " + str(clamp(base_happiness + income_class + rand_happiness, 1, 5)))
-		citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
+		#print("New base happiness: " + str(value))
+		#print("New happiness: " + str(clamp(base_happiness + income_class + rand_happiness, 1, 5)))
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness + temp_happiness, 1, 5))
+		#if (base_happiness + income_class + rand_happiness) < 1 || (clamp(base_happiness + income_class + rand_happiness, 1, 5) == 1 && town_var.happiness < 0):
+			#citizen.picket(1)
+		#else:
+			#citizen.picket(2)
 
 # Creates minor variation in mood across citizens. 1/3 citizens will be 1 mood level up or down.
 @onready var rand_happiness = randi_range(-3,3)/3:
 	set(value):
 		rand_happiness = value
-		citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
-
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness + temp_happiness, 1, 5))
+		#if (base_happiness + income_class + rand_happiness) < 1 || (clamp(base_happiness + income_class + rand_happiness, 1, 5) == 1 && town_var.happiness < 0):
+			#citizen.picket(1)
+		#else:
+			#citizen.picket(2)
 # Called when the node enters the scene tree for the first time.
+var temp_happiness = 0:
+	set(value):
+		temp_happiness = value
+		citizen.update_face(clamp(base_happiness + income_class + rand_happiness + temp_happiness, 1, 5))
+
 func _ready() -> void:
 	#citizen.randomize_outfit()
 	#citizen.randomize_hat()
 	income_class = randi_range(-5,5)/5
 	citizen.income_outfit(income_class)
 	citizen.income_hat(income_class)
-	citizen.update_face(clamp(base_happiness + income_class + rand_happiness, 1, 5))
+	citizen.update_face(clamp(base_happiness + income_class + rand_happiness + temp_happiness, 1, 5))
 	
 	# Randomize movement speeds
 	var random_scale = randf_range(0.9, 1.1)

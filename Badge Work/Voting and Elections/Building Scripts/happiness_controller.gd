@@ -9,9 +9,9 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D):
 	if body is CitizenController:
 		var citizen: CitizenController = body
-		citizen.rand_happiness += happiness_impact
+		citizen.temp_happiness += happiness_impact
 
 func _on_body_exited(body: Node2D):
 	if body is CitizenController:
 		var citizen: CitizenController = body
-		citizen.rand_happiness -= happiness_impact
+		citizen.temp_happiness -= happiness_impact

@@ -18,5 +18,7 @@ func _input(event: InputEvent) -> void:
 		if event.keycode == KEY_B:
 			building_controller.spawn_building(HOUSE)
 		if event.keycode == KEY_MINUS:
-			town_variables.add_happiness(-10)
+			town_variables.add_happiness(-3)
+		if event.keycode == KEY_PLUS:
+			town_variables.add_happiness(1)
 		

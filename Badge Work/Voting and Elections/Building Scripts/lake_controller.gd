@@ -29,15 +29,15 @@ func _on_happiness_controller_body_entered(body: Node2D) -> void:
 	if body is CitizenController:
 		var citizen: CitizenController = body
 		if not town_checks.dirty_lake:
-			citizen.rand_happiness += 1
+			citizen.temp_happiness += 1
 		else:
-			citizen.rand_happiness -= 1
+			citizen.temp_happiness -= 1
 
 
 func _on_happiness_controller_body_exited(body: Node2D) -> void:
 	if body is CitizenController:
 		var citizen: CitizenController = body
 		if not town_checks.dirty_lake:
-			citizen.rand_happiness -= 1
+			citizen.temp_happiness -= 1
 		else:
-			citizen.rand_happiness += 1
+			citizen.temp_happiness += 1

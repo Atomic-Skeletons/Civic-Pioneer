@@ -50,3 +50,8 @@ func _on_happiness_changed(amount):
 		#Converts -20 to 20 town happiness to 1 to 5 citizen base happiness
 		citizen.base_happiness = ((town_variables.happiness + town_variables.max_happiness)/8.)+1
 		
+		citizen.base_happiness = ((town_variables.happiness + town_variables.max_happiness)/8)+1
+		if (citizen.base_happiness + citizen.income_class + citizen.rand_happiness) < 1 || (clamp(citizen.base_happiness + citizen.income_class + citizen.rand_happiness, 1, 5) == 1 && town_variables.happiness < -15):
+			citizen.citizen.picket(1)
+		else:
+			citizen.citizen.picket(2)

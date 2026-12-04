@@ -29,8 +29,10 @@ var color_palette = {
 }
 
 @onready var anim_player = $AnimationPlayer
+@onready var anim_player2 = $AnimationPlayer2
 
 var special = false
+var picketing = false
 
 const NO_OUTFIT = 4
 const NO_HAT = 4
@@ -118,6 +120,18 @@ func spin_gun(manual):
 		anim_player.queue("spin_gun2")
 	elif manual == 0:
 		anim_player.stop()
+
+func picket(manual):
+	if manual == 1 && picketing == false:
+		var sprite_arr = $PicketPivot/Picket.get_children()
+		for sprite in sprite_arr:
+			sprite.hide()
+		sprite_arr[randi_range(0,1)].show()
+		picketing = true
+		anim_player2.play("picket_intro")
+	elif manual == 2 && picketing == true:
+		anim_player2.play_backwards("picket_intro")
+		picketing = false
 
 func special_face(manual):
 	var face_arr = $Body/Faces.get_children()

@@ -19,9 +19,9 @@ func oil_up():
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body is CitizenController:
 		var citizen: CitizenController = body
-		citizen.rand_happiness -= 2
+		citizen.temp_happiness -= 2
 
 func _on_area_2d_body_exited(body: Node2D) -> void:
 	if body is CitizenController:
 		var citizen: CitizenController = body
-		citizen.rand_happiness += 2
+		citizen.temp_happiness += 2
