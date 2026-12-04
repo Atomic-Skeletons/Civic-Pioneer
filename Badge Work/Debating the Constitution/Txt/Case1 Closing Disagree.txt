@@ -1,4 +1,6 @@
 <Name>Uncle Sam
 I'm glad you see it my way. I don't take pride in this, but we have laws for a reason.
+<Name>Cartographer
+I see. Maybe it's time to put the obscene maps aside.
 <Name>Judge
 Well judged (pardon the pun), the court is glad to have your insight.

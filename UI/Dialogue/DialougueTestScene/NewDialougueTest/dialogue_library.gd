@@ -74,9 +74,18 @@ func dialogue():
 				"Judge":
 					chatbox.set_color(Color("DARK_GRAY"))
 				"Uncle Sam":
-					chatbox.set_color(Color("Red"))
-				"Cargorapher:":
-					chatbox.set_color(Color("Blue"))
+					chatbox.set_color(Color("RED"))
+				"Cartographer":
+					chatbox.set_color(Color("YELLOW"))
+				"Gadget":
+					chatbox.set_color(Color.LIGHT_BLUE)
+				"Gunner":
+					chatbox.set_color(Color.LIGHT_GREEN)
+				"Baba":
+					chatbox.set_color(Color.LAVENDER)
+				"Nuncle Sam":
+					chatbox.set_color(Color.BLUE)
+					
 			text_queue.pop_front()
 		#NORMAL DIALOUGUE
 		chatbox.add_text(text_queue[0]);text_queue.pop_front();print(str(text_queue))

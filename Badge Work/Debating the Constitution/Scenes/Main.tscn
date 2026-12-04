@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bsfh8tjpujdno" path="res://Badge Work/Debating the Constitution/Images/Misc/Scroll.png" id="10_f5jx1"]
 [ext_resource type="Texture2D" uid="uid://cr365rugldyn0" path="res://Badge Work/Debating the Constitution/Images/Misc/Red Button.png" id="11_vf2sw"]
 [ext_resource type="BitMap" uid="uid://b72pvyrwrpfhw" path="res://Badge Work/Debating the Constitution/Images/Misc/Button Mask.png" id="12_qf5jj"]
+[ext_resource type="AudioStream" uid="uid://dscihh0gmmkty" path="res://Badge Work/Debating the Constitution/Audio/MUS_Mistake the Getaway.mp3" id="13_f5jx1"]
 [ext_resource type="Texture2D" uid="uid://cfckwpdi05lds" path="res://Badge Work/Debating the Constitution/Images/Misc/Green Button.png" id="13_fctdu"]
 
 [node name="Main" type="Node2D" unique_id=1008675359]
@@ -207,6 +208,13 @@ In this case. The Ohio Supreme Court ruled that the search was constitutional an
 The matter was raised to the US Supreme Court who ruled that the search was unconstitutional according to the 4th amendment."
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="SFX Audio Node" type="AudioStreamPlayer2D" parent="." unique_id=405773248]
+bus = &"SFX"
+
+[node name="MUS Audio Node" type="AudioStreamPlayer2D" parent="." unique_id=742028411]
+stream = ExtResource("13_f5jx1")
+volume_db = -8.0
 
 [connection signal="pressed" from="Decision Page/Red Button" to="." method="_on_red_button_pressed"]
 [connection signal="pressed" from="Decision Page/Green Button" to="." method="_on_green_button_pressed"]
