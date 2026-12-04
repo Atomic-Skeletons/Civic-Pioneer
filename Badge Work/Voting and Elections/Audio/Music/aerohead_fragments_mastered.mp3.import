@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c0jtg5wxwk1k5"
+path="res://.godot/imported/aerohead_fragments_mastered.mp3-cf0b20ffc7a5996f1d8102ab3e55b737.mp3str"
+
+[deps]
+
+source_file="res://Badge Work/Voting and Elections/Audio/Music/aerohead_fragments_mastered.mp3"
+dest_files=["res://.godot/imported/aerohead_fragments_mastered.mp3-cf0b20ffc7a5996f1d8102ab3e55b737.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

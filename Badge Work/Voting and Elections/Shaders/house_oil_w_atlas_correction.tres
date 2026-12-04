@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bdqbmoowlnh7"]
+
+[ext_resource type="Shader" uid="uid://cvcx65b8djpj6" path="res://Badge Work/Voting and Elections/Shaders/oil_cover.gdshader" id="1_mm51g"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_35bgv"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_35bgv"]
+noise = SubResource("FastNoiseLite_35bgv")
+seamless = true
+
+[resource]
+shader = ExtResource("1_mm51g")
+shader_parameter/coverage = 0.42800002033
+shader_parameter/oil_tint = Color(0.08, 0.08, 0.1, 1)
+shader_parameter/iridescence_strength = 0.35
+shader_parameter/gloss_strength = 0.85
+shader_parameter/gloss_threshold = 1.0
+shader_parameter/noise_tex = SubResource("NoiseTexture2D_35bgv")
+shader_parameter/drip_speed = 0.135
+shader_parameter/region_uv_rect = Vector4(0, 0.28, 1, 0.28)

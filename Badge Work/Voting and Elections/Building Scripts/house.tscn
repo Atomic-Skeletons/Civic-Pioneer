@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://crqm50076swh5"]
+
+[ext_resource type="Script" uid="uid://dy3mbo33nw5wn" path="res://Badge Work/Voting and Elections/Town/house_controller.gd" id="1_xi31d"]
+[ext_resource type="Texture2D" uid="uid://dttu4gn2ma2n1" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/chimney_house_1.png" id="2_52d37"]
+[ext_resource type="Texture2D" uid="uid://bhqhuqsuyn74y" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/chimney_house_2.png" id="3_8bbhm"]
+[ext_resource type="Texture2D" uid="uid://c72sfntow8f6m" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/chimney_house_3.png" id="4_fvdiw"]
+[ext_resource type="Texture2D" uid="uid://2nhbvt6hi7du" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/small_house_1png.png" id="5_cooka"]
+[ext_resource type="Texture2D" uid="uid://trvef8hgpafp" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/small_house_2png.png" id="6_vmnbe"]
+[ext_resource type="Texture2D" uid="uid://c2ygppkwsr54c" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/small_house_3png.png" id="7_hv6h0"]
+[ext_resource type="Texture2D" uid="uid://djvje3o52fmgk" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/mansion_1.png" id="8_rh0t3"]
+[ext_resource type="Texture2D" uid="uid://dyxym3pocs3o5" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/mansion_2.png" id="9_bdmev"]
+[ext_resource type="Texture2D" uid="uid://clmgitxk1ypof" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/mansion_3.png" id="10_63ql7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_52d37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8bbhm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fvdiw")
+}],
+"loop": 1,
+"name": &"random chimney house",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_cooka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vmnbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_hv6h0")
+}],
+"loop": 1,
+"name": &"random house",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_rh0t3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bdmev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_63ql7")
+}],
+"loop": 1,
+"name": &"random mansion",
+"speed": 5.0
+}]
+
+[node name="House" type="Node2D" unique_id=923107217 groups=["Building", "House"]]
+script = ExtResource("1_xi31d")
+
+[node name="House Sprites" type="AnimatedSprite2D" parent="." unique_id=1473108817]
+position = Vector2(14.999999, 14.999999)
+scale = Vector2(0.344, 0.344)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"random chimney house"
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="." unique_id=648482677]
+position = Vector2(15, 15)
+vertices = PackedVector2Array(-73, -27, 42, -26, 44, 14, -73, 15)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1082698226]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=199312478]
+polygon = PackedVector2Array(-62, -68, 79, -69, 81, 52, -66, 54)
+disabled = true
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b4qvl2roi5wnd"]
+
+[ext_resource type="Script" uid="uid://cnksome72nfua" path="res://Badge Work/Voting and Elections/Building Scripts/tree_controller.gd" id="1_unpim"]
+[ext_resource type="Texture2D" uid="uid://re8s6bt4oxhh" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_1.png" id="2_nlcx1"]
+[ext_resource type="Texture2D" uid="uid://d1bj4u3vw8r" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_2.png" id="3_d36if"]
+[ext_resource type="Texture2D" uid="uid://do3m8weox6565" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_3.png" id="4_5cmd4"]
+[ext_resource type="Texture2D" uid="uid://muak22vodqcw" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_4.png" id="5_5dd00"]
+[ext_resource type="Texture2D" uid="uid://bwlbf68wjubk2" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_5.png" id="6_vlxsw"]
+[ext_resource type="Texture2D" uid="uid://bba183ws41vrc" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_6.png" id="7_s7ag1"]
+[ext_resource type="Texture2D" uid="uid://coyd22ocrp2jk" path="res://Badge Work/Voting and Elections/Town/Art/Trees/tree_7.png" id="8_j1pgy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_nlcx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_d36if")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5cmd4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_5dd00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vlxsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_s7ag1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_j1pgy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Tree" type="Node2D" unique_id=140938577 groups=["Building"]]
+y_sort_enabled = true
+script = ExtResource("1_unpim")
+
+[node name="Tree Sprite" type="AnimatedSprite2D" parent="." unique_id=399344268]
+position = Vector2(5, -8)
+scale = Vector2(0.189, 0.189)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+frame = 1
+frame_progress = 0.4041035
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="." unique_id=86135061]
+position = Vector2(5, -8)
+vertices = PackedVector2Array(-44, -6, 28, -4, 30, 37, -48, 37)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
