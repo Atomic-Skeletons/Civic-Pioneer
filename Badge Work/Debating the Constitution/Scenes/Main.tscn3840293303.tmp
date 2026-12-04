@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://big0cv1gtnwqk"]
+
+[ext_resource type="Script" uid="uid://dxaw6ulmr270d" path="res://Badge Work/Debating the Constitution/Scripts/main.gd" id="1_8noln"]
+[ext_resource type="Texture2D" uid="uid://cd4un1y8ir0e7" path="res://Badge Work/Debating the Constitution/Images/Courtroom.png" id="2_2il6d"]
+[ext_resource type="Texture2D" uid="uid://w0yne0nofal1" path="res://Badge Work/Debating the Constitution/Images/People/Judge.png" id="3_308x4"]
+[ext_resource type="PackedScene" uid="uid://cgqd3htdpkcal" path="res://UI/Dialogue/DialougueTestScene/NewDialougueTest/dialogue_library.tscn" id="4_2il6d"]
+
+[node name="Main" type="Node2D" unique_id=1008675359]
+script = ExtResource("1_8noln")
+
+[node name="Sprites" type="Node2D" parent="." unique_id=1780192541]
+scale = Vector2(1.1, 1.1)
+
+[node name="Background" type="Sprite2D" parent="Sprites" unique_id=436090697]
+position = Vector2(583.55554, 328)
+scale = Vector2(0.6037037, 0.6037037)
+texture = ExtResource("2_2il6d")
+
+[node name="Judge" type="Sprite2D" parent="Sprites" unique_id=1625205884]
+position = Vector2(602, 231)
+scale = Vector2(0.3502994, 0.3502994)
+texture = ExtResource("3_308x4")
+
+[node name="DialogueLibrary" parent="." unique_id=1530884662 instance=ExtResource("4_2il6d")]

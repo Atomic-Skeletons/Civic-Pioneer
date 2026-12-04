@@ -1,0 +1,7 @@
+<Name> Judge
+Order! Order in the court!
+Oh, good. You're awake. I was beginning to think I'd have to do this myself.
+Welcome, future judge! Today, you'll be presiding several cases in the US Supreme Court. Your job is simple: listen to the arguments, examine the evidence, and decide how the court should rule. 
+Sounds easy, right? Well, let's see how you do when people start yelling.
+As a reminder, there is no correct answer here, it is up to you to decide given the evidence what you think is right. Don’t let Uncle Sam’s big ol' hat get to you. We trust that you’ll make a balanced decision.
+Court is now in session. Let's get started!

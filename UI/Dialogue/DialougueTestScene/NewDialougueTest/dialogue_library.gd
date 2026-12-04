@@ -1,0 +1,87 @@
+class_name DialogueLibrary
+extends Node
+
+
+#dialougue texts
+
+
+var test_file = "res://Txt/NewTestDialougue.txt"
+var next_scene = null
+var test_array = null
+var finished = false
+
+
+var chatbox
+var text_queue: Array[String]
+var character_name: String
+@export var test = false
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	
+	chatbox = get_node("DialogueUi")
+	if test_array == null:
+		test_array = get_text_array(test_file)
+	text_queue =  Array(Array(test_array), TYPE_STRING, "", null )
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("Enter"):
+		chatbox.set_to_ready()
+		dialogue()
+		if Global.TextboxOpen:
+			if text_queue.is_empty():
+				get_node("DialogueUi").hide_textbox()
+				print("empty")
+
+func move_next_scene(scene):
+	get_tree().change_scene_to_file(scene)
+				
+func set_dialogue(speaker):
+	finished = false
+	test_file = speaker
+	test_array = get_text_array(test_file)
+	text_queue =  Array(Array(test_array), TYPE_STRING, "", null )
+	
+func add_to_queue(text):
+	text_queue.append(text)
+
+func get_text_array(res):
+	var text_res = res
+	var file = FileAccess.open(text_res,FileAccess.READ)
+	var text = file.get_as_text()
+	#seperates lines of dialougue
+	var all_text_array = text.split("\n")
+	#var text_array: Array[String]
+	#for i in range(len(all_text_array)):
+		##NEW ID
+		#if all_text_array[i].contains("<Name>"):
+			#var temp_array = all_text_array[i].split(">")
+			#character_name = temp_array[1]
+			#chatbox.name_character(character_name)
+		#else: text_array.append(all_text_array[i])
+	#print(str(text_array))
+	return all_text_array
+
+func dialogue():
+	#if !Global.TextboxOpen:chatbox.set_to_ready()
+	if !text_queue.is_empty(): 
+		#NAME TAG CHECK
+		if text_queue[0].contains("<Name>"):
+			var temp_array = text_queue[0].split(">")
+			character_name = temp_array[1]
+			chatbox.name_character(character_name)
+			match character_name:
+				"Jeremy": chatbox.set_color(Color("Red"))
+				"Judge":
+					chatbox.set_color(Color("DARK_GRAY"))
+				"Uncle Sam":
+					chatbox.set_color(Color("Red"))
+				"Cargorapher:":
+					chatbox.set_color(Color("Blue"))
+			text_queue.pop_front()
+		#NORMAL DIALOUGUE
+		chatbox.add_text(text_queue[0]);text_queue.pop_front();print(str(text_queue))
+		return true
+	else:
+		finished = true
+		return false # use if !dialougue in the code to see you need to get a new file 
+	

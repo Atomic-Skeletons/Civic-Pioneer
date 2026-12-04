@@ -1,0 +1,10 @@
+<Name>Judge
+Still alive there? We got a few more for you.
+<Name>Baba
+Oh dearie me! My old bones are too weary for this courtroom. I've been accused of a crime, but I can't afford a lawyer.
+<Name>Baba
+I asked for one, but they said I was on my own! Whatever happened to the good heart of the American people?
+<Name>Uncle Sam
+Now, now, ma'am. Justice ain't free here. The government can't just hand out free lawyers to everyone!
+<Name>Judge
+Sounds like we can't afford to make a bad decision here.

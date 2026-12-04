@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://coi86rasiw6k0"]
+
+[ext_resource type="Texture2D" uid="uid://c8r4kovf74qks" path="res://Badge Work/Debating the Constitution/Images/People/Final Art/Courtroom.png" id="1_3m0pc"]
+[ext_resource type="Script" uid="uid://boxehdrie6ap2" path="res://Badge Work/Debating the Constitution/Scripts/endScene.gd" id="1_wbcku"]
+[ext_resource type="Texture2D" uid="uid://bsfh8tjpujdno" path="res://Badge Work/Debating the Constitution/Images/Misc/Scroll.png" id="2_oemj8"]
+
+[node name="EndScene" type="Node2D" unique_id=1594873846]
+script = ExtResource("1_wbcku")
+
+[node name="Sprites" type="Node2D" parent="." unique_id=1116343054]
+
+[node name="Courtroom" type="Sprite2D" parent="Sprites" unique_id=416513763]
+position = Vector2(638.3333, 357.5)
+scale = Vector2(0.6638889, 0.6638889)
+texture = ExtResource("1_3m0pc")
+
+[node name="Scroll" type="Sprite2D" parent="Sprites" unique_id=680835041]
+position = Vector2(643, 714)
+scale = Vector2(3.274225, 3.2742248)
+texture = ExtResource("2_oemj8")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Sprites/Scroll" unique_id=1451662901]
+offset_left = -113.61467
+offset_top = -184.47115
+offset_right = 121.25006
+offset_bottom = -3.970398
