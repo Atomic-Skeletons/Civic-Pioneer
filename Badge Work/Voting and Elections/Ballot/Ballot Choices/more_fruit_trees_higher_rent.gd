@@ -7,6 +7,7 @@ func _ready() -> void:
 	
 	event_queue = [
 		town_events.colorful_trees, 
+		town_events.expensive_food,
 		func():
 			town_variables.add_people(-3)
 			]

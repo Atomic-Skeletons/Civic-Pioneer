@@ -30,6 +30,8 @@ var color_palette = {
 
 @onready var anim_player = $AnimationPlayer
 
+var special = false
+
 const NO_OUTFIT = 4
 const NO_HAT = 4
 
@@ -99,9 +101,10 @@ func update_face(manual):
 			#if name == manual.capitalize():
 				#sprite.visible = true
 	#elif manual is int:
-	for sprite in face_arr:
-		sprite.visible = false
-	face_arr[manual-1].visible = true
+	if !special:
+		for sprite in face_arr:
+			sprite.visible = false
+		face_arr[manual-1].visible = true
 
 func update_gun(manual):
 	$GunPivot/Gun.visible = manual
@@ -115,3 +118,10 @@ func spin_gun(manual):
 		anim_player.queue("spin_gun2")
 	elif manual == 0:
 		anim_player.stop()
+
+func special_face(manual):
+	var face_arr = $Body/Faces.get_children()
+	for sprite in face_arr:
+		sprite.visible = false
+	special = true
+	face_arr[manual-1].visible = true

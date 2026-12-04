@@ -6,7 +6,8 @@ func _ready() -> void:
 	choice_text = ""
 	
 	event_queue = [
-		#town_events.clean_trees, 
+		town_events.start_war, 
+		town_events.free_hospital,
 		func():
 			town_variables.add_people(-4)
 			,

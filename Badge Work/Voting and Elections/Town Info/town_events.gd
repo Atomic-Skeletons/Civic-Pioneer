@@ -12,6 +12,12 @@ func worse_hospital():
 	%"Normal Hospital".show()
 	%"Fancy Hospital".hide()
 
+func free_hospital():
+	if %"Hospital".get_node("Free").visible == false:
+		%"Hospital".get_node("Free").show()
+	else:
+		%"Hospital".get_node("Free2").show()
+
 func minus_hospital(amount: int):
 	pass
 #endregion
@@ -92,10 +98,16 @@ func add_center_buildings(amount: int):
 	pass
 
 func more_ads():
-	pass
+	if %"Ad".visible:
+		%"Ad2".show()
+	else:
+		%"Ad".show()
 	
 func less_ads():
-	pass
+	if %"Ad2".visible:
+		%"Ad2".hide()
+	else:
+		%"Ad".hide()
 
 var gun_freq = 0
 
@@ -131,13 +143,17 @@ func more_jobs():
 	
 func less_jobs():
 	pass
+	
+func start_war():
+	%"AdWar".show()
+
+func free_food():
+	%"Grocery Store".get_node("Free").show()
+
+func expensive_food():
+	if %"Grocery Store".get_node("Free").visible:
+		%"Grocery Store".get_node("Free").hide()
 #endregion
 
-#func start_war():
-	#pass
-#
 #func minus_taxes():
-	#pass
-#
-#func medic_free():
 	#pass

@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bqrv4c6wq0r3w" path="res://Badge Work/Voting and Elections/Citizens/Textures/Frown.png" id="5_6kjku"]
 [ext_resource type="Texture2D" uid="uid://kshjaol4xiwp" path="res://Badge Work/Voting and Elections/Citizens/Textures/Rage.png" id="6_nwphp"]
 [ext_resource type="Texture2D" uid="uid://ogcs4hligf60" path="res://Badge Work/Voting and Elections/Citizens/Textures/Baseballhat.png" id="7_6by8u"]
+[ext_resource type="Texture2D" uid="uid://c2dm7vf2r3wxy" path="res://Badge Work/Voting and Elections/Citizens/Textures/Fear.png" id="8_6by8u"]
 [ext_resource type="Texture2D" uid="uid://b04c3ihp8sqa3" path="res://Badge Work/Voting and Elections/Citizens/Textures/Bowlerhat.png" id="8_drepq"]
 [ext_resource type="Texture2D" uid="uid://dot5iag0tl1u3" path="res://Badge Work/Voting and Elections/Citizens/Textures/Flowerhat.png" id="9_st3hx"]
 [ext_resource type="Texture2D" uid="uid://butf46hreou54" path="res://Badge Work/Voting and Elections/Citizens/Textures/Spinnyhat.png" id="10_1c2cd"]
@@ -18,6 +19,10 @@
 [ext_resource type="Texture2D" uid="uid://dkuq0emxus167" path="res://Badge Work/Voting and Elections/Citizens/Textures/Bowtie.png" id="15_u5t1h"]
 [ext_resource type="Texture2D" uid="uid://b2bkx87cin4oa" path="res://Badge Work/Voting and Elections/Citizens/Textures/Undies.png" id="16_ehlpi"]
 [ext_resource type="Texture2D" uid="uid://rsqwpewxc0uq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Blicky.png" id="18_0sx5c"]
+[ext_resource type="Texture2D" uid="uid://cdkspi8owrn8a" path="res://Badge Work/Voting and Elections/Citizens/Textures/Picket1.png" id="19_nwphp"]
+[ext_resource type="Texture2D" uid="uid://dd05s25wj60sb" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign1.png" id="20_6by8u"]
+[ext_resource type="Texture2D" uid="uid://cqlg710i3jdiq" path="res://Badge Work/Voting and Elections/Citizens/Textures/Sign2.png" id="21_drepq"]
+[ext_resource type="Script" uid="uid://d0ashb4ect8pa" path="res://Badge Work/Voting and Elections/Building Scripts/happiness_controller.gd" id="23_drepq"]
 
 [sub_resource type="Animation" id="Animation_0sx5c"]
 length = 0.001
@@ -121,6 +126,9 @@ _data = {
 &"spin_gun_intro2": SubResource("Animation_nwphp")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_bhunq"]
+radius = 250.0
+
 [node name="Citizen" type="Node2D" unique_id=1087789938]
 script = ExtResource("1_7isy0")
 
@@ -152,6 +160,11 @@ texture = ExtResource("3_0sx5c")
 visible = false
 position = Vector2(-3, -21)
 texture = ExtResource("2_7isy0")
+
+[node name="Fear" type="Sprite2D" parent="Body/Faces" unique_id=1965393573]
+visible = false
+position = Vector2(-3, -31)
+texture = ExtResource("8_6by8u")
 
 [node name="Outfits" type="Node2D" parent="Body" unique_id=1680432562]
 
@@ -218,3 +231,27 @@ position = Vector2(43.999996, 0)
 scale = Vector2(1.3064514, 1.3064514)
 texture = ExtResource("18_0sx5c")
 offset = Vector2(8.339508, -2.1049383)
+
+[node name="PicketPivot" type="Node2D" parent="." unique_id=711913582]
+
+[node name="Picket" type="Sprite2D" parent="PicketPivot" unique_id=1994070176]
+visible = false
+position = Vector2(-68, -21)
+texture = ExtResource("19_nwphp")
+
+[node name="Sign1" type="Sprite2D" parent="PicketPivot/Picket" unique_id=957998266]
+position = Vector2(-4, -17)
+texture = ExtResource("20_6by8u")
+
+[node name="Sign2" type="Sprite2D" parent="PicketPivot/Picket" unique_id=229932824]
+visible = false
+position = Vector2(-2, -18)
+texture = ExtResource("21_drepq")
+
+[node name="Happiness Controller" type="Area2D" parent="." unique_id=365212313]
+monitoring = false
+script = ExtResource("23_drepq")
+happiness_impact = -1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Happiness Controller" unique_id=1911488177]
+shape = SubResource("CircleShape2D_bhunq")
