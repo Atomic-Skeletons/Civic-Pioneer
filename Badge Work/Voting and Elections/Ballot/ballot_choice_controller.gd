@@ -81,9 +81,10 @@ func return_unselected_ballots():
 		ballot.reparent(all_ballot_buttons)
 		current_ballot_choices.remove_at(current_ballot_choices.find(ballot))
 
+
 func get_unselected_ballots() -> Array[BallotChoice]:
-	if selected_ballot_choice:
-		return current_ballot_choices
+	#if selected_ballot_choice:
+		#return current_ballot_choices
 	var unselected_ballot_choices : Array[BallotChoice] = []
 	for ballot in current_ballot_choices:
 		if ballot != selected_ballot_choice:

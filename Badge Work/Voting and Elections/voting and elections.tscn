@@ -23,8 +23,8 @@
 [ext_resource type="Texture2D" uid="uid://df3po0gm10spl" path="res://Badge Work/Voting and Elections/Town/Art/City_Map_E.png" id="9_mc3wj"]
 [ext_resource type="Script" uid="uid://cuxd7xh2g3jj7" path="res://Badge Work/Voting and Elections/Town/new_person_spawn_point.gd" id="9_syrl7"]
 [ext_resource type="Script" uid="uid://divxobgy2kf4h" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/college_free_companies_turn_down.gd" id="10_2vl3h"]
-[ext_resource type="AudioStream" uid="uid://8v0lovbq4gn7" path="res://Badge Work/Voting and Elections/Audio/SFX/SFX_Building.wav" id="10_qyv3g"]
 [ext_resource type="PackedScene" uid="uid://crqm50076swh5" path="res://Badge Work/Voting and Elections/Building Scripts/house.tscn" id="12_plu0b"]
+[ext_resource type="AudioStream" uid="uid://cccwwpevwq82c" path="res://Badge Work/Voting and Elections/Audio/SFX/SFX_Building_TWO.wav" id="13_3qagp"]
 [ext_resource type="Script" uid="uid://bh8letn838n0m" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/minus_taxes_start_war.gd" id="16_syrl7"]
 [ext_resource type="Texture2D" uid="uid://cqri2nfqtb0mg" path="res://Badge Work/Voting and Elections/Town/Art/New Buildings/Grocery Store.png" id="17_6l022"]
 [ext_resource type="Script" uid="uid://b7pskqgyyatqc" path="res://Badge Work/Voting and Elections/Ballot/Ballot Choices/medic_free_more_ads.gd" id="17_lf6tb"]
@@ -74,7 +74,7 @@
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_qyv3g"]
 random_pitch = 1.0293022
 streams_count = 1
-stream_0/stream = ExtResource("10_qyv3g")
+stream_0/stream = ExtResource("13_3qagp")
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_kfv5s"]
 vertices = PackedVector2Array(160.96094, 622, 950, 459, 967, 457, 1068, 457, 1224.1484, 622, 860, 267, 1226, 314.1172, 1044, 320, 470, 295, 695, 269, 1006, 322, 159.42188, 234.45313, 181, 251, 289, 144, 287.70313, 136.24219, 1226, 137.97656, 858, 193, 695, 191, 1227.0938, 434.89063, 1068, 424, 833, 460, 295, 196, 383, 294, 948, 419, 968, 423, 222, 255, 380, 365, 833, 418, 469, 365, 1004, 344, 255, 234, 1043, 344, 1269.1328, 336.1797, 1270.8516, 412.0078)
@@ -275,6 +275,7 @@ script = ExtResource("7_ne1hv")
 
 [node name="SfxBuilding" type="AudioStreamPlayer" parent="Citiy Map Mask/City Map/Building Positions/Audio" unique_id=96935970]
 stream = SubResource("AudioStreamRandomizer_qyv3g")
+pitch_scale = 1.6
 
 [node name="Marker2D" type="Marker2D" parent="Citiy Map Mask/City Map/Building Positions" unique_id=1626229110]
 position = Vector2(-649.4964, -96.29571)
@@ -602,7 +603,6 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Ballot Controller" type="Control" parent="CanvasLayer" unique_id=897316481]
-visible = false
 texture_filter = 1
 layout_mode = 3
 anchors_preset = 15

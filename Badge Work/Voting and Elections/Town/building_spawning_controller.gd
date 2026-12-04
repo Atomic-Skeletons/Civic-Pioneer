@@ -29,7 +29,7 @@ func spawn_building(building_scene: PackedScene):
 	var tween := Utilities.reset_tween(create_tween(), self)
 	tween.tween_property(building, "global_scale", building.global_scale, duration).from(Vector2.ZERO)
 	
-	audio_fade_in_out(sfx_building, .1, 1, .1, 1.15)
+	audio_fade_in_out(sfx_building, .1, 1, .1, .48)
 
 func audio_fade_in_out(audio: AudioStreamPlayer, fade_in: float, wait: float, fade_out: float, start_pos: float = 0):
 	var tween := create_tween()

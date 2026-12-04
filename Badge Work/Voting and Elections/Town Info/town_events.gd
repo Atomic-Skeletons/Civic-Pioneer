@@ -112,6 +112,7 @@ func less_ads():
 var gun_freq = 0
 
 func more_guns():
+	town_checks.has_guns = true
 	gun_freq += 1
 	var i = 0
 	for citizen in get_tree().get_nodes_in_group("Citizen"):
@@ -122,6 +123,7 @@ func more_guns():
 			i += 1
 		
 func less_guns():
+	town_checks.has_guns = false
 	for citizen in get_tree().get_nodes_in_group("Citizen"):
 		citizen.blicky_status = 0
 	

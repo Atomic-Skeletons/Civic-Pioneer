@@ -8,6 +8,10 @@ func _ready() -> void:
 	event_queue = [
 		town_events.bigger_prison,
 		town_events.less_guns,
-		func():
-			town_variables.add_people(2)
-			]
+		town_variables.add_people(2)
+		]
+
+func _can_show_up() -> bool:
+	if town_checks.has_guns:
+		return true
+	return false

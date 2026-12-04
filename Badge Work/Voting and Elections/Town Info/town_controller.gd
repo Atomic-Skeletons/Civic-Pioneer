@@ -13,6 +13,7 @@ var event_delay_seconds := 2
 @onready var ballot_controller: BallotController = $"CanvasLayer/Ballot Controller"
 
 var ballot_count = 0
+@export var end_at_ballot = 10
 
 func _ready() -> void:
 	town_variables.happiness_added.connect(_on_happiness_changed)
@@ -47,5 +48,5 @@ func _on_happiness_changed(amount):
 	#Update citizen happiness
 	for citizen in get_tree().get_nodes_in_group("Citizen"):
 		#Converts -20 to 20 town happiness to 1 to 5 citizen base happiness
-		citizen.base_happiness = ((town_variables.happiness + town_variables.max_happiness)/8)+1
+		citizen.base_happiness = ((town_variables.happiness + town_variables.max_happiness)/8.)+1
 		
