@@ -21,7 +21,7 @@ func add_happiness(amount: int):
 	elif amount < 0:
 		happiness_removed.emit(amount)
 
-func add_people(amount: int):
+func add_people(amount: int, war: bool = false):
 	var new_people = people + amount
 	# sets people to zero if below zero
 	new_people = max(new_people, 0)
@@ -30,7 +30,7 @@ func add_people(amount: int):
 	if people_dif > 0:
 		people_added.emit(people_dif)
 	elif people_dif < 0:
-		people_removed.emit(abs(people_dif))
+		people_removed.emit(abs(people_dif), war)
 	
 	people = new_people
 

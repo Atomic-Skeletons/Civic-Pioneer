@@ -30,6 +30,7 @@ var color_palette = {
 
 @onready var anim_player = $AnimationPlayer
 @onready var anim_player2 = $AnimationPlayer2
+@onready var anim_player3 = $AnimationPlayer3
 
 var special = false
 var picketing = false
@@ -139,3 +140,7 @@ func special_face(manual):
 		sprite.visible = false
 	special = true
 	face_arr[manual-1].visible = true
+
+func helmet():
+	if $Body/Hats.get_children().all(func(sprite): return sprite.visible == false):
+		anim_player3.play("helmet_intro")

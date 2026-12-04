@@ -641,7 +641,6 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Ballot Controller" type="Control" parent="CanvasLayer" unique_id=897316481]
-visible = false
 texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
@@ -1176,6 +1175,28 @@ scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Button30" type="Button" parent="CanvasLayer/Ballot Controller/All Ballot Buttons" unique_id=256162050]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+script = ExtResource("40_x60kr")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/All Ballot Buttons/Button30" unique_id=77836260]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[color=green]All debt is erased, [color=red]but the government cuts funds on garbage"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="In Work Ballot Choices2" type="FlowContainer" parent="CanvasLayer/Ballot Controller" unique_id=1889635795]
 unique_name_in_owner = true
 layout_mode = 0
@@ -1230,6 +1251,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button10" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=371288133]
+visible = false
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -1362,6 +1384,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button23" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=97804444]
+visible = false
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
@@ -1379,28 +1402,6 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 20
 bbcode_enabled = true
 text = "[color=green]More money invested in schools, [color=red]but less money invested in hospitals"
-scroll_active = false
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Button30" type="Button" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2" unique_id=256162050]
-custom_minimum_size = Vector2(500, 100)
-layout_mode = 2
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 2
-script = ExtResource("40_x60kr")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Ballot Controller/In Work Ballot Choices2/Button30" unique_id=77836260]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "[color=green]All debt is erased, [color=red]but the government cuts funds on garbage"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1
